@@ -1,14 +1,78 @@
 {
- "maj": "2026-11-28T17:33:11+00:00",
+ "maj": "2026-11-28T23:40:45+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 406,
+ "compteur_racisme": 412,
  "incidents": [
+  {
+   "title": "OM - La provocation raciste d’ultras de la Lazio contre les supporters marseillais",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlMyWjhmZlVDT1VjQzdtZVhteFJXVjg3ajhNdnM2djVhOXpOWDB2ekdKM3Z5bnZYYlN4cldqZThZNl9IUEpCeGRZQ2tyWG9jbVVMLWktOEgxVEpQWjZYZ3N1SExuWlFRSTZIWWFOT1g4WjV2dkxfbC00MUx5V25wZTFxWFp2YVdUc0RzY2UzMEtHcjUwTDVEZzJUX0c4Zkk3akZFN0duY004SW9pbEtpZU1ibw?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T22:46:42+00:00",
+   "source": "FootMarseille",
+   "raciste": false
+  },
+  {
+   "title": "Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN2NlV3pwSjdiVUlsekR0dzhKVnRoVHFHTzAxWVJGN2dTQ255OUE0blFoaUZvTm90ZlRWeV9ydS1yWmg0a3RfcXZ2SGpyRDZVaWNRSVBucWZKaWRfaEFYdGVtZ1BCRko4YmdsZ0M5MHVGNkV6TTVBbkdvTHhGZzhzMEFWd18yWmdaS2FmeUxIX1VMd0c1NmlOc0RsSWR3NGlhM2d6ZzN6S05KazlCeE5kMnM5cEozYzV1bnA5LTdZUDgtTjRJZEh5M28tMXJTYkJWa1RZdzdodThNa0lPcmhTZ1hoeEEzNEotSkVscjZIVE14Nlk0Nmk1S0dRRU9McnZ1eWdZN2NDVXc1V3c?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T22:43:18+00:00",
+   "source": "SO FOOT.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Marseillais sales singes\": la banderole raciste des supporters de la Lazio en direction des fans de l'OM",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTl6ak5KRTFZZTJsRzJfZUpSYkhqV2RFOC15THFTYThjSHB2N2VlbDN4dExiYXVWa2pjRFRJLWdrR1NfQ253ZW9aSno0QkVzdElTU1dmV1doSmtXVHBIdkVjd3A4RUZUMlo1RHZnbHFLWkdFcTRjX0MwMkhhUHMyWThxNmdkMnNpa1RqU29rOUdiQWs?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T20:53:30+00:00",
+   "source": "Yahoo Actualités",
+   "raciste": true
+  },
+  {
+   "title": "PSG-AS Rome (2-2) : le club parisien continue d’enquêter après les accusations de racisme visant les supporters romains",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQYkRaeDE3WTBoNDkyWHZDUDhEZlg2ZjdlenQ5MEZvazZIM21lMWhLX2N4QllsdkszcE9iZTZPcU5WMUtZeUhPaXNFV1ZxTW1qN0pIdHU5SkxvRktJYXJqNU1JZVZTVUZFRWdwbU81SUUtVTJjMV94VEg2d3hTSzhvdG5Ddm9tNURGZzhvYXhHNWc3SHFZRkpSUnJqWE1VWGJIeWs2RUhLa1REOExqVGFSbmhyMThKTG1UekV2eFJmUE1kWjFZNGU0NmJlWWRZODBPYzVlOVVtcHNNNDZUTW5HWkNxd3NUWTZiSk11ZW16ZXdNd2VLdEdwOHlINWMzU3FDcmRaYXdFVE5UNFZuc1Q4bTBKaHl0V01mNE04c0huUkRXaXF1ZWRkVXFWdlU4LTlEaWF4YjZLcG9JNk9Ed0FJ?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T20:35:06+00:00",
+   "source": "Le Parisien",
+   "raciste": true
+  },
+  {
+   "title": "Cris de singe et saluts nazis lors de PSG-AS Rome : le club n’a pas (encore ?) pu confirmer les faits rapportés",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMUM3SjJIamE4dFByY3V0NFdJNV9RS042ZFdldm5rVzE0MzMzbnpyR05XRG03RjZNWTFHbmR0dkVZeVZtT3hGSWdPRF8yU0ZkT3E4NmFIdHloUFFOMkc5cmJvZ0dhWDA3ZEVaNjRqNlo2MVJPcUh5U1lDR1NMazI5SUZuR0loaXBIUWVoRnBoWFQtUEx3cnFibFJMM01MOE5ZcnJ5TTQ3c1hpeFVONWU0bHdBYm5nUnUzM0U5UHBtVTI1R3JkMkhjZWdsNENqbzM3R2R6UmlEUmlES1picG01X2t2RkpfdzVuSnBvQUJkbHdrNzZ6X0N2ZGlNLUxEbzYzYVBVcw?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T19:45:46+00:00",
+   "source": "Le Figaro",
+   "raciste": true
+  },
+  {
+   "title": "L'INTERVIEW Théo Valls, ancien Joueur Nîmes Olympique - Objectif Gard",
+   "link": "https://www.objectifsud.fr/racine/videos/linterview-theo-valls-ancien-joueur-nimes-olympique-172943.php",
+   "description": "... Ligue 1 . Il a également passé trois saisons à Grenoble (2023 à 2026) ... Insultes sexistes , Chloé Ridel... Vidéos. Il y a 1 an • vu 915 fois. L ...",
+   "pubDate": "2026-11-28T16:59:10+00:00",
+   "source": "objectifsud.fr",
+   "raciste": false
+  },
+  {
+   "title": "« Je m'y suis habitué » : Wesley Fofana dénonce les insultes racistes , son compte X ...",
+   "link": "https://fr.news.yahoo.com/sport/m-habitu%C3%A9-wesley-fofana-d%C3%A9nonce-163113153.html",
+   "description": "« Je m'y suis habitué » : Wesley Fofana dénonce les insultes racistes ... L'eau du robinet a été coupée en novembre dans 14 villages du district ...",
+   "pubDate": "2026-11-28T16:51:29+00:00",
+   "source": "fr.news.yahoo.com",
+   "raciste": true
+  },
   {
    "title": "\"Je ne pourrais jamais tolérer le racisme\" : le sélectionneur turc tente d’éteindre l’incendie après ses propos sur les joueurs noirs français",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZVRtSHFFVHd2VFNXb0RvNjViYTBHLVg0alg5cEpnMlQzT0owdXUtckIwam5MTU1HWmNUOTBnZ041UkI4ckx5WC1MNmhvTEpCTDdWUzhsbWgzcHRwZExXZGJ0LTgyMWIxblRuVHB0bm5pQWFab2ptYmNiWkxLZ3pCQ3FpcTlkSG1Qc2tDaThuQkNvZGJJaWhLODlRNUxKdWR6MzNHZ2hGd2pjMERzNENBVHlha2d4aHE5Y0M5SDQwT3llWlc4em80MGY5a2NNYlM4eURJNTBUZFh3aU1MaWR4bUtzZXF0bXZiMy1tZnFGVUVsQV9LYnJ1RUtBSGZtTDVJV2JyTHByT2RiYTNFbUY3a3ZKdw?oc=5",
    "description": "",
    "pubDate": "2026-11-28T16:18:00+00:00",
    "source": "Midi Libre",
+   "raciste": true
+  },
+  {
+   "title": "Le Mans - Lille : Sur quelle chaîne TV et à quelle heure voir le match de Ligue 1",
+   "link": "https://fr.news.yahoo.com/sport/mans-lille-cha%C3%AEne-tv-%C3%A0-060236445.html",
+   "description": "Le Mans - Lille : Sur quelle chaîne TV et à quelle heure voir le match de Ligue 1 ? ... insultes racistes , rapporte « Le Parisien ». 20minutes.fr.",
+   "pubDate": "2026-11-28T15:53:52+00:00",
+   "source": "fr.news.yahoo.com",
    "raciste": true
   },
   {
@@ -26,6 +90,14 @@
    "pubDate": "2026-11-28T13:33:06+00:00",
    "source": "ouest-france.fr",
    "raciste": false
+  },
+  {
+   "title": "« Aucune connotation raciste » : le sélectionneur de la Turquie se défend après ses propos sur les « joueurs noirs » venus « de colonies »",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNQ1RUTllCZ1o1VTVpbWpvNHdWY19yeHBUUHRxajhwczRCdVByZXZGZkZaZHZ3Q0xQblpWMjdiR19VU0xYQ0Npb25YYW5aTTZqdGFqbnlaUG0zTFJQd3BYNjdiSXlzNzliUjQyektaejM1WnAwRVk3dlhxQjVCRjhhemgxZGlGYUZlT0puZldCc3l2MUhDNHVhRFhpWnJQbXZheFNFWFA1Z3hiOE5sZ0FqdlJDVXJIdTkwb2xsU2paS2g3Y2ZWdFlGb09aWUdUX2JYWVRFR1F6NkpCNExJMDYzbk92LVY1dHBpanJmS3luQTd1Q0FvOGFqSVRPMWxqNUM2MlpPM1RXdFpIT2FtTW9PS1Ewa1YxT3Z2cXNKemRuWTN4YnJydmtTQktlai1tc2c?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T12:23:32+00:00",
+   "source": "Le Parisien",
+   "raciste": true
   },
   {
    "title": "Insultes racistes et menaces de mort par mail : Mathilde Panot porte plainte au nom de ...",
@@ -913,14 +985,6 @@
    "description": "",
    "pubDate": "2026-11-16T08:00:00+00:00",
    "source": "ladepeche.fr",
-   "raciste": true
-  },
-  {
-   "title": "Ligue 1 - Marseille - Le Mans : sur quelle chaîne et à quelle heure voir le match en direct ?",
-   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-marseille-le-mans-sur-quelle-chaine-et-a-quelle-heure-voir-le-match-en-direct-545956.html",
-   "description": "Le match sera diffusé en direct sur Ligue 1 +. L1. J11 ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec Papin.",
-   "pubDate": "2026-11-16T07:54:17+00:00",
-   "source": "madeinmarseillais.ouest-france.fr",
    "raciste": true
   },
   {

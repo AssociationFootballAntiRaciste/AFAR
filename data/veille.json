@@ -1,15 +1,119 @@
 {
- "maj": "2026-11-29T07:27:49+00:00",
+ "maj": "2026-11-29T17:51:55+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 421,
+ "compteur_racisme": 436,
  "incidents": [
   {
-   "title": "OM : « Sales singes », la provocation raciste des ultras de la Lazio",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVZtZFZWNHJNNkxuRkRRNGZVcnNfbkc0U1d0QVlfc2k0bDhPcGF2dDFfYy1VUjF4Rkd1cm5xbVZXaHdOS2c1bjU0eFFPNTh2QTJMVWJVNFBoU1g5STg0ejE1S2FRSmR3am9hTGt1WXRkc2licHIxekVGS0VOTmJTWE1US1VDNFh0a3dud3NJR3ZuWEp6ZkZuSg?oc=5",
+   "title": "Ligue des champions. Suspicion de propos racistes et saluts nazis lors du match entre le PSG et l’AS Roma, des faits non confirmés",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSzA4NV9kOXZPVDlac0RBZDNSLXBQaHVGdlNTVjdoYTJoYlFrQXFBVVBXbEdIVGlUX2pzMHExNGEycVB4V3FnenlHN0I3N3F5Vnd3blR4eWhMZTh2N1UzSUR5S05hRkJRanVwSlpxeTJYU0Y1TU51UlNXV3ZuX1pkT09nQmIwb1dmYlpFbVR3enJULXIxbjVxNmE3STcxNEJNZVFMOVd1RjlmY3pKSkxZSV92alBQRkptMlB5V2tuMGVjMHVLV09KemwxanNBX3pBOVp3MkI1bkhMcDB3Wl9sMVJhb3dQUkp0cUF3QnQ4dXJiRkhTY05wVDlKTkdfdENabmJFcFhQTVJIT2o5bWpLX2FGUUJiUGtBLUFlSmxiNl9kYTNBYmpkQ056bzlwd1ZIeFkxRTFRWmRISmZD?oc=5",
    "description": "",
-   "pubDate": "2026-11-29T05:33:00+00:00",
-   "source": "Foot Sur 7",
-   "raciste": false
+   "pubDate": "2026-11-29T14:20:13+00:00",
+   "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "«Marseillais, sales singes», le message raciste adressé par les supporters de la Lazio à ceux de l’OM",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZkpBRnBCYnNWQk5aQWRCakhqSVdBSWhpWlBjZFR5cXNhLTFsZUVNbzhaelhpMUdsdUVBSUVPRHlxNW9PaFJScnlhOGxEWjNFaGFTT2VQa1IzRnRQMy1uMEJ3dWk4NU1ucXY5Y3RuRklxeTVOZTVXMlF4SFQ2R2VhNDZGdHNnNjZMX1JFUm1qMkdVQTZTUG5LeVYxVGlvQXp6MkNrSi1rektIaFRTTngzbUhGbEhST3ZxcTJ3QjI2UzNQUnZsdEJMYWlQeFBHd2VXMWhXc3FoTU9LWXN4YTk0?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T12:13:38+00:00",
+   "source": "Le Figaro",
+   "raciste": true
+  },
+  {
+   "title": "\"Sales singes\" : après les affrontements au Vélodrome, des supporters de la Lazio s'en ...",
+   "link": "https://www.ladepeche.fr/2026/11/29/sales-singes-apres-les-affrontements-au-velodrome-des-supporters-de-la-lazio-sen-prennent-aux-fans-de-lom-avec-une-banderole-raciste-13676997.php",
+   "description": "... banderole raciste visant les supporters de l'OM dans les rues de Turin. GIUSEPPE LAMI. Ajouter aux sources préférées sur Google · Football , Ligue 1 , ...",
+   "pubDate": "2026-11-29T11:58:10+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
+  {
+   "title": "Déjà la fin du Prix de la paix de la FIFA ? - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/fifa-la-fifa-pourrait-envisager-de-supprimer-son-prix-de-la-paix-apres-une-seule-edition",
+   "description": "Ligue 1 ; PSG-Lorient. Aujourd'hui à 9:18 La colère de Luis Enrique après ... Des ultras de la Lazio déploient une banderole raciste envers les ...",
+   "pubDate": "2026-11-29T11:53:26+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 . Le Mans fait craquer Lille en fin de match et enchaîne une deuxième victoire de rang",
+   "link": "https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-le-mans-lille-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-6acf61f5-b2a4-464c-b2ef-21dba252472f",
+   "description": "... foot » : Rayan Bamba, du football de quartier à la Ligue 1 . À 22 ... insultes racistes lors d'un match à Malaga. 11h01. COMMENTAIRE. Comme un ...",
+   "pubDate": "2026-11-29T11:27:15+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 . Le FC Lorient s'incline sur la pelouse du Paris Saint-Germain et peut presque s'en ...",
+   "link": "https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-paris-sg-fc-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-0dc58fdd-1d79-497e-ab71-fb76256701db",
+   "description": "Ligue 1 . Le FC Lorient s'incline sur la pelouse du Paris Saint ... insultes racistes lors d'un match à Malaga. 11h01. COMMENTAIRE. Comme un ...",
+   "pubDate": "2026-11-29T10:58:42+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "OM - \"Marseillais, sales singes\", des ultras de la Lazio affichent une banderole raciste contre ...",
+   "link": "https://madeinfoot.ouest-france.fr/infos/article-om-marseillais-sales-singes-des-ultras-de-la-lazio-affichent-une-banderole-raciste-contre-les-supporters-de-l-om-547421.html",
+   "description": "Pronostiquez chaque journée de Ligue 1 , défiez vos amis en mini-ligue privée et faites parler votre flair ! Des cadeaux à gagner lors des grandes ...",
+   "pubDate": "2026-11-29T10:29:27+00:00",
+   "source": "madeinfoot.ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "\"Sales singes\" : après les affrontements au Vélodrome, des supporters de la Lazio s'en prennent aux fans de l'OM avec une banderole raciste",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRndHalRTSXBIYjJfYTk1V3dYTUQ1MFdRQXFFN3BYUWxKVVRtbE1zcWZWaXZvUEtFeW1hbERnN3ZQTURfX1ZfSEdwemVxaXVSVk13ZU5LRGxKaU1kMnlmSVZfWUFEdFFzVzJ0Y2xWN28wTFQ4dFl1T0llNi10WGFtOWdoNEVpZmNGWVpZazlZT0w1cjc4anBPcjU3Y1E5R1k0TDJlYm9FTzNZaVlTRFJuOHZqbnBpWi1xb20xR3NvLWk0VVFYNFdfU2NhRmRJQmlwLW9RbHNoVHlGeWdjbjV5NktmWmlkSVNyWFRRbDBTc2VGUFJlN3NJd196RGFxM1BmakZrd2tPazNuVGdXQlE?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T10:20:00+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
+  {
+   "title": "Football. Les deux frères de l’Athletic Bilbao, Nico et Inaki Williams, victimes d’insultes racistes lors d’un match à Malaga",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORGR0dFJZZWlJUHNVU3pNNEJWTGpQWEwzMURtUVJGcmZTNU9qNHMxNi1laloyNzBMZUR6czgtYXFMUUdVQlRMQjBtaHA1eTRzNlpPQWE5eDJQX0NaRk9KSXFEOHFmaUtIck9hd1JBLTQ5T0I1NzlBZ3R5UFVhRWEyUW9XNDVrODZheG5DNDRGQmQyVUI1LUxuMjh3WUdaTFMxSzFydkJfRmpCYkgzUDlseENhX0dqN0dQNTRIeEpVcjJ0RTFfN3YyZktDSkxCR2kyNFhBTFgzMnJ1eFBtUFoyZ0paUlJFdzVrd09mU04ydzJHZnZ4S1lhTl85T19vdGlfakI2V0JBX1k2X3VDSTBLSEVET2MzeGd0dWEzQzdSQlltYmNJTGE5YTBOWC0yWGpK?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T10:01:10+00:00",
+   "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "OM : « Sales singes », la provocation raciste des ultras de la Lazio - Foot -sur7",
+   "link": "https://www.foot-sur7.fr/797847-om-sales-singes-la-provocation-raciste-des-ultras-de-la-lazio",
+   "description": "Samedi, dans les rues de Turin, des ultras de la Lazio ont brandi une banderole raciste ... Foot Sur 7 : Classement foot Ligue 1 - X - Meta - Instagram ...",
+   "pubDate": "2026-11-29T09:47:11+00:00",
+   "source": "foot-sur7.fr",
+   "raciste": true
+  },
+  {
+   "title": "Un cadre fait son retour dans le groupe de l'OM - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-timothy-weah-fait-son-retour-dans-le-groupe-de-lolympique-de-marseille-toujours-pas-de-geoffrey-kondogbia",
+   "description": "La terrible loi des matchs tous les trois jours. Des ultras de la Lazio déploient une banderole raciste ... Logo de a compétition Ligue 1 La Ligue 1 ...",
+   "pubDate": "2026-11-29T09:38:52+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Timothy Weah de retour avec l'OM pour le déplacement à Auxerre en Ligue 1 - L'Équipe",
+   "link": "https://www.lequipe.fr/Football/Actualites/Timothy-weah-de-retour-avec-l-om-pour-le-deplacement-a-auxerre-en-ligue-1/1746985",
+   "description": "Ligue 2 · Ligue 3 · Ballon d'Or · Ligue des champions · Ligue Europa · Ligue ... Les frères Williams victimes d' insultes racistes à Malaga · 09:42. Foot ...",
+   "pubDate": "2026-11-29T09:08:36+00:00",
+   "source": "lequipe.fr",
+   "raciste": true
+  },
+  {
+   "title": "La FFF suspend Jamel Sandjak cinq mois dont deux avec sursis pour des menaces",
+   "link": "https://www.lequipe.fr/Football/Actualites/La-fff-suspend-jamel-sandjak-cinq-mois-dont-deux-avec-sursis-pour-des-menaces/1746972",
+   "description": "Ligue 1 · Ligue 2 · Ligue 3 · Ballon d'Or · Ligue des champions · Ligue Europa ... Les frères Williams victimes d' insultes racistes à Malaga · 09:42.",
+   "pubDate": "2026-11-29T09:07:23+00:00",
+   "source": "lequipe.fr",
+   "raciste": true
+  },
+  {
+   "title": "Une banderole raciste visant l’OM déployée par les supporters de la Lazio à Turin",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTJWLW9sTF96eW9hNjhNZU0zejdvSDE3YTRWX2IzeW96VWtKdzJ2OXR0OU5vdV9BNVpXd19GbXhPNUs2YmpQWHFUejR4QXpPUG9PZUxnMmdBWkpuZVZabkRsUXJWQ3lQcU1hcWEzdmhGOHE1ZE5JUWs5VmNNT1dKVDMteWt3eGhfaWJUeWdWWjlmSEFQNnVlMUQtbW1PcmJhNnR3?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T08:01:57+00:00",
+   "source": "Football Club de Marseille",
+   "raciste": true
   },
   {
    "title": "Le PSG congèle Lorient et prend ses distances en tête de la Ligue 1 - SO FOOT .com",
@@ -33,14 +137,6 @@
    "description": "Actu. etoile Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... France ; Ligue 1 . La Ligue 1 bientôt diffusée ...",
    "pubDate": "2026-11-29T03:20:52+00:00",
    "source": "sofoot.com",
-   "raciste": true
-  },
-  {
-   "title": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM",
-   "link": "https://www.footmercato.net/a6689741947245935151-marseillais-sales-singes-la-banderole-raciste-des-supporters-de-la-lazio-contre-ceux-de-lom",
-   "description": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM ... Ligue 1 : le PSG dompte Lorient, Le Mans s'offre le ...",
-   "pubDate": "2026-11-29T02:32:25+00:00",
-   "source": "footmercato.net",
    "raciste": true
   },
   {
@@ -105,6 +201,14 @@
    "description": "",
    "pubDate": "2026-11-28T22:43:18+00:00",
    "source": "SO FOOT.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Marseillais sales singes\": la banderole raciste des supporters de la Lazio en direction des fans de l'OM",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWHNRRkhJa2xJbE9obV9EVy01WG5WTERWaDAybHc5QkpYODBLVV9aZUlmeHU3eUQ0aTNLNVU2eUFfQ3d6VGVtZEgyOE92UVpHWTlEU0hyNDNseUQ0clBBdkNnQjBYcnllbmNwa25ZcloxVElSWmdQLUplYkRnMEJuQWh5NVh5VUlmVGNrRDk0SV8xakxFMVFZMVRtbTFTbldLQzg3SHdneHpCSGVPanVycGphM215Z2I4M0dDand5dnVIckRqT1UzZnlGNkw2bXV3dHV1aEdENHhqRWFnTmhRTk9YWmVwcmV0d1hiQ2ZwcTA4RXRBSUNqczhzWQ?oc=5",
+   "description": "",
+   "pubDate": "2026-11-28T20:53:30+00:00",
+   "source": "RMC Sport",
    "raciste": true
   },
   {
@@ -425,6 +529,14 @@
    "description": "Vienne : Des insultes racistes dénoncées après un match de football amateur ... « Le district de Football de la Vienne se portera systématiquement ...",
    "pubDate": "2026-11-24T15:05:05+00:00",
    "source": "fr.news.yahoo.com",
+   "raciste": true
+  },
+  {
+   "title": "Match Olympique chapelain – FC Traînel : polémique autour d'éventuels propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXZWWDJ3UnRIUEVDd2JEbmV4azNEV3NnVERfUEhadzlMWkJXbG1WUGdVNm93a0EydExpejlQOGJqX3lQU3hLMGpqZXY0eVJuUmVjYXhlaVlMLUEyM3MyZFhaTHRtM2Z0SkpIYTVnR1QwSHZrOFZPcWlEcmotUk1tbUZUaGZSbThCNWxOVjhYcWcxUXpVdFBLcWpnMTFuRlBYWl9MZTBMdzhJMVlaNUJQVTFyM2pNQ2RpZFhr?oc=5",
+   "description": "",
+   "pubDate": "2026-11-24T10:52:14+00:00",
+   "source": "L'Est éclair",
    "raciste": true
   },
   {

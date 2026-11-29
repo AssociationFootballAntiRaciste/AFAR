@@ -1,8 +1,96 @@
 {
- "maj": "2026-11-28T23:40:45+00:00",
+ "maj": "2026-11-29T07:27:49+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 412,
+ "compteur_racisme": 421,
  "incidents": [
+  {
+   "title": "OM : « Sales singes », la provocation raciste des ultras de la Lazio",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVZtZFZWNHJNNkxuRkRRNGZVcnNfbkc0U1d0QVlfc2k0bDhPcGF2dDFfYy1VUjF4Rkd1cm5xbVZXaHdOS2c1bjU0eFFPNTh2QTJMVWJVNFBoU1g5STg0ejE1S2FRSmR3am9hTGt1WXRkc2licHIxekVGS0VOTmJTWE1US1VDNFh0a3dud3NJR3ZuWEp6ZkZuSg?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T05:33:00+00:00",
+   "source": "Foot Sur 7",
+   "raciste": false
+  },
+  {
+   "title": "Le PSG congèle Lorient et prend ses distances en tête de la Ligue 1 - SO FOOT .com",
+   "link": "https://www.sofoot.com/articles/le-psg-congele-lorient-et-prend-ses-distances-en-tete-de-la-ligue-1",
+   "description": "Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... Logo de a compétition Ligue 2 · Logo de a compétition ...",
+   "pubDate": "2026-11-29T04:15:47+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Lens : Sima a inscrit le premier quintuplé en Ligue 1 depuis 2014 - Foot Mercato",
+   "link": "https://www.footmercato.net/a7309150947049190417-lens-sima-a-inscrit-le-premier-quintuple-de-lhistoire-de-la-ligue-1-depuis-2014",
+   "description": "... match de Ligue 1 depuis Ahmed Oudjani. Ce ... \"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM.",
+   "pubDate": "2026-11-29T03:55:59+00:00",
+   "source": "footmercato.net",
+   "raciste": true
+  },
+  {
+   "title": "Insultes et menaces envers des enfants : un club amateur ferme son compte Tiktok",
+   "link": "https://www.sofoot.com/breves/foot-amateur-le-club-dosny-dans-le-val-doise-ferme-son-compte-tiktok-apres-des-messages-dinsultes-envers-de-jeunes-enfants",
+   "description": "Actu. etoile Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... France ; Ligue 1 . La Ligue 1 bientôt diffusée ...",
+   "pubDate": "2026-11-29T03:20:52+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM",
+   "link": "https://www.footmercato.net/a6689741947245935151-marseillais-sales-singes-la-banderole-raciste-des-supporters-de-la-lazio-contre-ceux-de-lom",
+   "description": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM ... Ligue 1 : le PSG dompte Lorient, Le Mans s'offre le ...",
+   "pubDate": "2026-11-29T02:32:25+00:00",
+   "source": "footmercato.net",
+   "raciste": true
+  },
+  {
+   "title": "Abdallah Sima et Lens découpent Angers en cinq - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-grace-au-quintuple-dabdallah-sima-lens-renverse-angers-et-se-relance-en-championnat",
+   "description": "Actu. etoile Des ultras de la Lazio déploient une banderole raciste ... Logo de a compétition Ligue 1 La Ligue 1 bientôt diffusée par Mickey Mouse ?",
+   "pubDate": "2026-11-29T02:28:00+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Des supporters du Levski manifestent devant l'ambassade de France en Bulgarie",
+   "link": "https://www.sofoot.com/breves/ligue-europa-apres-les-incidents-au-stade-velodrome-de-lolympique-de-marseille-des-supporters-du-levski-sofia-manifestent-devant-lambassade-de-france-en-bulgarie",
+   "description": "Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... Ligue 1 McDonald's® - France . Aujourd'hui. 20:45. Paris SG ...",
+   "pubDate": "2026-11-28T23:50:36+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "PSG : le festival de Mika Godts pour servir Ousmane Dembélé - Foot Mercato",
+   "link": "https://www.footmercato.net/a1073813372783016784-psg-le-festival-de-mika-godts-pour-servir-ousmane-dembele",
+   "description": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l'OM ... Ligue 1 : le ...",
+   "pubDate": "2026-11-28T23:34:16+00:00",
+   "source": "footmercato.net",
+   "raciste": true
+  },
+  {
+   "title": "Wahi trois fois buteur contre Troyes, Le Mans fait ses besoins sur les Dogues",
+   "link": "https://www.sofoot.com/breves/ligue-1-logc-nice-ecrase-troyes-elye-wahi-auteur-dun-triple-lestac-troyes-senfonce-dans-la-crise-le-mans-triomphe-face-a-lille",
+   "description": "Ligue 1 McDonald's® - France . Aujourd'hui. 20:45. Paris SG - Lorient. 1.18 ... Actu. etoile Des ultras de la Lazio déploient une banderole raciste ...",
+   "pubDate": "2026-11-28T23:32:29+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Bruno Genesio condamne les violences survenues jeudi au Vélodrome - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-apres-les-incidents-survenus-au-velodrome-jeudi-en-ligue-europa-bruno-genesio-condamne-lensemble-des-violences-perpetrees-entre-marseillais-et-bulgares",
+   "description": "Place désormais au terrain. Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... Ligue 1 McDonald's® - France .",
+   "pubDate": "2026-11-28T23:19:26+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Le PSG bientôt diffusé en clair - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/coupe-intercontinentale-le-match-du-paris-saint-germain-contre-le-vainqueur-de-la-copa-libertadores-sera-diffuse-en-clair-sur-m6",
+   "description": "Ligue 1 McDonald's® - France . Aujourd'hui. 20:45. Paris SG - Lorient. 1.14 ... Actu. etoile Des ultras de la Lazio déploient une banderole raciste ...",
+   "pubDate": "2026-11-28T23:01:45+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
   {
    "title": "OM - La provocation raciste d’ultras de la Lazio contre les supporters marseillais",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlMyWjhmZlVDT1VjQzdtZVhteFJXVjg3ajhNdnM2djVhOXpOWDB2ekdKM3Z5bnZYYlN4cldqZThZNl9IUEpCeGRZQ2tyWG9jbVVMLWktOEgxVEpQWjZYZ3N1SExuWlFRSTZIWWFOT1g4WjV2dkxfbC00MUx5V25wZTFxWFp2YVdUc0RzY2UzMEtHcjUwTDVEZzJUX0c4Zkk3akZFN0duY004SW9pbEtpZU1ibw?oc=5",
@@ -17,14 +105,6 @@
    "description": "",
    "pubDate": "2026-11-28T22:43:18+00:00",
    "source": "SO FOOT.com",
-   "raciste": true
-  },
-  {
-   "title": "\"Marseillais sales singes\": la banderole raciste des supporters de la Lazio en direction des fans de l'OM",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTl6ak5KRTFZZTJsRzJfZUpSYkhqV2RFOC15THFTYThjSHB2N2VlbDN4dExiYXVWa2pjRFRJLWdrR1NfQ253ZW9aSno0QkVzdElTU1dmV1doSmtXVHBIdkVjd3A4RUZUMlo1RHZnbHFLWkdFcTRjX0MwMkhhUHMyWThxNmdkMnNpa1RqU29rOUdiQWs?oc=5",
-   "description": "",
-   "pubDate": "2026-11-28T20:53:30+00:00",
-   "source": "Yahoo Actualités",
    "raciste": true
   },
   {
@@ -245,7 +325,7 @@
   },
   {
    "title": "Cris de singe, saluts nazis et plus : Des supporters de l'AS Roma filmés en train d'adopter des comportements racistes à l'encontre des fans parisiens",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3MwN19yclk2VHpFSFlLeGxQRks2ZExaeFV6YjYyc3Y1bFhDRDZVZDc2bnV6VlF0blpWRnVQTkloTmlqWGIwdlpkMFdienpnN0o3UXFOWW5nak02VktyekxqQWV6RWd0ckJ0YVJnOXdVMEFfRzJ5b245X0cyOE0zcy0zOUE4Nmk1cDcyb3B5Q256SWZHUnpuOTln0gGaAUFVX3lxTFBzczA3X3JyWTZUekVIWUt4bFBGSzZkTFp4VXpiNjJzdjVsWENENlVkNzZudXpWUXRuWlZGdVBOSWhOaWpYYjB2WmQwV2J6emc3SjdRcU5ZbmdqTTZWS3J6TGpBZXpFZ3RyQnRhUmc5d1UwQV9HMnlvbjlfRzI4TTNzLTM5QTg2aTVwNzJvcHlDbnpJZkdSem45OWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdEVXalFmMkRiTXRsUU1WNFVMSXJPbHJBODBGUU1VN3lPMFFJLXJuRWtydC1ZZXU4NU01LTNGcUNseE50NGYxYjB0VVVKaVdYSlhiODBmWUh3YVVuWEtNWjNPSVIzTUFwSnFLRlhjZDZ6THNMNmhTUGFUbnVOR2s0TEhJOG1acW5rdm8taTQ5dFU3ODB30gGaAUFVX3lxTFBzczA3X3JyWTZUekVIWUt4bFBGSzZkTFp4VXpiNjJzdjVsWENENlVkNzZudXpWUXRuWlZGdVBOSWhOaWpYYjB2WmQwV2J6emc3SjdRcU5ZbmdqTTZWS3J6TGpBZXpFZ3RyQnRhUmc5d1UwQV9HMnlvbjlfRzI4TTNzLTM5QTg2aTVwNzJvcHlDbnpJZkdSem45OWc?oc=5",
    "description": "",
    "pubDate": "2026-11-26T09:23:00+00:00",
    "source": "Tribuna.com",
@@ -887,7 +967,7 @@
    "title": "Football en Charente-Maritime : exclu de la Ligue Nouvelle-Aquitaine pour propos sexistes, Georges Cascarino a saisi le tribunal administratif",
    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONXVRbDNHOGREOUNVanFoT0J6dHlia2xVdThRek93MGdHbjM4VEhQbW82bUN1R1VOMi05U3kzLUJ5QmFmak5faV95UkNjVnNmWnJQT3BONmpISzlZdXZrdVc5MGsyam10U1dxRHpjWko1bldZTUhCVXRQUGNsb0pzVDY0b0hZVTZ4bHRzcWZVVm9Pb2FXMVlJYjFtM1B5cWh6SEJoVUdqMFUzUFlSbjZ4YUZKcWdLemVhaHFWYk5tcFJ6aUJQc1BnUEVFNTh0TWFyR0hQekl4S19yclIybWE5VkhhaUlTOExONGkxX1pmUWpmcDdoWHZ1WFhYd2owQUdQbU5tYUo1eFNMdzRpNVpmcGRGa29jUmUwWS1R?oc=5",
    "description": "",
-   "pubDate": "2026-11-17T05:15:00+00:00",
+   "pubDate": "2026-11-17T08:00:00+00:00",
    "source": "Sud Ouest",
    "raciste": false
   },
@@ -988,20 +1068,20 @@
    "raciste": true
   },
   {
+   "title": "Pierre Ménès : l’ex consultant foot de Canal+ jugé ce lundi pour harcèlement et agressions sexuels, notamment sur la journaliste Marie Portolano",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2kybU9XeG9uN1FaMGZoeGxUcTJNYk5SeC1SVlRzczBLQWJuZ01MN2lEbXFKSHh4UHVIalVYZWtkb0JjcGJkTDZMTmltVVRUS1hZN0l2aU9NZW1yU3BEQTNmcTFiSHBFSUVtSzFZNFduUm5tOC1HWmttM3huSWxBbmFsMlFMdmFvUjhkM0pIOGNDMno1U3czN1RpUzdpby1wRUpRTjBVd2tqUUJrRnRvQjF4anRzcS1aQUwtcnl4Q0lSTzN2cEd4SV9HMklUSnI3TGtBSDltQVo0R01tNXdvYTV2SXVibGRIUm53eURKcDFZMEZDS1FBdHNJblI0d2pERkpOeHZWRFFmN2Rvd1pGUk9R?oc=5",
+   "description": "",
+   "pubDate": "2026-11-16T08:00:00+00:00",
+   "source": "Sud Ouest",
+   "raciste": false
+  },
+  {
    "title": "Coupe de Bretagne. Squiffiec-Trégonneau, Évran, La Motte… Le point sur les résultats du 5e tour",
    "link": "https://www.ouest-france.fr/sport/football/coupe-de-bretagne-squiffiec-tregonneau-evran-la-motte-le-point-sur-les-resultats-du-5e-tour-7604706e-e11d-11f1-8a68-1e9f9f2c4ff6",
    "description": "Huit équipes du district ont atteint ce niveau dont deux équipes de D2, Yffiniac et Calorguen. ... Un joueur de Nanterre victime d' insultes racistes ...",
    "pubDate": "2026-11-16T07:26:21+00:00",
    "source": "ouest-france.fr",
    "raciste": true
-  },
-  {
-   "title": "Pierre Ménès : l’ex consultant foot de Canal+ jugé ce lundi pour harcèlement et agressions sexuels, notamment sur la journaliste Marie Portolano",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2kybU9XeG9uN1FaMGZoeGxUcTJNYk5SeC1SVlRzczBLQWJuZ01MN2lEbXFKSHh4UHVIalVYZWtkb0JjcGJkTDZMTmltVVRUS1hZN0l2aU9NZW1yU3BEQTNmcTFiSHBFSUVtSzFZNFduUm5tOC1HWmttM3huSWxBbmFsMlFMdmFvUjhkM0pIOGNDMno1U3czN1RpUzdpby1wRUpRTjBVd2tqUUJrRnRvQjF4anRzcS1aQUwtcnl4Q0lSTzN2cEd4SV9HMklUSnI3TGtBSDltQVo0R01tNXdvYTV2SXVibGRIUm53eURKcDFZMEZDS1FBdHNJblI0d2pERkpOeHZWRFFmN2Rvd1pGUk9R?oc=5",
-   "description": "",
-   "pubDate": "2026-11-16T06:25:19+00:00",
-   "source": "Sud Ouest",
-   "raciste": false
   },
   {
    "title": "Chants homophobes dans les stades : le ministre des Sports souhaite l'interruption des matchs en cas d'incidents",

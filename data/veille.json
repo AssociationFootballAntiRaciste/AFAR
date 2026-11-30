@@ -1,8 +1,80 @@
 {
- "maj": "2026-11-30T08:41:26+00:00",
+ "maj": "2026-11-30T22:36:17+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 445,
+ "compteur_racisme": 452,
  "incidents": [
+  {
+   "title": "Marseille sanctionné d'une rencontre à huis clos après les incidents face au Levski Sofia",
+   "link": "https://www.sofoot.com/breves/ligue-europa-lolympique-de-marseille-sanctionne-dun-huis-clos-contre-le-celta-de-vigo-apres-les-incidents-face-au-levski-sofia",
+   "description": "Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais ... Un match de Ligue 2 décalé. Ligue 2 ; Montpellier-Nantes.",
+   "pubDate": "2026-11-30T18:13:15+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Le football est devenu le refuge de gens haineux, racistes et xénophobes\", réagit Omar Keddadouche",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUlFiWGt1SUJTbWVIb0tPLThwQm1tdUJLRXBIQ2M4OWNZWjJTaHBzUTR2RVhDeDd0NU4xTnZkUmNWN05FdS1rR0I5ajNMSHRVMzhvYTE2UXhuWHZxLXZvVHprT2dTOEp2ZWtXMDNqOUF0Zy1tOThXLUVwSHQyX28zQkl6cVQ2Ny1mTERmQ2x3QkZiZXhHajc2QnVBNWdlbzJrVHJLVmNCSkpOdXJKMHhaMW4yWmJHRTk5UmpsRHMzYnJ4UFlqMmVLUkYyQ3pfN19wOUtmTUJqUHFQb0VlSUFpYUt4MGZSeWJ4YUZVOU01WnZ5azlMck5oUkNsRGNoZVdHUmUxLV9yU3RZSDVQNVJjZEViMkR0YTdp?oc=5",
+   "description": "",
+   "pubDate": "2026-11-30T17:31:51+00:00",
+   "source": "BFM",
+   "raciste": false
+  },
+  {
+   "title": "\"Contre le PSG, le plan ne sera pas de défendre\" : comment l'entraîneur de Toulouse ... - La Dépêche",
+   "link": "https://www.ladepeche.fr/2026/11/30/contre-le-psg-le-plan-ne-sera-pas-de-defendre-comment-lentraineur-de-toulouse-envisage-de-rivaliser-avec-le-double-champion-deurope-vendredi-en-ligue-13678460.php",
+   "description": "Ligue 1 , Toulouse Football Club, Football , Sport. Publié le 30/11/2026 à ... banderole raciste ; 5 Toulouse Football Club. \"Le classement ? Je m ...",
+   "pubDate": "2026-11-30T15:42:03+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
+  {
+   "title": "Olivier Létang cingle « les ego mal placés et le manque d'humilité » - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/lille-le-president-de-lille-olivier-letang-na-pas-ete-tendre-apres-la-defaite-contre-le-mans",
+   "description": "... Ligue 1 , Olivier Létang, Président du LOSC, a pris la parole. ➡️ ... Des ultras de la Lazio déploient une banderole raciste envers les ...",
+   "pubDate": "2026-11-30T15:15:07+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Bretagne : Grossophobie, sexisme … Des joueuses de football humiliées par de… - 20 Minutes",
+   "link": "https://www.20minutes.fr/faits_divers/4266870-20261130-bretagne-grossophobie-sexisme-joueuses-football-humiliees-supporters-adverses",
+   "description": "Grossophobie, sexisme … Des joueuses humiliées sur un terrain en Bretagne ... Affluences et taux d'occupation de la 12e journée de Ligue 1 . FC ...",
+   "pubDate": "2026-11-30T15:09:11+00:00",
+   "source": "20minutes.fr",
+   "raciste": false
+  },
+  {
+   "title": "Une clause de 182 M€ pour ce Mexicain presqu'inconnu en Europe : Villa et le PSG sont ...",
+   "link": "https://www.sport.fr/football/une-clause-de-182-me-pour-ce-mexicain-presquinconnu-en-europe-villa-et-le-psg-sont-pourtant-interesses-1506349.shtm",
+   "description": "Au cœur d'une polémique après des accusations d' insultes racistes ... Ligue 1 # Paris SG# Top Story. A la une. Manchester United a un joueur qui ...",
+   "pubDate": "2026-11-30T13:59:35+00:00",
+   "source": "sport.fr",
+   "raciste": true
+  },
+  {
+   "title": "L’Athletic club Bilbao condamne des insultes racistes à l'encontre des frères Williams",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzNmMlF6QkRNalZZczIzcnF1T0FTcEFwblZlX0RVeXNMbXFGMjlEZmtVSWVsd0lQWTBBaUd6b2pQYmdIRWdqU0RNUk9qODNWNXhrY3lyUm5ZNmNNZzlHUEU3R0JfOGhJV1FxYUFDVGVyLVRpQ0t1VUZ3Z3RkQ0d2MVNLTU5McnQ3Z05DZGZBNEVreERmSl85MTBuTmxrdnJsSm9YaDlMMVN3aDI2bGhDeHhqcGFyQk9GWW1MLXY4R1hQcV9D0gHKAUFVX3lxTFBTTTRFMXZ6NTQwQU03RFVHUmR2dnMxZmJudjByN1d3ZlBibHpwV3dWNC1xQnpNUzNFb0Zydi1VdjVmYWNPZDh3amlhQU1RenM0LUJtX0NZWlNlTXlkSkJzU0VUazJzd1RPclhmY0hTcE44WlFQNjkwb3RVT3BtZUJJMHdJWUlJS0I1UTY0ZUFHZ3VXRzRBa3Vwd0tfUURYdGl4aUhXZDhDUlNKVlZJRU9UWE9LMEFMd3JlaV9laTAtX2JtZEhpYUlFRHc?oc=5",
+   "description": "",
+   "pubDate": "2026-11-30T13:00:00+00:00",
+   "source": "Mediabask",
+   "raciste": true
+  },
+  {
+   "title": "Les confessions de Filipe Luís - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/as-monaco-filipe-luis-estime-que-la-ligue-1-est-un-championnat-difficile",
+   "description": "La Ligue 1 … Quelle ligue ! C'est tellement difficile. Il est difficile ... Des ultras de la Lazio déploient une banderole raciste envers les supporters ...",
+   "pubDate": "2026-11-30T12:54:50+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "« Sales singes » : les supporters de l’OM visés par une banderole raciste",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0tzZXJpSVo2Y25JbmJhdGZzOTdyVTRMaHhpVGR2ZXcwRHg1ZnRGSGZNMWhycnoxMUQySUs2T1J3T0pZMnFUWlBoVnBPZEp4ZFVtdzN5NUdCU2QtMXhQbTFQTDlFSEp1dU5lOGFBRWFENEdNWEZsZU90OXRRd1NRZ1pTSkN6SFBxaUkyZHBhcDNMU3VkZmfSAZsBQVVfeXFMUDUzeV9FRHM0cTNZTEt4YVN6OUhvNThGQ2lLMW9neGhHXzM3cmd0VUpoTTVZcjBMSnlFdDhxMXRtaEFhWEtlRER0QUhINjlDbG0xUlNxUVFJTU1NMnlVdUE3RUo1Wjd1SmRYOFExbW80SmM2YmoxdDREMWM0WmVvUi15RG9taV90enlpb3NPYVVnMTlOTUxHaVp2OU0?oc=5",
+   "description": "",
+   "pubDate": "2026-11-30T11:12:56+00:00",
+   "source": "sportmag",
+   "raciste": true
+  },
   {
    "title": "La colère de l'OL contre l'arbitrage - SO FOOT .com",
    "link": "https://www.sofoot.com/breves/ligue-1-matthieu-louis-jean-sagace-contre-larbitrage-dol-monaco",
@@ -476,6 +548,14 @@
    "raciste": true
   },
   {
+   "title": "Ligue 1. Martial Godo victime de commentaires racistes, le Racing Club de Strasbourg « condamne » fermement",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnFTOXdIdGNzN29PaDNiZTdLZ0xScm9HRHJYU1RTUnpub2tZbDN1bl9iaFZBRU9tbGJOX284NG1zeVFsRkdIOVlOaU1yNTBabXNtUHB1eDlEd1RnbnJwT1Jsam5uZVNRNUpHcTVZd1lqRkthb0NSRDJMMlJPSG0yRENGUXBMajdJeU1YQWFlWkdVZUpPMFdfbXBIaXpjZWNZa3F5dG9MMUE0a0JoR2E3X1BwTzdnSGMxbTdhV2IyWlJtYWw1VUk0SA?oc=5",
+   "description": "",
+   "pubDate": "2026-11-26T18:55:00+00:00",
+   "source": "dna.fr",
+   "raciste": true
+  },
+  {
    "title": "PSG-AS Rome : le club parisien vérifie des signalements de cris de singe et de saluts nazis",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWFsOTBNUUp1enlGcGJJZG1scnczaVV6RDRJY3l5cUs0a0RwTVZxZzc1cHVRUjduZWJBcm1nZmpDQXU0LXZVT2JoNzR3aUphM0N3X194WG1pT2w0TFFMMjlpSVJvM0xKa0UwbENreFZYMnZNTEJTamYtTW9UUHhJaUVOVDNraTFhLVVnSk1MN014VnNmajJlUUNsNzhmeFlCV3ZGVTBvdm04TlhMTnVPRWIxLXVsSndiaDJBZGhPZ1g2N0ZnUHlmakpMeEJJZw?oc=5",
    "description": "",
@@ -521,14 +601,6 @@
    "description": "",
    "pubDate": "2026-11-26T09:20:00+00:00",
    "source": "MadeInParisiens",
-   "raciste": true
-  },
-  {
-   "title": "Ligue 1 Martial Godo victime de commentaires racistes, le Racing Club de Strasbourg « condamne » fermement",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnFTOXdIdGNzN29PaDNiZTdLZ0xScm9HRHJYU1RTUnpub2tZbDN1bl9iaFZBRU9tbGJOX284NG1zeVFsRkdIOVlOaU1yNTBabXNtUHB1eDlEd1RnbnJwT1Jsam5uZVNRNUpHcTVZd1lqRkthb0NSRDJMMlJPSG0yRENGUXBMajdJeU1YQWFlWkdVZUpPMFdfbXBIaXpjZWNZa3F5dG9MMUE0a0JoR2E3X1BwTzdnSGMxbTdhV2IyWlJtYWw1VUk0SA?oc=5",
-   "description": "",
-   "pubDate": "2026-11-26T06:56:31+00:00",
-   "source": "dna.fr",
    "raciste": true
   },
   {

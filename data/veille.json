@@ -1,8 +1,72 @@
 {
- "maj": "2026-11-29T17:51:55+00:00",
+ "maj": "2026-11-30T00:17:09+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 436,
+ "compteur_racisme": 443,
  "incidents": [
+  {
+   "title": "La colère de l'OL contre l'arbitrage - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-matthieu-louis-jean-sagace-contre-larbitrage-dol-monaco",
+   "description": "Ligue 1 ; J12; OL-Monaco (1-3). La colère de l'OL contre l'arbitrage. SW. le ... Des ultras de la Lazio déploient une banderole raciste envers les ...",
+   "pubDate": "2026-11-29T23:28:19+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "L'OM s'impose à Auxerre et monte provisoirement sur le podium - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-en-superiorite-numerique-pendant-45-minutes-lolympique-de-marseille-simpose-face-a-auxerre-et-monte-provisoirement-sur-le-podium",
+   "description": "... Ligue 1 à égalité avec ... Logo de l'équipe Lazio Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais.",
+   "pubDate": "2026-11-29T23:10:18+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Les mots doux de Moussa Niakhaté pour Carlos Vicens",
+   "link": "https://www.sofoot.com/breves/ligue-1-moussa-niakhate-chante-les-louanges-de-carlos-vicens",
+   "description": "Ligue 1 ; J12; OL-Monaco (1-3) ... Logo de l'équipe Lazio Des ultras de la Lazio déploient une banderole raciste envers les supporters marseillais.",
+   "pubDate": "2026-11-29T23:08:14+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Grande première pour Amine Gouiri - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-avec-son-but-face-a-auxerre-amine-gouiri-marque-lors-de-six-matchs-consecutifs-pour-la-premiere-fois-de-sa-carriere",
+   "description": "L'attaquant algérien se replace également au classement des buteurs en Ligue 1 ... Des ultras de la Lazio déploient une banderole raciste envers ...",
+   "pubDate": "2026-11-29T22:18:01+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Jules Koundé n'a pas aimé GTA 6 - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/jules-kounde-na-pas-aime-gta-6",
+   "description": "Ligue 1 ; PSG-Lorient. Aujourd'hui à 12:57 Warren Zaïre-Emery écrit l ... Des ultras de la Lazio déploient une banderole raciste envers les supporters ...",
+   "pubDate": "2026-11-29T20:41:41+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Warren Zaïre-Emery écrit l'histoire de la Ligue 1 - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-warren-zaire-emery-est-devenu-le-plus-jeune-joueur-de-lhistoire-a-atteindre-les-200-matchs-en-ligue-1-dans-un-meme-club",
+   "description": "Ligue 1 McDonald's® - France . Aujourd'hui. 20:45. Lyon - Monaco. 2.20. 3.40 ... Des ultras de la Lazio déploient une banderole raciste envers les ...",
+   "pubDate": "2026-11-29T17:59:58+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Mieux vaut un singe qu'un fasciste, à vomir\" : des élus de Marseille choqués ... - france3-regions",
+   "link": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/mieux-vaut-un-singe-qu-un-fachiste-a-vomir-des-elus-de-marseille-choques-reagissent-a-la-banderole-de-ces-supporters-italiens-marseille-sales-singes-3457928.html",
+   "description": "Des ultras du club la Lazio Rome ont déployé ce samedi, à Turin, une banderole raciste visant les supporters marseillais, en soutien aux fans du ...",
+   "pubDate": "2026-11-29T17:47:12+00:00",
+   "source": "france3-regions.franceinfo.fr",
+   "raciste": true
+  },
+  {
+   "title": "Football . Les deux frères de l'Athletic Bilbao, Nico et Inaki Williams, victimes d' insultes ...",
+   "link": "https://www.ouest-france.fr/sport/football/espagne/football-les-deux-freres-de-lathletic-bilbao-nico-et-inaki-williams-victimes-dinsultes-racistes-lors-dun-match-a-malaga-372af702-ebd4-11f1-bb2d-c71dc7920c2a",
+   "description": "Ce samedi, son frère Inaki et lui ont été touché par des insultes racistes de la part de supporters de l'équipe de Malaga, au stade de la Rosaleda. « ...",
+   "pubDate": "2026-11-29T17:32:44+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
   {
    "title": "Ligue des champions. Suspicion de propos racistes et saluts nazis lors du match entre le PSG et l’AS Roma, des faits non confirmés",
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSzA4NV9kOXZPVDlac0RBZDNSLXBQaHVGdlNTVjdoYTJoYlFrQXFBVVBXbEdIVGlUX2pzMHExNGEycVB4V3FnenlHN0I3N3F5Vnd3blR4eWhMZTh2N1UzSUR5S05hRkJRanVwSlpxeTJYU0Y1TU51UlNXV3ZuX1pkT09nQmIwb1dmYlpFbVR3enJULXIxbjVxNmE3STcxNEJNZVFMOVd1RjlmY3pKSkxZSV92alBQRkptMlB5V2tuMGVjMHVLV09KemwxanNBX3pBOVp3MkI1bkhMcDB3Wl9sMVJhb3dQUkp0cUF3QnQ4dXJiRkhTY05wVDlKTkdfdENabmJFcFhQTVJIT2o5bWpLX2FGUUJiUGtBLUFlSmxiNl9kYTNBYmpkQ056bzlwd1ZIeFkxRTFRWmRISmZD?oc=5",
@@ -10,6 +74,14 @@
    "pubDate": "2026-11-29T14:20:13+00:00",
    "source": "Ouest-France",
    "raciste": true
+  },
+  {
+   "title": "Les comportements racistes des supporters de la Roma pas confirmés",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTFTRVlHN1BITU0wS2p4X09HTzV3VXcxYnZ3TTRUY2FSaEtYdnJRbHNXWml6Q21WOV8tb0FmakRZZlA2WldLU084SVpZR1hsdUtlUHNSUDhCVHkyT29uYTRkV2kzaHJWSEhFS0pwMzlSUzB0ZFFDWkZ4cnkwRWR5eld5ejZ3dzVKTXMxRER1QklYNmpmZi1GMGxqb2zSAaIBQVVfeXFMT01XS2NPenZFNy1IM3FEMEItY21mQ3FSdGk2cGJfMTdLb3l1NVpvdVVvdzdEbEg2U21lWlhjRzUzNFN5eHZXbHlJbXRUbUhoSGdlQ1ZfeDVrVF9wWXlDaHdyaktFb0NRQjQ0OVU0MlpodWVRYkF6YV9Zc2NQNi1hcWVXdWgyLVZLRzkxbUlqU0tvcVpweVEtYUhNR3RWdk04Z0pR?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T14:16:39+00:00",
+   "source": "Canal Supporters PSG 24-7",
+   "raciste": false
   },
   {
    "title": "«Marseillais, sales singes», le message raciste adressé par les supporters de la Lazio à ceux de l’OM",
@@ -65,14 +137,6 @@
    "description": "",
    "pubDate": "2026-11-29T10:20:00+00:00",
    "source": "ladepeche.fr",
-   "raciste": true
-  },
-  {
-   "title": "Football. Les deux frères de l’Athletic Bilbao, Nico et Inaki Williams, victimes d’insultes racistes lors d’un match à Malaga",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORGR0dFJZZWlJUHNVU3pNNEJWTGpQWEwzMURtUVJGcmZTNU9qNHMxNi1laloyNzBMZUR6czgtYXFMUUdVQlRMQjBtaHA1eTRzNlpPQWE5eDJQX0NaRk9KSXFEOHFmaUtIck9hd1JBLTQ5T0I1NzlBZ3R5UFVhRWEyUW9XNDVrODZheG5DNDRGQmQyVUI1LUxuMjh3WUdaTFMxSzFydkJfRmpCYkgzUDlseENhX0dqN0dQNTRIeEpVcjJ0RTFfN3YyZktDSkxCR2kyNFhBTFgzMnJ1eFBtUFoyZ0paUlJFdzVrd09mU04ydzJHZnZ4S1lhTl85T19vdGlfakI2V0JBX1k2X3VDSTBLSEVET2MzeGd0dWEzQzdSQlltYmNJTGE5YTBOWC0yWGpK?oc=5",
-   "description": "",
-   "pubDate": "2026-11-29T10:01:10+00:00",
-   "source": "Ouest-France",
    "raciste": true
   },
   {

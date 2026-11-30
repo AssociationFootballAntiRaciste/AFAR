@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T00:17:09+00:00",
+ "maj": "2026-11-30T08:41:26+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 443,
+ "compteur_racisme": 445,
  "incidents": [
   {
    "title": "La colère de l'OL contre l'arbitrage - SO FOOT .com",
@@ -41,6 +41,14 @@
    "description": "Ligue 1 ; PSG-Lorient. Aujourd'hui à 12:57 Warren Zaïre-Emery écrit l ... Des ultras de la Lazio déploient une banderole raciste envers les supporters ...",
    "pubDate": "2026-11-29T20:41:41+00:00",
    "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Les supporters de l'OM qualifiés de \"sales singes\" dans une banderole raciste des ultras de la Lazio Rome",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNW5UV2dSTHNNWFRubGhMa1REdEpDSVBDSWxNV0t0bHI2VXZnWXlKMVJYeHBYRmVqZjBJbGtDd1ZRbVBkbVFRLXI1b2FwR3JRamJOSzBJR2xpQUhKWk1EY25xTkNESHR5cTFoekh4My1nTG9MZkJVc2R1MGlCOVBzR0FFN1ZFMlU3ZmhLQnRpMXVaQ01ReTNPMXp6Yy1KdDJTTkpILWYtMV9ndTIzMWdDbndyc2FFOXE2Z2dVSG9LZFdWWGQzVW1QMVFNWkNDWmlCOVJkaEVrVXNpVk5rWGhSSnJBakNYZGNnZjNV?oc=5",
+   "description": "",
+   "pubDate": "2026-11-29T19:04:10+00:00",
+   "source": "La Provence",
    "raciste": true
   },
   {
@@ -409,6 +417,14 @@
    "description": "",
    "pubDate": "2026-11-27T14:33:19+00:00",
    "source": "La Dépêche du Bassin",
+   "raciste": true
+  },
+  {
+   "title": "OM-Sofia : \"ils ont provoqué en faisant des signes nazis, des cris racistes...\" réagit un supporter marseillais",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWg3TnZkRF9udXV0X2ZFUlgxandyQjgxRzZRejdjLVBvbVNCbkVuYUpkbHFuLXVzaFhBS2pKVlMtYXBnWXU1RmJMczZLTURhdWMxQW0xQmc0RUJnN0stZlVucFFKRVNHNmJsWWdIQzFiT2o3Z0tYR1VOV3FrVlpFRGt6UHZKT1FHdGh1akdCNWVYYzJ4dUJSNnpnbTNBU0tSMWN5MGtaeTB4bjZmUndJYWVNa1JYRFhwUXJ1WGlpemNKVVNLUDBN?oc=5",
+   "description": "",
+   "pubDate": "2026-11-27T14:15:00+00:00",
+   "source": "Radio France",
    "raciste": true
   },
   {

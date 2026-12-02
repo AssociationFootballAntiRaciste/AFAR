@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-01T16:05:25+00:00",
+ "maj": "2026-12-02T15:07:46+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 462,
+ "compteur_racisme": 463,
  "incidents": [
+  {
+   "title": "Le père d'Antoine Griezmann se retire de Mâcon - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/le-pere-dantoine-griezmann-se-retire-de-macon",
+   "description": "... Ligue 1 - Enquête sur un drame français. Couverture alternative. à ... Les frères Williams victimes d' insultes racistes à Málaga. Liga; Málaga ...",
+   "pubDate": "2026-12-01T23:45:32+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
   {
    "title": "Comment Julien Lachuer fait fructifier l'héritage d'Eric Roy à Brest, étonnant quatrième de Ligue 1",
    "link": "https://www.lequipe.fr/Football/Article/Comment-julien-lachuer-fait-fructifier-l-heritage-d-eric-roy-a-brest-etonnant-quatrieme-de-ligue-1/1747601",
@@ -1796,19 +1804,19 @@
    "raciste": true
   },
   {
-   "title": "Trois matchs de foot amateur arrêtés dimanche, quelles solutions pour exclure les racistes des stades",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTXhSeDJ0eFBYQ0NqYjRhdnBjZ0JUTW82SExPVUw3em5JcnN4Z1M3QUxzeFM5MUdYQ2ZSR3RpWnRRNVIwYWtSU1pESDN3bDkyd1ZvYzdJZXExYTY0Ym8xazBkQ0JnMXVORVMxMTRoWmhDUURLX2F3b3NpU3lqamtZVW1yY2NObThlam80b1ZUT0ZiMmhmcVUzdGV2Z2cwNUcwNzVMeTZNcXY2R0F3T0E2eEh6QjhCVlFpeWVheEs0U1JVZTFQUUphX0Eybnl2cUUz?oc=5",
-   "description": "",
-   "pubDate": "2026-11-10T08:00:00+00:00",
-   "source": "La Voix du Nord",
-   "raciste": true
-  },
-  {
    "title": "Arques : l'adjoint aux sports suspendu après des propos racistes en plein match de foot",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3lWeTVJMXB5QkZhSGNXaUh4ZkdvdlNQb3dZT1l4RHJoSXpFaDM3dHdoMWpiN29PZjRWVHVCT3BaZ2NpZXh2STg0bnl6WDg3XzliamRYbWhWY3NTYkNyNXd0VXY5QjA5ZWFwS0J2ZHpyMnV0V3JGenNCTDZyLUNGejNyWEFlU2l6LU54RHpxUF9IT2prcmlLQkYzUWt4RjNhT1pLa2pYcnFUVHpi?oc=5",
    "description": "",
    "pubDate": "2026-11-10T08:00:00+00:00",
    "source": "Delta FM",
+   "raciste": true
+  },
+  {
+   "title": "Trois matchs de foot amateur arrêtés dimanche, quelles solutions pour exclure les racistes des stades",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTXhSeDJ0eFBYQ0NqYjRhdnBjZ0JUTW82SExPVUw3em5JcnN4Z1M3QUxzeFM5MUdYQ2ZSR3RpWnRRNVIwYWtSU1pESDN3bDkyd1ZvYzdJZXExYTY0Ym8xazBkQ0JnMXVORVMxMTRoWmhDUURLX2F3b3NpU3lqamtZVW1yY2NObThlam80b1ZUT0ZiMmhmcVUzdGV2Z2cwNUcwNzVMeTZNcXY2R0F3T0E2eEh6QjhCVlFpeWVheEs0U1JVZTFQUUphX0Eybnl2cUUz?oc=5",
+   "description": "",
+   "pubDate": "2026-11-10T08:00:00+00:00",
+   "source": "La Voix du Nord",
    "raciste": true
   },
   {
@@ -5766,7 +5774,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=AFAR+football+racisme+when%3A30d&hl=fr&gl=FR&ceid=FR% : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

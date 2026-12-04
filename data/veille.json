@@ -1,15 +1,103 @@
 {
- "maj": "2026-12-04T09:41:04+00:00",
+ "maj": "2026-12-04T20:51:09+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 469,
+ "compteur_racisme": 477,
  "incidents": [
   {
-   "title": "Le président de l'OM parle des « saluts nazis et cris de singe » des supporters du Levski",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmlPNDRBSnRpc1labkFTd0VSZGhtTDlnWElrLWVEYjA1VGZQWUlxeEVsN1M5R0hpdDlZZ1Z5Ui03X3BTY2NtYklUNndjLTdfUHZBdzZHMl9MZVNCcHozVHR1MWI5YklzOFdzSlhQaGxORGxmenA0SU1GT25tRERxMW5YVWJFWkJnQlFJcVFTY0RXVGpsaW5LMXZDTVJ0NV9j?oc=5",
+   "title": "« Nous avons profondément honte » : des footballeuses néerlandaises rattrapées par des commentaires racistes datant de 9 ans",
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZkQ0dWRDRFY5dktxd2dyMS16N2t5NjRFRHpSdUx0ZUQ5UE5XRHJ4TTh4cnlRY2VmLWxseHR6THc5T2U4UGtYV2xDNFItakRlYUZLMXVjVXNYangzLWE1eGkxSU14Y1BIOVRwU0F6WmNmdm9MRy1UcFlicmxzZHZhWlFoU1pNQjBEZ0hTWURSd2hYY3VnaGF2WVFzMHRzb1ljZ1V2dGFxT256b1dpN0gtMmUwVXg4blhZU05nVHIxenFaS1pFaHp4TlJOb2YxdTN4WXNLUGZyUG1ibzZDRGtPT0pZS29SNTBIOFIwa0M4b3JRZnF3eTdrWmpBYTFoemFXRElQdHRYc1N0RXZ4bU9LLWc3T3Y4eWJycHljX0pHeTRodF9iV2pMTVdfVXZ1X2xWOHk0SzdNcmFXZw?oc=5",
    "description": "",
-   "pubDate": "2026-12-04T08:01:09+00:00",
-   "source": "SO FOOT.com",
+   "pubDate": "2026-12-04T18:15:39+00:00",
+   "source": "Ouest-France",
+   "raciste": false
+  },
+  {
+   "title": "\"Un déferlement d' insultes racistes inacceptables\" : polémique après un match de football ...",
+   "link": "https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/un-deferlement-d-insultes-racistes-inacceptables-polemique-apres-un-match-de-football-feminin-les-deux-clubs-se-renvoient-la-balle-et-saisissent-les-instances-sportives-3460766.html",
+   "description": "Ligue 1 (Nouvelle fenêtre) · Directs (Nouvelle fenêtre) · Voir plus de ... \"Un déferlement d' insultes racistes inacceptables\" : polémique après un match ...",
+   "pubDate": "2026-12-04T17:53:42+00:00",
+   "source": "france3-regions.franceinfo.fr",
    "raciste": true
+  },
+  {
+   "title": "Le coup de cœur d'Ethan Mbappé, c'est Michael Olise - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/lille-le-coup-de-coeur-dethan-mbappe-michael-olise-plutot-que-son-grand-frere-kylian",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.00. 3.25. 2.19 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T16:39:47+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "\"Un déferlement d'insultes racistes inacceptables\" : polémique après un match de football féminin, les deux clubs se renvoient la balle et saisissent les instances sportives",
+   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRmpZSklyZU1ZQ091VkhHWk1qMlFZeVpQTFJSYnYyTFdZQkFKa0x0ZFV1ZEVRVmxYdUV2SU9FS2pJaEJEbGxKblpyZ19RQ0Y0eFVBMjFkRGE5bWYyaDEwWXl5dDR0eEwzZFNudElOc1JHZUNoMk9PVmF3UWFvWkJad0RnRVQ3U25iZWpqWWlGel9DaG05VEV1eDlRUHdVOXdJQXRIWVhVNXU1YVNhQ0ZLQkd2WUIyM0V4Z2Jya1oxTkRDUC1vcVg4empaaFIzbnBYY1IweU1zSi12Q3ZacnlMc0ZSVVlWNWZ4aEp2dU85YUFTSXhwWXpWb010Um5BMkwzOUJLYk03RDVEOVROOXpsdmRaZWRBd2FOendaMkF6WG03SG1lRVYybzFSN0tYcFNpV2VqZ01DM3k2QndaaW1SNEpZSU12R2NwTTRGSXdnRjctV0Zza2hISG85aHUwb2FVaHBTazlpbFA1SUlFZW5abGFHZkQwQQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T16:23:09+00:00",
+   "source": "France 3 Régions",
+   "raciste": true
+  },
+  {
+   "title": "Bruno Genesio rappelle qu'il apprécie beaucoup son effectif - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/olympique-de-marseille-bruno-genesio-apprecie-beaucoup-son-effectif-malgre-labsence-de-recrues",
+   "description": "Dimanche, face à Nice (coup d'envoi à 20h45), l'OM revient au Vélodrome en Ligue 1 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T15:46:06+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Olivier Pantaloni n'arrive pas en pleine confiance avant OM-Nice - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/olivier-pantaloni-ne-fait-pas-le-voyage-a-marseille-plein-de-confiance",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.15. 3.30. 2.13 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T14:23:08+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Bradley Locko se reconvertit pizzaïolo - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/brest-la-belle-surprise-de-bradley-locko-pizzaiolo-pour-un-soir-pour-surprendre-un-jeune-fan-brestois",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.20. 3.30. 2.11 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T14:04:48+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "PSG : Le club porte plainte contre X après les incidents racistes face à l’AS Rome",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDVXb0o0QzQwTGxvenpOc3B0RDdrMzA1dG14QmpqU183aXRFcGR2S1BxbFh0NUdfcU9NV0dxUGdHOHdCNlR0dDc2Umx4V3lQNDBDZkRDNldVdWQySHJoaFNNQmtLeHJLcVVhTERZX2dKQWM0SC04VUc2X1hxeWZjb0pTcWV6U29zOHpEQlktRlF0azJXWE85cHJFbUY3elFIWkZFYURzU3FMcF9CSFFzazZqY21wZm5FT3pR?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T10:20:00+00:00",
+   "source": "Mediasportif",
+   "raciste": true
+  },
+  {
+   "title": "Des commentaires racistes de trois joueuses néerlandaise sur un post de 2017 ressurgissent",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYURjQTQ4Y0U4ZXVJY0NPZGw0bFVraFlWdk9XVFlPcGQ3czhsQWMyX2xzLWowLVY5OWFBTEtnWFdjTE03N0lHOTk3TzlzS1laUUlUa1VPTjVGNWRBZ29Tb2xnM0wwakJpZmNpVktJMTZuZlY2ejJHN1pqbHpOR1AtLUlhdm1yNHdxOWZhbDhqX2x6SmljMjVScmdKRHZuM0FWcDd5RFZLSE9MT05JdlpxWmtiQmxhTDkzUGpuYzUtZG1xUjlpaU9DaUdlU2VEQnZmRWlmaVhIQl9HX3Y5bGlkN093TQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T09:37:01+00:00",
+   "source": "SO FOOT.com",
+   "raciste": false
+  },
+  {
+   "title": "Cristian Cásseres, le petit taureau des Violets - SO FOOT .com",
+   "link": "https://www.sofoot.com/articles/toulouse-fc-cristian-casseres-le-petit-taureau-des-violets",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.10. 3.20. 2.15 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T09:21:21+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Le président de l'OM parle des « saluts nazis et cris de singe » des supporters du Levski",
+   "link": "https://www.sofoot.com/breves/om-levski-le-president-de-lom-prend-la-parole-apres-les-affrontements",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.10. 3.20. 2.15 ... Un match entre Disney+ et Bein Sports pour la Ligue 1 ? Droits TV.",
+   "pubDate": "2026-12-04T08:19:21+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Salaires, promotions, accès au métier… Malgré des progrès, les inégalités homme-femme ...",
+   "link": "https://fr.news.yahoo.com/sport/salaires-promotions-acc%C3%A8s-au-m%C3%A9tier-185350841.html",
+   "description": "sexisme - Bien que les femmes aient un niveau de diplômes en ... Toulouse-PSG : Sur quelle chaîne TV et à quelle heure voir le match de Ligue 1 ?",
+   "pubDate": "2026-12-04T07:04:02+00:00",
+   "source": "fr.news.yahoo.com",
+   "raciste": false
   },
   {
    "title": "Droits TV : deux prétendants après l'appel d'offres pour la Ligue 1 - SO FOOT .com",
@@ -620,6 +708,14 @@
    "raciste": true
   },
   {
+   "title": "\"Il y a plein de joueurs noirs en équipe de France, dont beaucoup viennent des colonies\" : la sortie raciste d'un sélectionneur qui se plaint de ne pas pouvoir appelé un joueur naturalisé",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZHF5c3pYU24yWC1faWNBT0dmRUlnRVNCNXNhRFliSUhoOF9ocU42c0o3NUJKS3pXMWNLX2RQdHJKamgtZnZGdHpVaHFaOEJhajVYOC1LTjZKX1dDZzdmVGhjeGpBTXhFSGhmUWxSbU5pcVdWMkY0akwyQkxxRkZxc2RGak8tZjRiOENsTVl3NGthY2hyaUVRanlONEtkblVrbnJ6c0JwT0hNUHBXeXF1RjJoR0gwazVXVF9NdHNPSHU3MzJOdmtIVUp5OGl0VVJXVDFSZFlxYUZxN0ZVemFuUWg2SEcwSUtXM3Y4clFfbks4c1RDVlliOVJ5QWpOZUJ0eS12ZEl6R1FZV2ZGbVg3RmY0Wm9xN1ZEVVRNMmZvNA?oc=5",
+   "description": "",
+   "pubDate": "2026-11-27T15:42:00+00:00",
+   "source": "ladepeche.fr",
+   "raciste": false
+  },
+  {
    "title": "Foot amateur : insulte raciste et bagarre générale en 2025, quatre joueurs condamnés à une amende",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeXo4ak9qR0lKTjhKUk15TFNxWDRYNC00cTh6aEhoaVJSUTVBRlpJT0RoNlNzcWpONVJuOHE2Y1pfMWZQb080UGV4amVlam1fY0tMRGYwc2pGYVVLMF9UVTVPMlZzWFl1dEdOYnhkQk16aDAtcXk2Ui1ObDlUcE5acFlodkhxTjRhWF9RWVhpVUFrWFZWcG16Z0R4S1V0ZF9iWUR2ajZ1WktIbEo5bjNPNmg3aWFTMGVlVlNfUFlUN2NqMnZpaWxNZ1BnbFlxa2JCczZFWm5aTHpQYzB5aTdaRVVINVlBcm1Ld295ekVR?oc=5",
    "description": "",
@@ -632,7 +728,7 @@
    "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUXk2SWs5dkVzdEZfUXVfVEhkdFV6b3N0YmxJZ1g5OEhVM2VJWFZVQThwNG1IZ0RkMW9kcndreTlZSkw1VThRVWs0S21WQ0F2SUlLYWRKZmpTWHQySEpRdlF1SXhZVWI0QzA3Y0ZhQW5jLWs1Nkh1RjU3RjRQTEdHYjdmdXp3aWZPZTljQ2RTWlRNM1lwbkpNMVpPSnFKQTF6cVFTMEI2cHR4VkY1REkwYW5LbjZFT003LW1JaFlDOS02MGt6ME5vZnlua25OX0hEUG9ITkU2cVhlaDBodUctY0Fwa21CQkNTSGZjUkd3dXhQN1pXSmIzZnhQU3dZYkZfWlphQWxkTmlsWW1mUDRZZ2FfZTVhTm9xSUV2SDJFeUI3enNRMDJ0elFKRHNFcTZaVVdNY252ZGdmTm5ZRU8zWkNhbWtJSDQ?oc=5",
    "description": "",
    "pubDate": "2026-11-27T14:50:41+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -759,7 +855,7 @@
    "title": "Ligue des champions. Plusieurs supporters du PSG dénoncent des cris de singe et des saluts nazis dans le parcage de l’AS Rome",
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNdUZnVDNra1lwLUtPOEVBalo2b1BxQzV2MEF2Tm1xdnkzaFkzRDN5WnNIV0xISENmQU5yeFFqdGMtYXRXU1F6WGxxWWljbnJVak5jUFRFaTNwdGlGRkU2UEZMN09MZGxNc3dGOFhFU0dSUkdsRUR2VERXLXQyWDVzYmNmeUxJWXlzUmFuUU5nZFhCU2FxZ0p5M2VXTWpKTG5Kd2VydGctNVJzM1ptMkJLcjI5RDFUU1NSeEoycVhScXlvNzdlbGNTT25FV0N3V0VGQVZfLXd5THJudUlMeWdsTG5iTWY2VERjOFZ3OElOSGJUYnItRGIzMkJZVlVxM1JuWS1SX2hoUDlURVlXNk1IOGh6ejFfTmZOSURvcGhxZWxrVGFCazdfV3MyaDRkcWxYLXVzNzVCTQ?oc=5",
    "description": "",
-   "pubDate": "2026-11-26T06:42:11+00:00",
+   "pubDate": "2026-11-26T08:00:00+00:00",
    "source": "Ouest-France",
    "raciste": true
   },
@@ -5838,5 +5934,7 @@
    "manuel": true
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "https://news.google.com/rss/search?q=banderole+raciste+football+when%3A30d&hl=fr&gl=FR&cei : HTTP Error 429: Too Many Requests"
+ ]
 }

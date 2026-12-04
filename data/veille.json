@@ -1,8 +1,72 @@
 {
- "maj": "2026-12-03T17:18:17+00:00",
+ "maj": "2026-12-04T09:41:04+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 463,
+ "compteur_racisme": 469,
  "incidents": [
+  {
+   "title": "Le président de l'OM parle des « saluts nazis et cris de singe » des supporters du Levski",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmlPNDRBSnRpc1labkFTd0VSZGhtTDlnWElrLWVEYjA1VGZQWUlxeEVsN1M5R0hpdDlZZ1Z5Ui03X3BTY2NtYklUNndjLTdfUHZBdzZHMl9MZVNCcHozVHR1MWI5YklzOFdzSlhQaGxORGxmenA0SU1GT25tRERxMW5YVWJFWkJnQlFJcVFTY0RXVGpsaW5LMXZDTVJ0NV9j?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T08:01:09+00:00",
+   "source": "SO FOOT.com",
+   "raciste": true
+  },
+  {
+   "title": "Droits TV : deux prétendants après l'appel d'offres pour la Ligue 1 - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/canal-disney-bein-sports-les-pretendants-pour-les-droits-tv-de-la-ligue-1-sont-connus",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.05. 3.30. 2.08 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-03T23:55:17+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Le président de l'OM Stéphane Richard évoque « des comportements inacceptables des supporters de Sofia » et condamne « les saluts nazis et les cris de singe »",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVHowX2M1aVJzYmZ4emJlbmVnOTdDNGtsdVhRdmFLYllWTDdjZmVfQUxDdFl4ZTJ3X0o4RWhSNXIzYnF3c3ZwRUMtTXBWZHNJRkpxZktmWGZLX1UwbnF3dFdrRk9xVFRMMW1QS2V2NnJxWnluTE9GYWJOa0w5Nm5DUl8wM2VBYWpya0VkemVhY0tvbXJ5MVFGUUVOYnI4TDZoSWs5RmtGMzFJeVlvRlNkWXRvemZlNHFnemNYdFVIeTBlZk9jQ1h4aEtPQ1BJRWpwczA4NDd2WW52UW1EcTZVWUllS2xPX1puOFFtcUpKS0I1VFd1ZnpXckRnQnE1RVNKVHVYalFERERkMFkxZlFoc05HOS1VZHpVWnpKcWdkWUdyU01rU3BUVQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-03T23:22:09+00:00",
+   "source": "L'Équipe",
+   "raciste": true
+  },
+  {
+   "title": "La France domine la Suède de justesse lors de la Coupe du monde par équipes mixtes",
+   "link": "https://www.lequipe.fr/Tennis-de-table/Actualites/La-france-domine-la-suede-de-justesse-lors-de-la-coupe-du-monde-par-equipes-mixtes/1748095",
+   "description": "Ligue 1 +. votre espace membre. voir tout. mes actus · ma ... je déteste les remarques disgracieuses à son égard donr certaines à la limite du sexisme .",
+   "pubDate": "2026-12-03T23:18:41+00:00",
+   "source": "lequipe.fr",
+   "raciste": false
+  },
+  {
+   "title": "Un club de football de Perpignan dénonce des propos racistes envers ses jeunes joueuses ...",
+   "link": "https://www.ici.fr/occitanie/pyrenees-orientales-66/perpignan/un-club-de-football-de-perpignan-denonce-des-propos-racistes-envers-ses-jeunes-joueuses-lors-d-un-match-amateur-2245490",
+   "description": "Le club du Racing Perpignan se plaint d' insultes racistes lors d ... Le district devra prendre ses responsabilités.\" Une dirigeante raconte ...",
+   "pubDate": "2026-12-03T18:45:52+00:00",
+   "source": "ici.fr",
+   "raciste": true
+  },
+  {
+   "title": "La surexploitation des footballeurs pros (encore) pointée du doigt - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/la-fifpro-devoile-un-rapport-pour-mettre-en-lumiere-la-surexploitation-des-footballeurs",
+   "description": "Ligue 2 BKT® - France . Demain. 20:00. Clermont - Metz. 3.00. 3.30. 2.10. Je ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-03T13:45:13+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Deux groupes ultras marseillais perquisitionnés par la police - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-europa-des-perquisitions-menees-par-la-police-dans-les-locaux-des-groupes-ultras-de-lolympique-de-marseille-south-winners-et-commando-ultra-1984-apres-les-incidents-survenus-contre-le-levski",
+   "description": "Ligue 2 BKT® - France . Demain. 20:00. Clermont - Metz. 3.00. 3.30. 2.10. Je ... Des ultras de la Lazio déploient une banderole raciste envers les ...",
+   "pubDate": "2026-12-03T11:08:50+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Raciste, blessé et pourri : comment les Blue Jays recrutent leurs joueurs ?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEFtVjN1dEt4bXM1MTkwaWwxWE4wTXRVUzdzYWFuYS1DWmYxVjFQMVVXdTc3LWJtRFAwS1dqZjJnSTMyT3M1aFh6ZkVKQjhqN0tMUjRfU1hyTkxWLXFvWGNqem1IaDhRdUJWQU5TWHRlaXl4M3loeHl6OG56VEtTb25QM1VON0ZWU1k5YzhvX0diTi1YZGVrOW1oa2JwYUMxZmdMaHdwcmtsTmYwekd6SEJNU0I?oc=5",
+   "description": "",
+   "pubDate": "2026-12-02T05:00:00+00:00",
+   "source": "Journal de Québec",
+   "raciste": false
+  },
   {
    "title": "Le père d'Antoine Griezmann se retire de Mâcon - SO FOOT .com",
    "link": "https://www.sofoot.com/breves/le-pere-dantoine-griezmann-se-retire-de-macon",
@@ -568,7 +632,7 @@
    "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUXk2SWs5dkVzdEZfUXVfVEhkdFV6b3N0YmxJZ1g5OEhVM2VJWFZVQThwNG1IZ0RkMW9kcndreTlZSkw1VThRVWs0S21WQ0F2SUlLYWRKZmpTWHQySEpRdlF1SXhZVWI0QzA3Y0ZhQW5jLWs1Nkh1RjU3RjRQTEdHYjdmdXp3aWZPZTljQ2RTWlRNM1lwbkpNMVpPSnFKQTF6cVFTMEI2cHR4VkY1REkwYW5LbjZFT003LW1JaFlDOS02MGt6ME5vZnlua25OX0hEUG9ITkU2cVhlaDBodUctY0Fwa21CQkNTSGZjUkd3dXhQN1pXSmIzZnhQU3dZYkZfWlphQWxkTmlsWW1mUDRZZ2FfZTVhTm9xSUV2SDJFeUI3enNRMDJ0elFKRHNFcTZaVVdNY252ZGdmTm5ZRU8zWkNhbWtJSDQ?oc=5",
    "description": "",
    "pubDate": "2026-11-27T14:50:41+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -1796,6 +1860,14 @@
    "raciste": true
   },
   {
+   "title": "Arques : l'adjoint aux sports suspendu après des propos racistes en plein match de foot",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3lWeTVJMXB5QkZhSGNXaUh4ZkdvdlNQb3dZT1l4RHJoSXpFaDM3dHdoMWpiN29PZjRWVHVCT3BaZ2NpZXh2STg0bnl6WDg3XzliamRYbWhWY3NTYkNyNXd0VXY5QjA5ZWFwS0J2ZHpyMnV0V3JGenNCTDZyLUNGejNyWEFlU2l6LU54RHpxUF9IT2prcmlLQkYzUWt4RjNhT1pLa2pYcnFUVHpi?oc=5",
+   "description": "",
+   "pubDate": "2026-11-10T08:00:00+00:00",
+   "source": "Delta FM",
+   "raciste": true
+  },
+  {
    "title": "Un joueur d'un club de foot de la Vienne victime de racisme",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUZ4emJGVWNyWHI2cUdxdlY5LUJGbk55UEsyd1dVbG1YN2FxODk2SEQ2VzF3amQ4TFd2UW80dmswVTZHN2J5OE1paklDVHd2VUdKbWRvX0VsNHVORm05WElzSU9BV2FwQ0xtOUxIM1pTTVdMa3h4eVBtT01ydEJqREsxNEItWUxjaWxqZFFRVWl2X3MyQy1GcFdVb05aejRWV01ibnRQYmQ2S0xqYldNUG83V2thWjhuU0tuYUJzbjhZanhTeHgyS3l6bEo?oc=5",
    "description": "",
@@ -1809,14 +1881,6 @@
    "description": "",
    "pubDate": "2026-11-10T08:00:00+00:00",
    "source": "La Voix du Nord",
-   "raciste": true
-  },
-  {
-   "title": "Arques : l'adjoint aux sports suspendu après des propos racistes en plein match de foot",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3lWeTVJMXB5QkZhSGNXaUh4ZkdvdlNQb3dZT1l4RHJoSXpFaDM3dHdoMWpiN29PZjRWVHVCT3BaZ2NpZXh2STg0bnl6WDg3XzliamRYbWhWY3NTYkNyNXd0VXY5QjA5ZWFwS0J2ZHpyMnV0V3JGenNCTDZyLUNGejNyWEFlU2l6LU54RHpxUF9IT2prcmlLQkYzUWt4RjNhT1pLa2pYcnFUVHpi?oc=5",
-   "description": "",
-   "pubDate": "2026-11-10T08:00:00+00:00",
-   "source": "Delta FM",
    "raciste": true
   },
   {

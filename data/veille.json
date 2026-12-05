@@ -1,14 +1,30 @@
 {
- "maj": "2026-12-04T20:51:09+00:00",
+ "maj": "2026-12-05T02:54:33+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 477,
+ "compteur_racisme": 480,
  "incidents": [
   {
+   "title": "Une victoire pour Paulo Fonseca ! - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/portugal-le-sporting-de-paulo-fonseca-renverse-maritimo-a-dix-contre-onze",
+   "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.20. 3.30. 2.10 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
+   "pubDate": "2026-12-04T23:28:47+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Luis Enrique est toujours aussi fan de son PSG - SO FOOT .com",
+   "link": "https://www.sofoot.com/breves/ligue-1-apres-la-victoire-contre-toulouse-luis-enrique-est-toujours-aussi-fan-de-son-psg",
+   "description": "En ouverture de la treizième journée de Ligue 1 , le Paris Saint-Germain a disposé de Toulouse. ... Un gamin de 10 ans balance des insultes racistes ...",
+   "pubDate": "2026-12-04T22:18:41+00:00",
+   "source": "sofoot.com",
+   "raciste": true
+  },
+  {
    "title": "« Nous avons profondément honte » : des footballeuses néerlandaises rattrapées par des commentaires racistes datant de 9 ans",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZkQ0dWRDRFY5dktxd2dyMS16N2t5NjRFRHpSdUx0ZUQ5UE5XRHJ4TTh4cnlRY2VmLWxseHR6THc5T2U4UGtYV2xDNFItakRlYUZLMXVjVXNYangzLWE1eGkxSU14Y1BIOVRwU0F6WmNmdm9MRy1UcFlicmxzZHZhWlFoU1pNQjBEZ0hTWURSd2hYY3VnaGF2WVFzMHRzb1ljZ1V2dGFxT256b1dpN0gtMmUwVXg4blhZU05nVHIxenFaS1pFaHp4TlJOb2YxdTN4WXNLUGZyUG1ibzZDRGtPT0pZS29SNTBIOFIwa0M4b3JRZnF3eTdrWmpBYTFoemFXRElQdHRYc1N0RXZ4bU9LLWc3T3Y4eWJycHljX0pHeTRodF9iV2pMTVdfVXZ1X2xWOHk0SzdNcmFXZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOS1Rydng1d3pLM1Z1S1ZHY1c4akdjSnd6RDhKTTVZNzE4dUlSWFk3MUhEaHZheGY3SlBMV3R4NUswT2N5aFJQMjVwYXJVaFdqdkRlRW5wRUlKY2ZxcDJLX1ZoQnlON3pOSWtPc1luaElDMzBGRHBqM0NYNnJJMVhUWWFoYlNjakRBSEVLOU8xTkZjMEpGejA4QkVyczFIaTk3cXB2bTc3aE53d0ZwMjhTcVFGSnk4NV9oXzlNWEVYSHhBLWtFTV92R2VzbldKRWtjWGZXSDBac0x2WW9vTEg5NDI4eS1Va0tvaTlSdjNsUk9JbURpcWZTOU5ZTF9tMW0yNll2T3FHR2NLc1VGdk9oMG9R?oc=5",
    "description": "",
-   "pubDate": "2026-12-04T18:15:39+00:00",
-   "source": "Ouest-France",
+   "pubDate": "2026-12-04T19:15:00+00:00",
+   "source": "maville.com",
    "raciste": false
   },
   {
@@ -41,6 +57,14 @@
    "description": "Dimanche, face à Nice (coup d'envoi à 20h45), l'OM revient au Vélodrome en Ligue 1 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
    "pubDate": "2026-12-04T15:46:06+00:00",
    "source": "sofoot.com",
+   "raciste": true
+  },
+  {
+   "title": "Des propos racistes secouent le football néerlandais",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb09fTVdhNzhTMTkxNWZGWTZCVThBS0JfdFJhb0hsX3M1eHpfd1EyQmE0ZFhXZUlzNW1zOEVDSDNCcmtpd3JyTWMzN2FwaDZMbXMxa2x3QUdHT29zaFI4Tm9qVTJiSzRfMG9nSFRueS1RbGxzSko3dVloR3JxRzkzWlA1RmVzSnJzOFdaMzNZYXBxd19BSEZaZEk0ZkdGVkZCLXFRR25yZ1UyNDFCOGZXWnZUWDlRVGs?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T14:37:53+00:00",
+   "source": "KarloBag.eu",
    "raciste": true
   },
   {
@@ -5934,7 +5958,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=banderole+raciste+football+when%3A30d&hl=fr&gl=FR&cei : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

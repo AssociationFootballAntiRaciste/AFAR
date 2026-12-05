@@ -1,8 +1,72 @@
 {
- "maj": "2026-12-05T11:57:51+00:00",
+ "maj": "2026-12-05T20:29:53+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 483,
+ "compteur_racisme": 485,
  "incidents": [
+  {
+   "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWkE3ZEdqSjlGNzVHY2N4cXZyTFdTYnVsYS1UYmdOaENaQ3Z2NmpWMnRqTWthM3JBd0d6bEpsVDVDcmZSUGpCUGxnTE5YMjVaQVRzZ1VFSGcwUW9nZC1Yb0xzcTltZERCOW95cWNzeGU1ckVFQVhpbGJ3cmlsZWJhbEdibl9keHo4SmVaSldUb1M4Zl9FUnVmUlpXUzlFRzlDVGh6aUpyaG5ycVVaVTFUMEliVF91dTcxQ2tqaC1HVW9wc0gzaGNZLWZuYy1vYmtLRnA2T0RSSVY5X0VIOEVFemlrSFNJQ3VuN0wtWGVwVTY0RVVtV1FVOA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T19:49:00+00:00",
+   "source": "MadeInFoot",
+   "raciste": false
+  },
+  {
+   "title": "Insultes racistes , salut nazi, menaces de brûler sa voiture : un chauffeur VTC agressé par un client",
+   "link": "https://france3-regions.franceinfo.fr/normandie/calvados/caen/temoignage-insultes-racistes-salut-nazi-menaces-de-bruler-sa-voiture-un-chauffeur-vtc-agresse-par-un-client-3460733.html",
+   "description": "Ligue 1 (Nouvelle fenêtre) · Directs (Nouvelle fenêtre) · Voir plus de ... Insultes racistes , salut nazi, menaces de brûler sa voiture : un ...",
+   "pubDate": "2026-12-05T18:00:56+00:00",
+   "source": "france3-regions.franceinfo.fr",
+   "raciste": true
+  },
+  {
+   "title": "Football. Les principaux groupes de supporters de l’OM appellent à un rassemblement contre le racisme avant le match contre Nice",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWi0zbmwzOExEb1pWNmJKSXduWmZpaEdfZTJJZWpVWkRMNk1fc2xPQzhMc0FlOXZBT0U3cGlFczI3ckp1QlFXYTVncGllbkFrbS1XNDdsbXdtamN1ZUlILVJ3SWZTUS02eGdmeW1GYlNqdndxSFlkZk5vbWdkUE1idGRNNFh3eGlpTEFRMjJ2czM5alI0X0haSzdVR1hNczBOTVhPWUp3NnlubmFpRG1YeS1pbXRBV1NqRm5ncTZ0d3I5bGNEOU95aVo5eDRnVXQ4YVhTNk5lZjNFQTFqSWZfZlc3aVd3REJvX1h2UUVsYm51elB0cEN1MEF0OXRHQmFkdXdpMExmVWtBX2duZlp2YmZOd1dKc0pF?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T17:30:00+00:00",
+   "source": "maville.com",
+   "raciste": false
+  },
+  {
+   "title": "Violences avant le match OM-Levski Sofia : les supporters marseillais appellent à un rassemblement contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdVFaaktCQ3dHYzlxdUpucTJWNElzcHZ5OE56eTlYcGpOYXF0MjJ5ZXB5cnF5TjZ6RHpwZUljeVlaeXg0dzJWcVRsclJrbHdQX1VGSnVtRTdWWHFacTY2TkRwTWg2Q3ltd28wcW9ObE0xcFFhTzJVbEg3TGI0Y1hGc05nZ3o4RjF3cG9zdll5RWZ2TjdOQUpFeC1QTTNEX2ozcFZOQldnU01sWE5WSFRnUEYzcnpBMUtpMkRrNjhzai0xcDhXSkpWTDlXZDVpd0ZkbDB3dFVGc2FsZ0hnYWFfN3p6czJ2di1WLXFnZldHalJWa0RHN0NoYg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T17:22:18+00:00",
+   "source": "TF1 Info",
+   "raciste": false
+  },
+  {
+   "title": "Les supporters de l’OM se mobilisent contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFB3djZQMXQwZ0pSNzhUdE1faWtRSnZ2WHZNYVVka1AyQnR2UDhNOE00dHlTUmNsQWtmLUQ0MGlpQzRwUE1RcXJEbnJkT0ZJVVo4bS11THhIeXMtR09lT21Jd09SenZoTFpXdmVuZzFqZjJMMnlxS09YcGVOTHVEWjNCM2xScGxDVDFjVXFJdkxXSVhqZHI4RTJJRUt0cDhmWGQ1VQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T17:02:00+00:00",
+   "source": "www.lamarseillaise.fr",
+   "raciste": false
+  },
+  {
+   "title": "Ligue 1 : les supporteurs de l’OM appellent à un rassemblement contre le racisme avant le match face à Nice",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaGpXaVZvTWV3Y2M5T3dvWDRGd0Y2RUQxNjRUWUdJZ2luR1BwaEFRTVVvZmdrc3Q4d1RDX2MtdGViZUtYMlphRHd5ZXFpRzJmcWhaN2J2VFgtNUI5NElYdG81TExLZWJsVTFvekR1ejB1d291ai1KbkVBYmU1dWtCRzRMRmIxU3BpT3JyMUk2R1BxVXNSaWlncXQ5dkZJcThJcGp1VnhOMDBsUldvc0JqbmdVWHNYcVg4SWIyMW80MG1BR3E3SW1iSnZCTkh4TzBXUjRYaEVEc1hOc2JZZkpxbVp1ZEtjLWhRRFlWWTJ0NlZVc3FVWUF2aUpkNmF1UkJGdVpmWTM5NEJINDY3Uy13OA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T17:01:00+00:00",
+   "source": "Libération",
+   "raciste": false
+  },
+  {
+   "title": "Après le chaos et les saluts nazis face au Levski Sofia, les supporters marseillais s’unissent contre le racisme avant la rencontre face à Nice",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQd0sxRUROOGw4Y3JabDl0ZnNXRUNpM3hHY250NXIxb1d3VnlPRWkxdExUYjMtTzNibnExdFJTXzlfd2s0T3NkZnh3dmM1U1FfTFUwY05oUHRIMjc1ZktsREY3OUcyT1hlaTFtSURVLXRaTW1lWFBqX0xhNUNkM0ZaYVdIdENpQXVRdmI2YW5aUmEzeFVIQThlSnh2cG45ekNyb0YxSHJKQVo5cFhRSVBoY3NIbzRoV2JWUDltNnBFYjFPMmpZSTdWNGhDelROWUtlVDh2bWJwb3ktdjBDRGxQRVV5eDBNM1JnbEFBTjFXclZnWjJxSXRWNDZRNHRxY1RyelNreHROR1puSzZnVWE1NkxEUHQ0STdsOWc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T16:28:00+00:00",
+   "source": "Midi Libre",
+   "raciste": true
+  },
+  {
+   "title": "Un rassemblement de supporters marseillais « contre le racisme » prévu avant OM-Nice",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV05GdFV6WE9Idk42VDZpSGYzUFNQZzFMUTVqaTNmc3ZKTVF0ZmhXZXM5NXNWR01lY3A1UDdJQ0lyMVZ0Vy1rcFdZRlctU1ROdjBqR0kwNDN1R1ZTNXRtOVJuSjVZUVg1SDA4ZjZncW8xUWFqM0FVRWh1dFF3SlNVcXFHUjd1LXlFUVhOcFMwTkNFbkQ1VUdMbWV0ZU5GZUFRSmlsUjQ1MEpnWElHWnc2Qmg4UDVrQVJVZ0ExWFlpWkZPMVFpbXdWaHVicw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T15:58:05+00:00",
+   "source": "L'Équipe",
+   "raciste": false
+  },
   {
    "title": "Comment le district de football du Var tente d'endiguer les débordements : son président ...",
    "link": "https://www.nicematin.com/faits-divers/comment-le-district-de-football-du-var-tente-d-endiguer-les-debordements-son-president-reagit-au-ras-le-bol-du-club-beaussetan-10770483",
@@ -2013,10 +2077,10 @@
   },
   {
    "title": "Un joueur d'un club de foot de la Vienne victime de racisme",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQnVYWkxZRFlvYlpRU2FxZkNqSVNCdEZ2Y1MwejNjMWUyMUVnLTBxNUE4cTNreFE4Y2ZOMmNGNXRGeVEtdF9Kcm9GWnpKTmpQWHQzenFqNWNhZnhnY3FkSnNLcDBKVV9sX19lRXBWdmhpMW9VeFJSc0Y0aDJEemZwVTl4UkY2WjVyQVRsb2VxNGFQdnBUc01yTTBEdHpwM2piWEhxM3pWX2pXSnh3Q2tEYWlTTmh2YWVxUzlBamN5anIzaXJTU3ZDYTVySkh5XzY0c3JJRVY2N1hZRmM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUZ4emJGVWNyWHI2cUdxdlY5LUJGbk55UEsyd1dVbG1YN2FxODk2SEQ2VzF3amQ4TFd2UW80dmswVTZHN2J5OE1paklDVHd2VUdKbWRvX0VsNHVORm05WElzSU9BV2FwQ0xtOUxIM1pTTVdMa3h4eVBtT01ydEJqREsxNEItWUxjaWxqZFFRVWl2X3MyQy1GcFdVb05aejRWV01ibnRQYmQ2S0xqYldNUG83V2thWjhuU0tuYUJzbjhZanhTeHgyS3l6bEo?oc=5",
    "description": "",
    "pubDate": "2026-11-10T08:00:00+00:00",
-   "source": "Radio France",
+   "source": "ici.fr",
    "raciste": true
   },
   {
@@ -5982,7 +6046,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=antis%C3%A9mitisme+football+when%3A30d&hl=fr&gl=FR&ce : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

@@ -1,8 +1,40 @@
 {
- "maj": "2026-12-06T02:21:07+00:00",
+ "maj": "2026-12-06T11:54:49+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 487,
+ "compteur_racisme": 490,
  "incidents": [
+  {
+   "title": "« Marseille contre le racisme »… La belle initiative des supporters de l’OM avant la réception de Nice",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUktNHV1SmZvNGFfS1V0bDYyMTR0NVhEdjVTUVl5S3RlZTA5ck1zTmFPQmYtNmdLZjljV2FYcFpRX0J4YUtsVEc0eXI0dEQtZkJxa0Rhajh1TTVpdTFQNUctS1Rudm1oMTJ1MHVvQUJyNjRBVW9fT0hIRFhzVjNxM2J1amxYcENlZVFlZE01eGRLWmNyYlVrVjVEeXBMci1obUdEUzJvN3dLa3FnNS1kVDZialNDVWdWSFg2SUR1WXpTSmMtbzJlanlxaGM4dw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-06T08:18:13+00:00",
+   "source": "FootMarseille",
+   "raciste": false
+  },
+  {
+   "title": "Ligue 1 : les trois nommés pour le titre de joueur du mois de novembre - Foot National",
+   "link": "https://www.foot-national.com/actus/ligue-1-les-trois-nommes-pour-le-titre-de-joueur-du-mois-de-novembre-967652",
+   "description": "... Ligue 2 · Direct foot Ligue 2 · Calendrier foot Ligue 2 · Résultats foot ... Insultes racistes , menaces, intimidations : un club du Var alerte sur ...",
+   "pubDate": "2026-12-06T06:53:14+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Équipe de France (F) : les Bleues terminent 2026 par un large succès contre le Maroc",
+   "link": "https://www.foot-national.com/feminines/equipe-de-france-f-les-bleues-terminent-2026-par-un-large-succes-contre-le-maroc-967847",
+   "description": "... Ligue 2 : bagarre entre supporters lors du derby Dijon-Sochaux, aucune interpellation recensée · - · Lire l'article · Insultes racistes , menaces ...",
+   "pubDate": "2026-12-06T04:12:13+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 2 : à l'issue d'un choc décevant, Saint-Étienne et Nancy se quittent dos à dos",
+   "link": "https://www.foot-national.com/actus/ligue-2-a-lissue-dun-choc-decevant-saint-etienne-et-nancy-se-quittent-dos-a-dos-967839",
+   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot ... Insultes racistes , menaces, intimidations : un club du Var alerte sur ...",
+   "pubDate": "2026-12-06T03:41:54+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
   {
    "title": "Insultes racistes , menaces, intimidations : un club du Var alerte sur la violence autour de ses terrains",
    "link": "https://www.foot-national.com/foot-amateur/insultes-racistes-menaces-intimidations-un-club-du-var-alerte-sur-la-violence-autour-de-ses-terrains-967781",

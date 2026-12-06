@@ -1,8 +1,32 @@
 {
- "maj": "2026-12-05T20:29:53+00:00",
+ "maj": "2026-12-06T02:21:07+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 485,
+ "compteur_racisme": 487,
  "incidents": [
+  {
+   "title": "Insultes racistes , menaces, intimidations : un club du Var alerte sur la violence autour de ses terrains",
+   "link": "https://www.foot-national.com/foot-amateur/insultes-racistes-menaces-intimidations-un-club-du-var-alerte-sur-la-violence-autour-de-ses-terrains-967781",
+   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot Ligue ... Le président du district insiste de son côté sur l'importance de ...",
+   "pubDate": "2026-12-06T00:08:36+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 : appel des supporters de l'OM contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdWVQSlBsS2ZUV2d6ZjBwTWRrbWwxMEhBWHJSRi1Wc0RKTFlVY3VGN0Juc0IyZFpUVzRVTDRkd0VHRldHTmJSeTdlZWQ4RzFvMFhobF9LeGttcDdqMlBrV1F4Z2stRTRHZVkxYjd0WFI0SUpKSmRpSXRxWFl0Y1lySEIweUlYTmtESkxaU1Q0ZWstY2ZOcWM5dmw0b0llUQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T22:00:00+00:00",
+   "source": "Dosya Haber",
+   "raciste": false
+  },
+  {
+   "title": "Le mea culpa d’une joueuse néerlandaise sur ses propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFNWTkdjbW5xYkd5MWVqdV9VQ21OWVk4WFlEcFdTdHZYaDFEYVRyVkQzZlZFUWtuejg1YTE3OHhyQm9yNk9PUVFoallNbFVDOVhJcUlWWnBaSGZFcDU0OXVUMlpnelFudWRDdkhSRGlIWWY4X1dqdmotZERkX3JTX2s5SU5QY1BabWo3NmV3eDlkVGxPTGd3?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T20:51:35+00:00",
+   "source": "SO FOOT.com",
+   "raciste": true
+  },
   {
    "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWkE3ZEdqSjlGNzVHY2N4cXZyTFdTYnVsYS1UYmdOaENaQ3Z2NmpWMnRqTWthM3JBd0d6bEpsVDVDcmZSUGpCUGxnTE5YMjVaQVRzZ1VFSGcwUW9nZC1Yb0xzcTltZERCOW95cWNzeGU1ckVFQVhpbGJ3cmlsZWJhbEdibl9keHo4SmVaSldUb1M4Zl9FUnVmUlpXUzlFRzlDVGh6aUpyaG5ycVVaVTFUMEliVF91dTcxQ2tqaC1HVW9wc0gzaGNZLWZuYy1vYmtLRnA2T0RSSVY5X0VIOEVFemlrSFNJQ3VuN0wtWGVwVTY0RVVtV1FVOA?oc=5",
@@ -36,19 +60,19 @@
    "raciste": false
   },
   {
+   "title": "Ligue 1 : les supporteurs de l’OM appellent à un rassemblement contre le racisme avant le match face à Nice",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaGpXaVZvTWV3Y2M5T3dvWDRGd0Y2RUQxNjRUWUdJZ2luR1BwaEFRTVVvZmdrc3Q4d1RDX2MtdGViZUtYMlphRHd5ZXFpRzJmcWhaN2J2VFgtNUI5NElYdG81TExLZWJsVTFvekR1ejB1d291ai1KbkVBYmU1dWtCRzRMRmIxU3BpT3JyMUk2R1BxVXNSaWlncXQ5dkZJcThJcGp1VnhOMDBsUldvc0JqbmdVWHNYcVg4SWIyMW80MG1BR3E3SW1iSnZCTkh4TzBXUjRYaEVEc1hOc2JZZkpxbVp1ZEtjLWhRRFlWWTJ0NlZVc3FVWUF2aUpkNmF1UkJGdVpmWTM5NEJINDY3Uy13OA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T17:02:04+00:00",
+   "source": "Libération",
+   "raciste": false
+  },
+  {
    "title": "Les supporters de l’OM se mobilisent contre le racisme",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFB3djZQMXQwZ0pSNzhUdE1faWtRSnZ2WHZNYVVka1AyQnR2UDhNOE00dHlTUmNsQWtmLUQ0MGlpQzRwUE1RcXJEbnJkT0ZJVVo4bS11THhIeXMtR09lT21Jd09SenZoTFpXdmVuZzFqZjJMMnlxS09YcGVOTHVEWjNCM2xScGxDVDFjVXFJdkxXSVhqZHI4RTJJRUt0cDhmWGQ1VQ?oc=5",
    "description": "",
    "pubDate": "2026-12-05T17:02:00+00:00",
    "source": "www.lamarseillaise.fr",
-   "raciste": false
-  },
-  {
-   "title": "Ligue 1 : les supporteurs de l’OM appellent à un rassemblement contre le racisme avant le match face à Nice",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaGpXaVZvTWV3Y2M5T3dvWDRGd0Y2RUQxNjRUWUdJZ2luR1BwaEFRTVVvZmdrc3Q4d1RDX2MtdGViZUtYMlphRHd5ZXFpRzJmcWhaN2J2VFgtNUI5NElYdG81TExLZWJsVTFvekR1ejB1d291ai1KbkVBYmU1dWtCRzRMRmIxU3BpT3JyMUk2R1BxVXNSaWlncXQ5dkZJcThJcGp1VnhOMDBsUldvc0JqbmdVWHNYcVg4SWIyMW80MG1BR3E3SW1iSnZCTkh4TzBXUjRYaEVEc1hOc2JZZkpxbVp1ZEtjLWhRRFlWWTJ0NlZVc3FVWUF2aUpkNmF1UkJGdVpmWTM5NEJINDY3Uy13OA?oc=5",
-   "description": "",
-   "pubDate": "2026-12-05T17:01:00+00:00",
-   "source": "Libération",
    "raciste": false
   },
   {
@@ -65,6 +89,14 @@
    "description": "",
    "pubDate": "2026-12-05T15:58:05+00:00",
    "source": "L'Équipe",
+   "raciste": false
+  },
+  {
+   "title": "Les groupes de supporters appellent à une grande mobilisation contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVUNfdTFKRmVod0pQVkQ5d29WVDhnLW5LSWJkNi1Tb1FfYWxVVm5Iam83RlIzRU5renhBemticl9qRXVqQThsV20tQWJOMU9ENnVyWmJQUG16TWhKZ1BCRk5QMHBkeEszYlVVTV95cXFaWXRFUnkwZktMYmRKZV91NllGMno4R01IM0RscTZScHN3S1AtQkxfZDgxQkRIZ3dVTFF0T0U5b3EzeGVoZnNpcjgza2lsNmhoZk5MVllfTl83VXBFNk1WbjZpYWgtUXhS?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T15:17:49+00:00",
+   "source": "Le Phocéen",
    "raciste": false
   },
   {
@@ -109,7 +141,7 @@
   },
   {
    "title": "« Nous avons profondément honte » : des footballeuses néerlandaises rattrapées par des commentaires racistes datant de 9 ans",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYXRMRWhadnJ3U3hCS2tSYXg2aWEyVklueEdGQXVHWWVxNUxvSGlPT0M4dEhYaHV5ekJoTVRTQnVGU1lFVUc4eVJSdkFnbk1RZ1NXb1NfUkFHUWJuNlR3ZUFQdTVyVFRZVWF6VVdtY2psWUlmcUJaRnFXcklzdk1JQUFULU9JR3I5Q0x2UXBtSUlOUE53NWxEd0o4TmdOQjhFUjN6d0dKMV9uWkVWb0p0d2hnSUNkYXVSOUZwdi1obkMwRHFVejFNUXMwdUpLb1h6RC00RzE3VUljSFdQNjE3OS1HU01UcTVfNDVmN1NMejNCT1dwU1dxZUQwdE92QXFJMVpEODhKTVdxVDBnSHpJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOS1Rydng1d3pLM1Z1S1ZHY1c4akdjSnd6RDhKTTVZNzE4dUlSWFk3MUhEaHZheGY3SlBMV3R4NUswT2N5aFJQMjVwYXJVaFdqdkRlRW5wRUlKY2ZxcDJLX1ZoQnlON3pOSWtPc1luaElDMzBGRHBqM0NYNnJJMVhUWWFoYlNjakRBSEVLOU8xTkZjMEpGejA4QkVyczFIaTk3cXB2bTc3aE53d0ZwMjhTcVFGSnk4NV9oXzlNWEVYSHhBLWtFTV92R2VzbldKRWtjWGZXSDBac0x2WW9vTEg5NDI4eS1Va0tvaTlSdjNsUk9JbURpcWZTOU5ZTF9tMW0yNll2T3FHR2NLc1VGdk9oMG9R?oc=5",
    "description": "",
    "pubDate": "2026-12-04T19:15:00+00:00",
    "source": "maville.com",

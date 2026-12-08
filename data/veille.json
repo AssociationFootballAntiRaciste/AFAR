@@ -1,14 +1,150 @@
 {
- "maj": "2026-12-08T04:23:58+00:00",
+ "maj": "2026-12-08T18:27:26+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 527,
+ "compteur_racisme": 539,
  "incidents": [
+  {
+   "title": "Ligue 1 : OM-Nice, une première lourde sanction tombe - Sports.fr",
+   "link": "https://www.sports.fr/football/ligue-1-om-nice-une-premiere-lourde-sanction-tombe-1069621.html",
+   "description": "Ligue 1 : OM-Nice, une première lourde sanction tombe. OM. Guillaume ... Peut-on porter plainte après avoir entendu des insultes racistes ? Est ...",
+   "pubDate": "2026-12-08T18:10:24+00:00",
+   "source": "sports.fr",
+   "raciste": true
+  },
+  {
+   "title": "Condamnations, inquiétude des parents, problématique des supporters et réorganisation à la hâte : des heures mouvementées à Nice après la vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTlhjc0tYaVpPdm55cFV6Y0xkZldwUUxpNmtUYjlXYUJDZmNobW9WakI2X05BOVlfV3pUN1hPblVNVkVxWEFaWE9Pa2RVN3RUblY5dVBsN3dzVHBsTlJYMmI1V2EyWGFOeDBiQy13VV9Uc1VpUllNMG13QjNDTVdyelVVd3pxSDdkSUhSRWxpcFRjZ3dlZDE2S2hoSmpkVTA5STAtVl9kM2pvT29MRlhSUm5KRzBZZ3dfTThpREFxaEVNTFhHWGJQaXZDeHpCMUJQY0s4RFFsdm9iT0o0d0JNc19kSjQ1X3FqX1l0SDM0OWthc0dkYkF6THh2cTQwM25tRmU1Snp4N3hXbFhJMXUySWNTQTFFeGZaVHg1LVlLR2g?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T17:56:46+00:00",
+   "source": "L'Équipe",
+   "raciste": false
+  },
+  {
+   "title": "Football. Propos racistes à Marseille : le club de Nice se sépare des mis en cause, la justice les condamne",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXNiSTZzaUs5ZTJUMmRlSThHXzh2Uy11MW02bHJERG51bHkySWRtRHBNSC1CTWlaNUZhSlRJaGVoNHRBOUJhMGJjYmZ4QXRjMzZhcE8xR3VEYzFQV2g3N29vU2ljQ0FBREtSeXUxdndTVGJDY1pFVVU5dnRFQTV6UnpWbm1DMXN1VHFUX3pJZlN5UTJKUTRkTk1TYzdtMlo3Y1lrOEtZdVhJdDgybW9XNXBxQUNVZUZXdGdNd196NzhNdw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T16:30:00+00:00",
+   "source": "Le JSL",
+   "raciste": true
+  },
+  {
+   "title": "Ils avaient tenu des propos racistes au Vélodrome, la justice les condamne à 4 mois de prison",
+   "link": "https://www.ladepeche.fr/2026/12/08/ils-avaient-tenu-des-propos-racistes-au-velodrome-la-justice-les-condamne-a-4-mois-de-prison-je-nai-que-des-amis-metisses-se-defend-lun-des-mis-en-13692721.php",
+   "description": "Football , Sport, Ligue 1 . Publié le 08/12/2026 à 16:40. La Dépêche du ... insultes racistes gâchent la fin d'un match de foot à Labruguière. Les ...",
+   "pubDate": "2026-12-08T15:45:35+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
+  {
+   "title": "Deux salariés de l’OGC Nice condamnés à quatre mois de prison avec sursis pour avoir proféré des propos racistes en marge du match contre l’OM",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMDhhVF9OeHJBS3JmTm5CMm93VlU1UmlwcFY1VkQ3dEVjTDhQZWhtZXI0MUFmMTBOYXlXa2UwQm9RaHotMzZ4bHkwNlY4Y3FMdzBnWWZtX2E4aXJDbjl6MFBzVXFGaDc0R2l1aXYwODZkWFlPRkxmY2FhVjEtZGNJQkJPVkQwY0tNcnIxbWwzcGd1UVpOOW42YzFPZjJsU1dOM3hmU2xfMlRTOVZZQnQtSTFEaTB0bUs2R00zLWpXRzlDM3I3UmxtNktITHJ6UWc2bHplSnNQd0VHTzhsM3lBOXdzcFB2ekcxVThILV9fdEtQdUZjTGVBTFZBS2xZSzF5SnJvSW1naVVNUlF2WG1IRjFGNzY0blpfcm84aUpEMmlybDFmc3FnRG1TcndkVzA4T0E?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T15:25:31+00:00",
+   "source": "Le Monde.fr",
+   "raciste": true
+  },
+  {
+   "title": "« Je ne savais même pas ce que ça voulait dire sarrasin » : la défense d’un des auteurs des propos racistes au stade Vélodrome avant OM-Nice",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQU2Nhd0xxZGRwVFlicWFDVTdQMGFOSjZ1Uk13eVpQbHZSX2NuOU16RHBHUE95UWJfTjB4TDdqZGFoZG13Wi02QV9sWjR4QzYyUG02MVJtNVk4QVIzWTFodmp5Rk1rOGlZci1CSWJ2dDItbHZNU3lyMV9nd21wbnVZUXFPYXNZUDhDSlFoYk1KcVNaOUtVUE1XSjJScmxxM0ZRRUx0cVprbXdYUE1OZi1SdE9pa1hGOXVSTGxqTHlzOWY1X2g5ZnhlenNoV3ZLQUppUmtNMXhPNEZXREJUMGhrSDloeDdrNVlrUEJ3SjRFWkRwcEt4NGVRb0JwbVpjZi1jRlFhZEhEUVJqbG9adW51YkJxTGU1Vi1OamRrOVF0SEl6UmVmNTM5R2prQ0ZVZWFvR1ZTM0R6MDIwd0JjRFdZOE5NSE1kRFh3?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T14:38:10+00:00",
+   "source": "Le Parisien",
+   "raciste": true
+  },
+  {
+   "title": "Racisme au Stade Vélodrome : deux collaborateurs de l’OGC Nice condamnés et licenciés après des propos choquants",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbjhxRkZyNEhXaFdCT2VHZkhqRFV0N3BSVGYzMXM4TjQ0aWVxNjJ5dnFJQ1FiUmV4TXloNFRKNjNLUzdHMko2NzJZeFliUmlkWXQweVptcFNJUFFaZnljZ0tUcWRiRU1LcHoyZ3N2WWZENGRiWVNoTk1NS2pFTkVid2V2SXk4TnNhUFdkX2dVdWl0UzdXTHlXekx6VjNPMHlTNTFSNHBXLUFTZEprVWlYYkwtaHRMVG5EQXVnYUJDdm1YQXd4eXBkS0hhSUxNamJFMl80WXFxeVZWeVpRSVc2U1k2X1IwMlczOXAwUzBnbw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T14:14:00+00:00",
+   "source": "Midi Libre",
+   "raciste": true
+  },
+  {
+   "title": "OM-Nice : deux supporters niçois condamnés pour propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOam85SEtSZUxBN2loS1dUN2Q3SnJQUGdMeF8teTRWM2EtdnJVSjBPQXBfRXN4TlhIcERfR0QtNmpVbEg4QXRINV9yTGVvSEgwcVJ1RnBoWnp2RFh3akNkejhMQkRLcUhWOUZ1VjkySVZXYmpfYktIdUotSnhYRGtpRnR1eHNHX3NSZ0JrNnJZbXZzeFV6c05oMHpPWVpGMXFiaDR0NnlDMA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T13:20:00+00:00",
+   "source": "Sport.fr",
+   "raciste": true
+  },
+  {
+   "title": "Le premier footballeur argentin à avoir fait son coming-out déplore les insultes d’un adversaire",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdGc3UV9ZZEpfdjQwTDZXOThnbWJvY1B4UFVNc3lrdDhxZHV1WHhwc2NYUkl4NkRiekhVSWIxMGdEQ3ZIM2NEek9aTjRLQU1nekw0M3EtWkYzSlNYT3VOT3hVMFJLTjdvS1NqbHhSY3pZZVlnSmJ2US1nZEZLWGVLWnp1WlM0YmlJRFdFR1pOQ255aHhndzJ5UEt3dUhXdFpXaDhnNjRrTk95aVpnaVBIUm5ibGxRZFZVN0Z6R3JRRW5rbHU2Y2QyVnJ2d1g2c3gtN3dxV2dQbjlhVkxqaGR5UQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T13:06:12+00:00",
+   "source": "SO FOOT.com",
+   "raciste": false
+  },
+  {
+   "title": "L'OGC Nice annonce se séparer de ses deux membres ayant tenu des propos racistes au stade Vélodrome",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZmVLdXlPcGg5aE9acjQyb1FGanJMUmVhYjFHWUVDdGNjNTF5dWhlRkRuRkIwZGdvY2ExSE85TVNpWF93d1NCbGxmTUdqSHdwSHh1Y29QZGFCXzFNRThNNW1pWWZ0OGx4aTE2cmlSQlVNSDBqc2thRWdpMGR6QTFlRDFpMG1jbGNiTnRSUW83Mnk2WjNOaXZ6RWFEcThPNWNxVjdiVmoxOWNDUm5ZeW5aSnpBeFF1RGRnS0Z2UElBMGtpV2ZzN2pyM2Qza3NvZkZjWC1QU2xjU09RV2s2YXdNU0hsN2U?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T11:45:00+00:00",
+   "source": "L'Indépendant",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 : l’OGC Nice annonce se séparer des deux personnes ayant tenu des propos racistes lors du match contre Marseille",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX2d2b2pkV0VJYk8xdDJCamRjNVJjZFEtQ3VaUjI5ay00aS1Pc3hoMmtMNFZ3d1JjdmdtTzBheW9uRzVNaG4ydFYxczRicVQtVzhzcEFHYnl2MnVvZUhzaXJxNE5OX3FBNDMwREM3STh3QVBrNFM2RnktVVQwMzNGUGQtLTdQaHRmaGtiaDlBaGNxUHcxM25zUlVGa1VpeGx6N0FjT2dlaVU4UTZkVUdmTTctX2g0WFdqNGZKNGliQndaMGVpQXl1NnZMdkFmeTZVUzlodi0zd2tQdjRiNU9tYXcxWVA4RHYwQU1wc0Y0dHBjRVRub2M1dk9saGZDUXp6MHR5bGd5N04yb1B2VkJBOXJaWnA5Um56MFE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T11:27:03+00:00",
+   "source": "Le Monde.fr",
+   "raciste": true
+  },
+  {
+   "title": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T10:42:43+00:00",
+   "source": "franceinfo",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1. L’OGC Nice se sépare de ses deux salariés ayant tenu des propos à caractère raciste au Vélodrome",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPY2s0YlhPQTg2cDE4SUFLTEhzNmd0MXdQOFhwcHhHeXQzTUx2TW1iTHUwNW40NDI1SXd2cWFSV05HLU5oR2M0WDdvQ1pDQWU1TFRWMVh3cTFPLVFuRWZUZF9DOXJ4LTd2Z01MWU5zUnJuQ1pEV0NzWHNFX2x6OXJFX3JON0JjVVhsZ2ZpV2J2RzlXNVFrNjJjd2tEeXQ2OHFxaTlWRXVuM3pjanNMZ0hYekEzQzRXNXpqdUJoRER3UTJySFViSkFJcUtNVzdSOE5wUEFXbnpSeDZCdnZMUWZGeGpIS0pYTzY3Mk9EQUMtTll0aFNpT0pMTjg3dHdWSlkwSVFzT0lfT0R3N3c1TGctUF9vRkVlQjBQczU4Zg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T10:39:02+00:00",
+   "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "« Ça sent le sarrasin » : le club de Nice se sépare des deux hommes auteurs des propos racistes au stade Vélodrome, la justice les condamne",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTFhnLTBTamEzQkczdHVzYkxOMkN0OHJhUjJUanBBV3FBS1NrN3RoLVZtVmZTWmF0SFQ4TElsMW41R0NPVFF6d0R4Q1BwMjMzRmQwYnhJTmJQenI4aEcyd0RiLVlvWGpiNjBab3YyaXZ1MEJjU0lkcVdUNHFjVFhrMS1MSnd3ZGJhQ0tWMG9nd2VBaEpONy1WemRDX04tdEFKSzFoR1k3dGp3amhzUXpGMFJ1eGpXVUFJNF9uN3JKZnlIZ0JRSExwMzdxYXhoeFNOSVRMN28yckc2YTB4bllUVGM3T2dZeDNzbkp4R0puY2hsLVBwR2JxTkp5VF9IZFBsV1l3TGZFQVZxZTJmMXlYSU0ydUhyWVplTXVDTU1BUTQydzcwY0E1MVhtRWRfVUdOVU15MHRlbGMtU25pRmc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T10:14:36+00:00",
+   "source": "Le Parisien",
+   "raciste": true
+  },
+  {
+   "title": "Football. Propos racistes à Marseille : la LFP ouvre une procédure disciplinaire",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzZBWGFlMDN2V0c0OGRhdzV4anc3eFFhM3ZaUXBRNWc4MzFXZEtYZG1CenF6YWszVjF3OUx3TGVWSnl2emlHVThCaWltSS1Lckt0VjAtYVZ6cFhXYlBMTGpHNW1vN29nNFF3YV9YX2wzeWlPNHdQdmQ2OThKMkctUXQ4a2NLSmFpc2lwbXdNTEhrN2FiRXBFUF85dGJtaXNzMW8zZ0hnLTZTSUFOVkJZWnZNT0xCT05palZreQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T09:15:55+00:00",
+   "source": "Le Republicain Lorrain",
+   "raciste": true
+  },
+  {
+   "title": "La LFP condamne les propos racistes tenus par l'employé de l'OGC Nice",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWhsbWV0VmczVm45d1loWkhybVRFZ2pGSmQyNlJXM0JZZWRfbGZmS1R2VTZMVng0V3h6Z01YaGMzNGNqWWxMS2NfTzVnQ0x4cFNYR1hSdEtZdUJBQ09nUEZzY3FnamhuQy1MYkdHS0NSSGFlaEIzcGlUWUZSVUd6bktXVlVNUWJZNEliTlNnUHNkd0FuN0RIcWE5Ukw4ZGlzYVZjR0FrS1ZWWWU0WmlpeGJ5dzlkOVE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T05:51:47+00:00",
+   "source": "Flashscore.fr",
+   "raciste": true
+  },
   {
    "title": "OM-Nice: comment un supporter marseillais a lancé l'alerte contre les auteurs de la vidéo raciste",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVm12NndkUTNiRlBaSko5bGlTanpkLXFFcmFQYXlFOTh6SXFqN0JmdHpUVGtpNjIyUnNiVllRdTJpcFVDei1DSGUtS0ZobFhLTXQwX2hiY00xeWJDaUpsdkdmX2gtLVV0YXNxby1hS1BnZmRxUFpjNkpHck5UUkh0ZFN3M2thZkRMVGNhNm9kbmllSmdUYlNnVUhoZzVnc2pSYWszRFQ0WXpmaGNmbzJ4LUVNTHNZZkQ4dktNSWFSTkFNWWM3VDZ6Qm9zQ01GWDladk9oR0JQdzhkUGo1eVhjVWx3ck8waGpQVWxlOF9xVjVPelU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T23:56:01+00:00",
    "source": "RMC Sport",
+   "raciste": false
+  },
+  {
+   "title": "Ligue 1 - OM - OGC Nice : la défense lunaire des deux \"supporters\" du Gym auteurs de la vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUF8yRkdvMmVQMkRnTnZSSEpod0JNSUFoYUxlbk9MbkxmSlhhcTUwSkc0bjkxSld0ejlnWkRpaWJma2YzVzhWNjdQTlJJN1EzdFJDcnp1eE52TUJZcWI4V2x5dy03SzQ4eFFqRzROaXZKSm1JbVpTeVJnQ2pMXzdBZXY4WWlzZWhzZ1M1SzFlMG1yOFk4ZEh5TmVPSDlFZVFZd3JUZXZMSnUxOGpBQVV6UGNwMkJQS2RHRGlHdDNWN0QxT0tTMUNjZG9XX0ZYb1E3SElPT2J5bldKTjcwci1wVnVJcjlxczJhUjlfTUVyZFN3TVU?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T22:15:00+00:00",
+   "source": "MadeInMarseillais",
    "raciste": false
   },
   {
@@ -49,6 +185,22 @@
    "description": "Femmes, sexisme et politique. Femmes, sexisme et politique. T18. Le lundi ... Droits TV de la Ligue 1 : beIN Sports et Disney+ ont rehaussé leur ...",
    "pubDate": "2026-12-07T18:02:41+00:00",
    "source": "programmetv.ouest-france.fr",
+   "raciste": false
+  },
+  {
+   "title": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2Vjd3RaQk1zZ0E5S2p0YjB1dXNBTkpfT1JmWGJvVHNKdWM1RHFfd1FyaG9pVlFPejR0a1BHX04zd0lLLVlSaGV4aHVRb0NWRi1YX0NBLWc0TFZLajkxOW5WYTRBSjA2c01qelhfZUhUQVBXZjk1Z1plSE9aemFMU09NcVhobGY2eGRTSWJQMVVqZTRiY0ZvTllIOUFFVFVHQTRPSXRhTUQ5d0NjcE1ScUt4WWtGekdqTnU5bjhVM0sycllnWmJ3alFIalRFNlNDMURnQjRmWUgwZW5DSWV0ZmNKdXRNbFJ5ellTVURvbG41T2NPYk15QkJYamhSOVk?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T17:45:46+00:00",
+   "source": "Le Monde.fr",
+   "raciste": true
+  },
+  {
+   "title": "La Ligue française condamne le racisme lors du match Marseille-Nice",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJhc2JaMWRtZTBPb3ZMbzRKNVdUN3VlQWR1b2M4WkxQQ2NZLVZLMmVhYmFxd3A1QVNZNmN0WExxUkEwbjlOSVhtXzI4VmQzWXZhODVGbi00TTdoS2N6NlEwa2FMTFJoWkRybXFLMHhIelRpTVN1LURBM1pYYXJXNW0zeDM5SFZkWWV1ajFucE4?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T16:51:19+00:00",
+   "source": "KOHA.net",
    "raciste": false
   },
   {
@@ -116,14 +268,6 @@
    "raciste": true
   },
   {
-   "title": "La LFP ouvre une procédure après des propos racistes à Marseille",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU5ZcmVhVVVzUW1QNE9DUE9VdTV4dEwwTFhBX0daYWh1azRHNHRaZjhmcmhGNlNZbE1JY2J4TXRLdXJOeVVNQmZCalNLUEM3dnVsdlJ0aFBlUkcyZjRPWE8ySFBjNWVzSVJCSUlNeXFSMnhoRFc4RnRseVFDaEpsWkc5TjdfaEZHNjh2MDBlX2VRMVZrWWpOTzQySDNaUExleXV2dkh3?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T11:13:30+00:00",
-   "source": "Tu Futbolero",
-   "raciste": true
-  },
-  {
    "title": "Ancien ultra, interdit de stade… Qui sont Frédéric Braquet et Patrick Vallauri, les deux hommes arrêtés pour avoir tenu des propos racistes avant OM-Nice",
    "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa1RNYVYzQWt4X1pNTkdCQ1YzOHdxOWlneEtlWG9maktxSktGWnRGdXdWRjhodzgzYlV1b2QteG5rSno4aW1JWXlQYzNOODctZkZWTUVRenc5WVpJOHlqelFoT2tvdWk2M2owYWFTQmxlV0FyUUptZzB2ZVJXTG1tblY3NXIxVUhMdmIteU1IcE1VZjV1MFJJSWY2bjdsdWZCWnZWMzZqX1VuOHllNXlrT3RDaW9xMjc0MjVHWHhhMVVCNWh2MDZDYTgzNjBDT2gzSmxhWE9PODllZlhjYmZuQnRzNEE3Q2hoVzhUVEhfdTdVa2JuNnZ2ZmR5a2pIUkllcFM2d2pfWDVwcG5WaE5CdlpJc09URVgteGJFSDlITVJXNEpKUXRXUnFaeDNRNW44NjB4dUtHYzRvRExNal9YQWhkNHhPaUdPRGhPa3FRY21MdTV0R2dGdmctSkh1WTg?oc=5",
    "description": "",
@@ -132,11 +276,11 @@
    "raciste": true
   },
   {
-   "title": "Ligue 1 - La LFP ouvre une procédure disciplinaire suite à la vidéo raciste publiée par un salarié de l'OGC Nice",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSjRYbk8yN281b1F1TndQQVhORldha0VTSmNBckpUZFpMa1JCRUlSelhDLW0tVjBXQlp0dl9OTTNYWnlxaXNJMTJXeFk4LWN4WG1HSEZZeDBmeGZHZ2Jva0JobHB1bUJWbkMzU09JRkVpOXhVSHpvd1pVTkx2SmtfaEFHT1JsZ0k2U0xGR2YzVmY5YmV1YXNTeS1wZzE0QXNrbEMyM1laVjliV2tlTGowOG9XSHNZcG1PMVJHQ0t3ODkyMjBicHhfMHJqY1lrcjFNNHF3Y3VKQVJ4SlI4OWtqWHh6UjFUZW10Vi0zRm5FSUtRSDNCRWI3a2EwNmViZUIwajAwSlphLUItUQ?oc=5",
+   "title": "Ligue 1 - OM - OGC Nice : la LFP ouvre une procédure disciplinaire suite à la vidéo raciste publiée par un salarié de l'OGC Nice",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOQk5qdXVIYzdmcVE1clo5X0ZsLVhGN1dDRHZoWkQ2SHlCNVVFTWNxN1NYUjVYNTNaa1dTU25tOWxsMTg4Vi1mSGZvRi1KdV93Y1VXT1RscVlYVmJObTNGcGtkblhhQTBHY04yY0Q1MndSZDZkeHBOWk1aQ1V0UEtOdTdKSGNBdUF1ZVFwUXFYRkFOMVZNdEROMU13LVZrQklnQjdXYVNWX192d3N1d0VWbGh1eUhsNmh4TVFnUVRsWDF5OG9TYkJFRVUxLS1EZ2RUUGJGNnJjR21NWWdpVU9DNm8xYmtDMzMzNUJtVUYwbHdkdlRCQ3ZOUTlncmtzbHoyZ3k3SzZNRWlmdUZDSVJTSw?oc=5",
    "description": "",
    "pubDate": "2026-12-07T10:28:00+00:00",
-   "source": "MadeInMarseillais",
+   "source": "MadeInFoot",
    "raciste": false
   },
   {
@@ -228,14 +372,6 @@
    "raciste": true
   },
   {
-   "title": "La LFP condamne les propos racistes tenus par l'employé de l'OGC Nice",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWhsbWV0VmczVm45d1loWkhybVRFZ2pGSmQyNlJXM0JZZWRfbGZmS1R2VTZMVng0V3h6Z01YaGMzNGNqWWxMS2NfTzVnQ0x4cFNYR1hSdEtZdUJBQ09nUEZzY3FnamhuQy1MYkdHS0NSSGFlaEIzcGlUWUZSVUd6bktXVlVNUWJZNEliTlNnUHNkd0FuN0RIcWE5Ukw4ZGlzYVZjR0FrS1ZWWWU0WmlpeGJ5dzlkOVE?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:55:00+00:00",
-   "source": "Flashscore.fr",
-   "raciste": true
-  },
-  {
    "title": "\"Ça sent le sarrasin\" : un membre de l'OGC Nice tient des propos à caractère raciste au stade Vélodrome, il est arrêté",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWjRiR2k0bTRBWTFHX0JKTHQ2UlE3Sk8xQ25zdTdPcTB1ZFRzLTltWVJ1NzN0VmlMMnZhSEJLS1oyUnVObUtUbm0zWUVzNFIwbjQ5Nm90VUdyTHBsU3YybkJka2JJelVuUld2UW5qTm5wZEFVeDVuZXBWajVXZTZGWjR4T2dvSGd0amhxQUJyd0ZOYmt0X3lLQ2ZVTDh1bXV0Tmk5WmVIQUY5QjlLSUM1Q01HTXZ5UXQyZE5sX1FaRUhjSURCN3pKM0dCZEJuWFB4M1FkRHpvV2RqZWFYN2ZLcUVsSEx2NkJUODduc1hCV2xNcmRqTmYxWXJPUlJzNFFMYTRNdHlIZGcwNFZqUi1XQ3FoeFU?oc=5",
    "description": "",
@@ -321,14 +457,6 @@
    "description": "",
    "pubDate": "2026-12-07T05:15:51+00:00",
    "source": "franceinfo",
-   "raciste": true
-  },
-  {
-   "title": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2Vjd3RaQk1zZ0E5S2p0YjB1dXNBTkpfT1JmWGJvVHNKdWM1RHFfd1FyaG9pVlFPejR0a1BHX04zd0lLLVlSaGV4aHVRb0NWRi1YX0NBLWc0TFZLajkxOW5WYTRBSjA2c01qelhfZUhUQVBXZjk1Z1plSE9aemFMU09NcVhobGY2eGRTSWJQMVVqZTRiY0ZvTllIOUFFVFVHQTRPSXRhTUQ5d0NjcE1ScUt4WWtGekdqTnU5bjhVM0sycllnWmJ3alFIalRFNlNDMURnQjRmWUgwZW5DSWV0ZmNKdXRNbFJ5ellTVURvbG41T2NPYk15QkJYamhSOVk?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T04:16:57+00:00",
-   "source": "Le Monde.fr",
    "raciste": true
   },
   {
@@ -1751,7 +1879,7 @@
    "title": "Foot Amateur : accusé de propos sexistes, un dirigeant de la Ligue de Nouvelle-Aquitaine exclu",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmdCQk5CS2tEbGV0aHZ2WS1neTNQbFdQOXY4OTEzMDVNVjZYWkxMQXh4TXpsNVh3VURxUC15ZmppdjNGOWNsbFREaFc4X3F2SDMwbVlDOGZLNXBXTkw1aks3MjJRRkxKUmFYdnhRVUdpWXJjNWUtU2NqUDZNcHRUVERTTVNwa3QwT3ljWmJ4VXN4M1Q0SmJ4cC1lMG15YlRJbEVVY1RBam4xYnkyWXJ2TFRKVnp6Tnl2QU1Ob0dCWGg4NU1KOWlsV3NWUEV1TDI2LVJ5RGdONTg?oc=5",
    "description": "",
-   "pubDate": "2026-11-22T05:39:00+00:00",
+   "pubDate": "2026-11-22T08:00:00+00:00",
    "source": "Foot National",
    "raciste": false
   },
@@ -2660,14 +2788,6 @@
    "raciste": true
   },
   {
-   "title": "Arques : l'adjoint aux sports suspendu après des propos racistes en plein match de foot",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3lWeTVJMXB5QkZhSGNXaUh4ZkdvdlNQb3dZT1l4RHJoSXpFaDM3dHdoMWpiN29PZjRWVHVCT3BaZ2NpZXh2STg0bnl6WDg3XzliamRYbWhWY3NTYkNyNXd0VXY5QjA5ZWFwS0J2ZHpyMnV0V3JGenNCTDZyLUNGejNyWEFlU2l6LU54RHpxUF9IT2prcmlLQkYzUWt4RjNhT1pLa2pYcnFUVHpi?oc=5",
-   "description": "",
-   "pubDate": "2026-11-10T08:00:00+00:00",
-   "source": "Delta FM",
-   "raciste": true
-  },
-  {
    "title": "Un joueur d'un club de foot de la Vienne victime de racisme",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUZ4emJGVWNyWHI2cUdxdlY5LUJGbk55UEsyd1dVbG1YN2FxODk2SEQ2VzF3amQ4TFd2UW80dmswVTZHN2J5OE1paklDVHd2VUdKbWRvX0VsNHVORm05WElzSU9BV2FwQ0xtOUxIM1pTTVdMa3h4eVBtT01ydEJqREsxNEItWUxjaWxqZFFRVWl2X3MyQy1GcFdVb05aejRWV01ibnRQYmQ2S0xqYldNUG83V2thWjhuU0tuYUJzbjhZanhTeHgyS3l6bEo?oc=5",
    "description": "",
@@ -2681,6 +2801,14 @@
    "description": "",
    "pubDate": "2026-11-10T08:00:00+00:00",
    "source": "La Voix du Nord",
+   "raciste": true
+  },
+  {
+   "title": "Arques : l'adjoint aux sports suspendu après des propos racistes en plein match de foot",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3lWeTVJMXB5QkZhSGNXaUh4ZkdvdlNQb3dZT1l4RHJoSXpFaDM3dHdoMWpiN29PZjRWVHVCT3BaZ2NpZXh2STg0bnl6WDg3XzliamRYbWhWY3NTYkNyNXd0VXY5QjA5ZWFwS0J2ZHpyMnV0V3JGenNCTDZyLUNGejNyWEFlU2l6LU54RHpxUF9IT2prcmlLQkYzUWt4RjNhT1pLa2pYcnFUVHpi?oc=5",
+   "description": "",
+   "pubDate": "2026-11-10T08:00:00+00:00",
+   "source": "Delta FM",
    "raciste": true
   },
   {

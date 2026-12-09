@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-08T18:27:26+00:00",
+ "maj": "2026-12-09T05:46:32+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 539,
+ "compteur_racisme": 542,
  "incidents": [
+  {
+   "title": "Prison avec sursis, éviction du club, regrets et indignation... Ce qu’il faut retenir de la condamnation de deux Niçois pour les propos racistes lors du match OM-Nice",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPX0ZPeGlQTGdGQlpObS1jTFNjV1piSzc1NGdsUEJyeW1CRExvZ01wRUpYTy1DVG5IaEVCcEN4ZE52NUN2Vy1vbHc4ZTBRVUdLdTBjQ0JnNktzdWVwVXlmS3VZRjVSbUlmcmJsNFU1Tmp3Y2ZVbVBuWDlRYVZUTUpmMUR4cjJRbGJ1ckp6bUQ4a2tscE5GSDJBa0RtV09Nb3dSenlSdjFxbzF0OXFKMF9sYk1DcWFlNEdPUUM3OTB0U3EyTklsVjY2QXBEbUFjOVd6bUdxU1o0d2xLTjNfbUl1NWJCS2hSRFpzY210dFNLUk8xWWl5NzJ3aW1jeDBIMXBhWHZHd0QzeFhzcjFpYVA4dFMtVHdWZUlPbTllc3p6Y0o5SEUzWFdyNGpVTUE1ZFlELUgxYTdRcw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T18:51:05+00:00",
+   "source": "Nice-Matin",
+   "raciste": true
+  },
   {
    "title": "Ligue 1 : OM-Nice, une première lourde sanction tombe - Sports.fr",
    "link": "https://www.sports.fr/football/ligue-1-om-nice-une-premiere-lourde-sanction-tombe-1069621.html",
@@ -26,6 +34,14 @@
    "pubDate": "2026-12-08T16:30:00+00:00",
    "source": "Le JSL",
    "raciste": true
+  },
+  {
+   "title": "Ligue 1 - OM - OGC Nice : les déclarations lunaires de Patrick Vallauri pour justifier son dérapage raciste au Vélodrome",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd2Y2UUxSN25yeDNXaWE3NWdEUDR6SFpremxXSl8ydXc3QWlJQnI3LWdFNElyVk9CVF9odE5CamNVd0RianFwVGVaRGZ2aGttOUEtd0NXUEpjSHhGQ0pEX0FXNGtHOGpFelEwMUJuTDFadTdsakh2aXBlNmdBbVZ4ZDNwbkVGejl3Ulc4QldZOG83SjJKVE0xd1k5ckdjOFBub2hhZXA0cUpTaG1kajNCN2N1bHd0ZlFiWHNxeEY0RFdxc2lsMTRUREhCLVZISTF6XzVMbWQ3U3Jxc2tadlBjdjBkTXR3VXZ4c0pVZjVqQzg2QTVsM0tsUWxXdUVEdy1jNVBfUWx5MTk4aGNIYjlj?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T15:50:00+00:00",
+   "source": "MadeInMarseillais",
+   "raciste": false
   },
   {
    "title": "Ils avaient tenu des propos racistes au Vélodrome, la justice les condamne à 4 mois de prison",
@@ -57,6 +73,14 @@
    "description": "",
    "pubDate": "2026-12-08T14:14:00+00:00",
    "source": "Midi Libre",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 - OM - OGC Nice : la sanction est tombée pour les deux \"supporters\" niçois auteurs de la vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcDZkaE1vdl9ITDNLOHdQNzA0NzF1b05aLUREZHhrdkRCVVhKay1GMUZaLWJYbERIMmpkYTRrdTM0Qlg3TnJUMXBoQW14SUlwXzU5SUVNQWRRZy1FcXNqX1ZYdmxVaU0yNlBQYThYNWUyUjhodWNUSVZGbnlnUmdwOXNyWkZkUWJmejJJWC1fd0VySzVRYlh5OGNSRzU2UVo2R0ktQ0xXeUUxQjRtaWxxNkJfNHlaeWhiVldhdFR3R0p3a2d5a1hRVW8wY2loQkl1VDFxMldrUWl2dUZkLU9VN21VN19YWWhkTGNleWZtUmNvVkRHM0E?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T13:55:00+00:00",
+   "source": "MadeInFoot",
    "raciste": true
   },
   {
@@ -92,11 +116,27 @@
    "raciste": true
   },
   {
+   "title": "\"Ça sent le sarrasin\" : le club de Nice se sépare des deux personnes ayant tenu des propos racistes au stade Vélodrome",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbDJDaUJTNEd1Rk03RnhfcHR4aHdfNDdHMWdMakJUc0pNQWdvRHdqR1dVb09OWkRGanp3NEpVeXpmSU81cWlRN0JUaE82ZkRNUjlLdVNfM196dEU3R0wwb2FvcVRoTzJKX3lxcHk2S0xrdU41MVQ1SXdRdlItTUp4bHdVSmY1N01rVHkwWXVvaWtxTTdtV0h1SEN6N3dvdXo4OGJXWjJCd045UjRGVDktcnh5WE8zb21PQWNic0RpaUVGSVF5WERGOWV0aGFXMHYzTWxIS0s1c29PZUpzYkhQaThLUDB3WmliRjd0ZWx4UUg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T11:15:47+00:00",
+   "source": "RTL",
+   "raciste": true
+  },
+  {
    "title": "Les deux hommes ayant tenu des propos racistes lors du match Nice-Marseille condamnés à quatre mois de prison avec sursis",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
    "description": "",
    "pubDate": "2026-12-08T10:42:43+00:00",
    "source": "franceinfo",
+   "raciste": true
+  },
+  {
+   "title": "Football. Propos racistes à Marseille : la LFP ouvre une procédure disciplinaire",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzZBWGFlMDN2V0c0OGRhdzV4anc3eFFhM3ZaUXBRNWc4MzFXZEtYZG1CenF6YWszVjF3OUx3TGVWSnl2emlHVThCaWltSS1Lckt0VjAtYVZ6cFhXYlBMTGpHNW1vN29nNFF3YV9YX2wzeWlPNHdQdmQ2OThKMkctUXQ4a2NLSmFpc2lwbXdNTEhrN2FiRXBFUF85dGJtaXNzMW8zZ0hnLTZTSUFOVkJZWnZNT0xCT05palZreQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T10:41:15+00:00",
+   "source": "Le Republicain Lorrain",
    "raciste": true
   },
   {
@@ -113,14 +153,6 @@
    "description": "",
    "pubDate": "2026-12-08T10:14:36+00:00",
    "source": "Le Parisien",
-   "raciste": true
-  },
-  {
-   "title": "Football. Propos racistes à Marseille : la LFP ouvre une procédure disciplinaire",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzZBWGFlMDN2V0c0OGRhdzV4anc3eFFhM3ZaUXBRNWc4MzFXZEtYZG1CenF6YWszVjF3OUx3TGVWSnl2emlHVThCaWltSS1Lckt0VjAtYVZ6cFhXYlBMTGpHNW1vN29nNFF3YV9YX2wzeWlPNHdQdmQ2OThKMkctUXQ4a2NLSmFpc2lwbXdNTEhrN2FiRXBFUF85dGJtaXNzMW8zZ0hnLTZTSUFOVkJZWnZNT0xCT05palZreQ?oc=5",
-   "description": "",
-   "pubDate": "2026-12-08T09:15:55+00:00",
-   "source": "Le Republicain Lorrain",
    "raciste": true
   },
   {
@@ -248,7 +280,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3gtdFFLZWZ1OHZFRkxGeFRoV2ZpR3RNMW1vb0h1WkluM04tYnFhcGY5N185RmZTcGVnY1J6VXBnTDE2NzV5YW5pdklVWU93UHdmWWtzdzIyeXUwN3BFU0JKbUpGRHdldVRsMk94VFhTUE12bEc1NzI2M2dxay1pR1RXME1FWkFid0tqalJZYUlGRlMxNmZLclA4LVBXNjM2NHBEM0VtQzJjdTVvMndnUFNFOEFJeEZlVklKdkRtMXF6WVd6STBVc0w2elc1OVQyR2EyYkdvMVc1amhmQXloVkpZZkwyUmh6azBMQUwzWjZkZ1pUQTZkcGtjVXdkd2oxQjFRTzA5X1dBRFU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:15:32+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -456,7 +488,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T05:15:51+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -708,11 +740,11 @@
    "raciste": true
   },
   {
-   "title": "OM - Les groupes de supporters marseillais annoncent une initiative forte pour lutter contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWWF2b1Y0dTVfSXQzNDBUdlMtTHhQUHlxbUFUbzRicUZ0MGNBZXdla1dPcU94UExvOERFNlZtckVUaHZvWVZ4QVVFU0VsVUNLY3pEQk5Ic2lzTkFIelVwNk9SR0FxcEcybXRfVjlBX1dZbWYtSHZPWTZ1STJOeWgzcmJwT2tGUHd0SDRURkFFZDYzRkFjckZhejNLMW5QdmdfRktFWUROTjEtbDFTODRDek8zY0d3TERNSnV5V2MtamtzYUJjdWtxZko3akJqbXFsUkd0Q21jeldQNjM0Q1Rndi1KTHBUZVZDUDU4RmYyTWlNeVBXNDk2ZGhXZHpwUQ?oc=5",
+   "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWkE3ZEdqSjlGNzVHY2N4cXZyTFdTYnVsYS1UYmdOaENaQ3Z2NmpWMnRqTWthM3JBd0d6bEpsVDVDcmZSUGpCUGxnTE5YMjVaQVRzZ1VFSGcwUW9nZC1Yb0xzcTltZERCOW95cWNzeGU1ckVFQVhpbGJ3cmlsZWJhbEdibl9keHo4SmVaSldUb1M4Zl9FUnVmUlpXUzlFRzlDVGh6aUpyaG5ycVVaVTFUMEliVF91dTcxQ2tqaC1HVW9wc0gzaGNZLWZuYy1vYmtLRnA2T0RSSVY5X0VIOEVFemlrSFNJQ3VuN0wtWGVwVTY0RVVtV1FVOA?oc=5",
    "description": "",
    "pubDate": "2026-12-05T19:49:00+00:00",
-   "source": "MadeInMarseillais",
+   "source": "MadeInFoot",
    "raciste": false
   },
   {

@@ -1,8 +1,32 @@
 {
- "maj": "2026-12-09T20:59:09+00:00",
+ "maj": "2026-12-10T09:38:39+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 544,
+ "compteur_racisme": 550,
  "incidents": [
+  {
+   "title": "Propos Racistes en marge du match de ligue1 Marseille Nice : prison",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0pieW9BQ29QdUVXdWc1SmQ5QUFwTFI3M3RLVHNQenV2RTg3SzNLXzJVWk94eFlZYnYxNjBPY1ZuX0J0Q1dPLVhZNW16MWpOcWVGN0JjQkJOM2xaWm9BaGp1OUpiZjJUVUxTVk9wcXBfN2daZzl4QTVSNmFZX1JaT0hqcS1nYzV5UTJ5eW1sTUhFWl90ZnhJY0RXNFJPeGVs?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T07:21:30+00:00",
+   "source": "Toulouse7.com",
+   "raciste": true
+  },
+  {
+   "title": "OM-Nice: Frédéric Braquet suspendu par la LFP après ses propos racistes au Vélodrome",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWpSeWJMQlhyZTBjbGpGNG1LYVZLYUFsbno2OUlHMlZwck9qdE1KV0xvbFZBbEdQM1ZicktQbXlUc2pzdGpDM2o4VWxCN0dXelhYb2NXakJ2djFKcDZITVBwdFR4azg0Qnc4bkJSZm9xNDNjaEpKaGtmVE1hNkRTZjkxNUhBZldQd2p0X09Cd3ZySlVvdVR0anBKTWlnSmFSYlBfZ3c4UnV0Z0hYaWRuRU1TS0R2ZS1pbmdocnRrNWVuT0ExbjFGckx2WXRabEM3TFBvZkd4ZWE1RGUxNnduQXFzVkttUThlY0tN?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T21:46:36+00:00",
+   "source": "RMC Sport",
+   "raciste": true
+  },
+  {
+   "title": "Propos racistes au Vélodrome : un collaborateur de l'OGC Nice suspendu par la LFP",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXR0QVlPTUxJQnhuemZudFpPcHJ0TWh6V25HdkktbWZHMzRvMzdoRllqeUdQNzJNdDRQY3d2WUg4blU2T3dCc0plZUZ6a3Q3UFpLU0FMRHZ0SWIyNDVWdVZESjRETlNRNVdwTXR0YzJzeDhLSW0wdEZLYzN4N1poQmUwTjNZcFloOVJSYzc1dDMyRktBUGFFN1Ryd0RQOWs0blk2MG1peVhNSGtEWk1TM0I1Z1RBMlJ1TG1ZYUFLTTQtTjBfN2Izb0pob1lBSDVtNFE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T21:39:38+00:00",
+   "source": "Le Figaro",
+   "raciste": true
+  },
   {
    "title": "L'ex-référent supporters de Nice suspendu à titre conservatoire par la commission de discipline de la LFP après ses propos racistes au Vélodrome",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOb0M0NmlBNnQza1NOdFQ1NlBja29JdkU1dTkzTU03c3MyQUFURnZuQ3ZLdHBEX25yTG1EWkh2aGlqY1JHdFpqcldyVFhrUndMTVljdXE4Q1VxRDVXZjlvRUhhNmItZUM5RXdIQ3NMd2REWnAwQzNKRW5teDlXYVJJQ2NUU25fZlRUczVVTjlyRjhGZ1ByTjh3ZEl4V184MU1xaTNLNm52dEtsNUIzVXlEZElzbm1iVHgtczN2U0RVWVJNc0lBR1Q1Nnk5TndVbDdHQ0EyaWg1SUpfYzNvWDNDSFFjOXRPbG8zWGZaWS05bExldnZoRkdZQXc2d3BYdUN2RGhCaWFGUG9PVUo1c0FMSkxkLVIwaHIxREt3cjdNVng?oc=5",
@@ -10,6 +34,22 @@
    "pubDate": "2026-12-09T20:53:53+00:00",
    "source": "L'Équipe",
    "raciste": true
+  },
+  {
+   "title": "Ligue 1 - OM - OGC Nice : la commission de discipline de la LFP sévit contre Frédéric Braquet après ses propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYnhiU01hQ21zalpGYlBOYnJBZEFYZFpHcERaTm5vQmpaY0JZRFdhems1WXVsZUdUQ2VqWGdRSW03SEJJOFFEeU9aaExNSnNZOFNnSTVlbEwxVkJBWWNJaUZGdU9KVDlIc09LQlQxYlJkUnQyQmxSWU42TmRMa1FTMXlFclNsUDlTT19xSWhZNU1LOThIMjlRbUFXdTdNRHhtMmdacDA4MUNEaUdQbEhQNVlvTU5ldXVpN0s0TDBaRnhrYW1NS3gwQXNkS3FzcFA0dkpFQTRtckRxN0NuTmFrVjl0SkZxZWk5Qkt4LVY1QlNkY0NSbDJ3YVF1SU9heXg3M2JSSGVGdzQ2Z2R3THc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T20:46:00+00:00",
+   "source": "MadeInMarseillais",
+   "raciste": true
+  },
+  {
+   "title": "Nice: pourquoi la recherche d'un nouveau référent supporters après le scandale raciste au Vélodrome s'annonce délicate",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSThJVHlpRTQ5Uy10S0lLN2txZWJuN1BZXzNSVmsyejJmczE5SFQzSUZuSXdYaUljbWNMVXJLeklBM1YxM1lnbGg5RzBLX0RkTzhadVZqOTBZNUdsMk9lWEJnUWo5RFBjX0xwMUJXNUdHajJUSnAydnlpcFpzVmdNSWh1eGRNWENtZVJERXN3WlpZQkdUZVBJSDNYM04xaDVKb09iblVWV2RKYjd0X2ZJb1BqRDVXc1B6c015Z2RXekszVVhHc2h3SzZKVTlLN0hoMXFaMFp2MTlZYWNTVzJ6QTBaWDJyTG9PZUhtUk80c3JGb3hSWVNELXhncXZSenlXMlNkUF9VT2NicUl4TzJrMFUya3pIQnh0?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T12:36:42+00:00",
+   "source": "RMC Sport",
+   "raciste": false
   },
   {
    "title": "Ligue 1 - Prison avec sursis, interdiction de stade, renvoi… les suites de la vidéo raciste d’OM-Nice",
@@ -161,6 +201,14 @@
    "description": "",
    "pubDate": "2026-12-08T10:39:02+00:00",
    "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "Nice : les deux auteurs des propos racistes au Vélodrome écartés du club",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVU1WdllsaHVqZjRaeXp6dlNQY3JYWS1Yd2dIRTR2eFU5elpVYzNVUWRmYkNYN0hYRzRpMXo4RFJkWnZfNDllbGR4OXdQWWVzNV83WFpRU2hjNktEa1h2Z2FoekJxaDhIakhZOFd2bjBwOXRvRWQ4bjFqRzhvV2Q0QjY3M0QweFVieDdiSk1jYW1sSDVEbXlweVdmN1A3MWFIbTBXUzJZc09zSW1zZlhhb05xNjZ3czBic3c?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T10:33:33+00:00",
+   "source": "Foot Mercato",
    "raciste": true
   },
   {
@@ -604,12 +652,12 @@
    "raciste": false
   },
   {
-   "title": "OM - Les mots forts de Stéphane Richard sur la lutte contre le racisme et la mobilisation des supporters marseillais",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZlFacFEtV2RsWWhHR204R1pXaVJaQVZ0cnliVjJhUzlyY0lNLXM3OGNZTVg5eDIyTmY4T2pnWHhxTk1lcUhUWm9PdEhoWlo5R1F4cS1Sb2RmSkJvZkpLVk5saFJFUG9QaDE4NXhRVDlnb1hiZEpPUzE0Qi1VR0RudkVGQzlmWk9yTUM1MTF3dTh0aTRrX2YteFI4Rk9mTE5YWHFSa25tdEVMS0tPd05kc3poUUF5bXlla1pFdjd4Q05qRERmZnhfcnQycTFTVVpHS28wek00TVJXVGdjUlhPb080SU80ZWpla2dzc04zbWVITDdDcVNJN01iM1JWaGVjaDNkS083Tko5Y1lQeXow?oc=5",
+   "title": "OM - Le message fort de Stéphane Richard sur la lutte contre le racisme et la mobilisation des supporters marseillais",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOTdEaUN2S0VNUllvX25TM1FSNkkxWWN6a3JQNzBBOUY4NnM2N3hpTktsVDdIeHNiRUEtbUpZSzlhT0I3OS1FSjZfM1puSlZ4S2Z6Rzg1TVNGSXdvMG5mdFRKU1NSSjZFOHFvQzdjU2w0WDFkcHBuUExmeGtRcFIzckdqVWNOczI0ZHdmZGI4WTczNU5xRE5qYWVUY2dFWTJxbUZSczh0ZlhhRWRPWHF0SnBjeFlZTkt1QmtQTWJUamh2TEtlVFRRNzRzd1ZUWkNldnFWZ2E2di05TEtnR3lhLWFjM1M0djIzaGp0ZEhUVjNDQXhxS0pCclJlRk5ZamR6NVJCd25uVQ?oc=5",
    "description": "",
    "pubDate": "2026-12-06T20:56:00+00:00",
-   "source": "MadeInMarseillais",
-   "raciste": false
+   "source": "MadeInFoot",
+   "raciste": true
   },
   {
    "title": "Les supporters marseillais ont organisé une marche contre le racisme",

@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-11T05:52:40+00:00",
+ "maj": "2026-12-11T23:31:50+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 552,
+ "compteur_racisme": 553,
  "incidents": [
+  {
+   "title": "Ligue 1 - OL - OM : le coup d'envoi de l'Olympico sera donné par un ancien capitaine de l'OL",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-ol-om-le-coup-d-envoi-de-l-olympico-sera-donne-par-un-ancien-capitaine-de-l-ol-548842.html",
+   "description": "OFFICIEL MATCH Ligue 1 06/12. Les notes de l'OM face à l'OGC Nice ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec Papin.",
+   "pubDate": "2026-12-11T19:00:55+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Racisme dans le football : du terrain professionnel aux clubs amateurs, la vigilance reste de mise sur la Côte d’Azur",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdU1KZjhxWFRBaG9QYm81SG1DUnQwekFrZ1pGaDJERG5FdGdnb2hSUmxMdHFMaGdoN3VBa3pqR1VfWmtwUXBWcVVKMDhpWUhyQjB4ZENCLVFSYjF4RTVDN0VnMGgxZ2U5VER2NmJoa25xVFNjMVJQc210VlZVWTJHMGJFa25GY293VGo5alRtVlBsb0NZaC15aThPNGtMMlMyZW5WVGtNRnFVTGpYYndwdEhaOTV1UXhPMlVrSGt6Skg4RTJ6?oc=5",
+   "description": "",
+   "pubDate": "2026-12-11T08:10:00+00:00",
+   "source": "ici.fr",
+   "raciste": false
+  },
   {
    "title": "LOSC - Le club lillois sort du silence après les incidents à caractère homophobe survenus à Stuttgart",
    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-le-club-lillois-sort-du-silence-apres-les-incidents-a-caractere-homophobe-survenus-a-stuttgart-548740.html",
@@ -122,6 +138,14 @@
    "pubDate": "2026-12-09T21:39:38+00:00",
    "source": "Le Figaro",
    "raciste": true
+  },
+  {
+   "title": "LFP : Racisme, cartons, les autres décisions du mercredi 9 décembre",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlJnVktWT25xZjhZNmR0SThOX1NKVVFidV9FNVYtNnhCQy1wSmYxOUtRWFc2cWhJZ0t3SWNWbnp1MlFRbmw1alRnUkJrazdjc25NZjJqWTNOd2c2N1A1Ylp1QlNfb196U0FJTnZDRXA5cHlrSDNDNzVob2F5QmVaWDJnYlA1NGw4N3BSVkthOWFSVk5GbERNVWMxVFlINWt1RlE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T21:02:26+00:00",
+   "source": "Peuple-Vert.fr",
+   "raciste": false
   },
   {
    "title": "L'ex-référent supporters de Nice suspendu à titre conservatoire par la commission de discipline de la LFP après ses propos racistes au Vélodrome",
@@ -360,7 +384,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTFNQcnQtcnZtTFJ4QzRvWGp5R2pmdFZBVlhNWU1NTHpMc3MwMEhtdEZzSmVBSGxpQVA2YlIzWFFFeUE0czZOekt0SEsyRG5QTFRTNlRmbG1SVFZRaWhyOXhHeUhEZTB6empqalVzNFJzN0MyVl9MSVFLUHBkVFNwZGRPaVJway0yNWtldHNjdUxVWFJPenBNOTdkTURBMi0xaURPNzBCRWI3c0ptc05FRTR2RE5NbzAwMnpld29zV3RVdFg4TGhnNGM3cUhrek9ZNV9PRVFBVXotVkRhOUxaVG8wVDVwQQ?oc=5",
    "description": "",
    "pubDate": "2026-12-07T20:33:41+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -428,8 +452,8 @@
    "raciste": true
   },
   {
-   "title": "OM – Nice : Iotti dénoce les propos racistes « ignobles » du référent supporters du Gym",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnVGbmpZT0FRbUo5OEJTaE9jNnN3UzA1OEJ1ekVsbVVSQksyVEt3WFhMYXN6UE80WFowWUhOVi1Ga1NfODNmMXhxS21ZU2FERDFaaWQtaFQyQjk1WW1wSjhIVkU4b29hbllrVXpKV21aUmc2dGJHSU9ReC1BYjdvWFF2eEZTSGNDeld0S0k4aFROTlBoWXFFQS1BLV81QTZZRTRHUkdiaHRsZVdScmJZNTlIR1hTeWdzQzExLU5Bcw?oc=5",
+   "title": "OM – Nice : Ciotti dénoce les propos racistes « ignobles » du référent supporters du Gym",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW8xWnRWb0xfeDJSNWpNeTlkaldvaG5OS1YyQy1xTnpVQnB4R1RxRFFlZUhNRTFGelpTTUNlTDlJWThmSjV1NU9mSk5FZmNCYzRXSFRIUEhwQUhXVEFCZF9sLWZPQ2dtYS1BOGl2bS1SM3lNdTY4blI2eWkxWjlETEZyaWlrZjNYREx6bE5vZUdZSXB1YVN0WlFFRmVQaEphQnhUSXowcjBXeE10aDFmdEktS2R3eTczNUVTNFNIR3c?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:45:00+00:00",
    "source": "Sport.fr",
@@ -532,7 +556,7 @@
    "raciste": false
   },
   {
-   "title": "La Ligue de Football Professionnel condamne avec la plus grande fermeté les propos à caractère raciste tenus en marge de la rencontre entre l’Olympique de Marseille et l’OGC Nice, disputée dimanche 6 décembre au Stade Vélodrome.",
+   "title": "LA LFP CONDAMNE AVEC LA PLUS GRANDE FERMETÉ LES PROPOS RACISTES TENUS EN MARGE DE LA RENCONTRE OLYMPIQUE DE MARSEILLE – OGC NICE | LFP",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRWhCVWdNbjNZdUNWMVhxX2hCZlpLSzA3anpyanJqR0VPNUZSaHdrdUNEdWM5RHRodTdKTlltN2t6bGgwWFQ0SjU2aUFiOXVqOFRBWG5HZ1NUZXQzWXVSMEgyQnZLRTdreGZkNWF5TGpwRWVXZWhBT2gwWEw3eHRSVEJORFh4V2d4ZE42b2xFMGxZVlJsMUNzV3RJS0hITnV5M01aZTFQUHJFSGc5Zm81S0RUcjN5YW1hRkVxVHZYRXZEX2VrTmNTTG1FZWtMcWJZRzY4d3lRZ09zNmRaVTZTbFQybkFlSUtF?oc=5",
    "description": "",
    "pubDate": "2026-12-07T10:00:33+00:00",
@@ -656,7 +680,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T05:15:51+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -780,19 +804,19 @@
    "raciste": false
   },
   {
-   "title": "OM - Les messages forts des supporters marseillais contre le racisme et à l'encontre de l'UEFA lors du derby face à Nice",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY3h4MUtxT3R1ZnctT0VUTVlfTW9qN3J4UElrTXZmWExySmEwVlladGNzelBzbENnakY3OWJ1Tm1SX3h2VjZuSWlEXzBpTjN0VWVZNTRzX2FwYlh5bXRCLXFqa0xya04tRmc1eGtOcnNLeV9pUHVjQk5LOW5uQ3RzS1hYa2c0TnQ5QVFMaGdKeUZ4Y19aRVRRR1hOaGEzTEtJRDl2aWp2N1RSalBrMHVBVFp4M1JTV3BGVXl4TUQyMFo0SHV6MjJ2VDkyUHJLR0JDd1BETzVvVWQ5MjQwbm5DcDN0bS1xTE9TbmptMU4tUjZ6YnkxUktDcDJYNjBjdVRTWVpjaUJDY3ZmWkFNM3duT09qajk?oc=5",
-   "description": "",
-   "pubDate": "2026-12-06T20:35:00+00:00",
-   "source": "MadeInMarseillais",
-   "raciste": true
-  },
-  {
    "title": "OM - Les supporters marseillais déploient des banderoles fortes contre le racisme et ciblent l'UEFA",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWhqUmpIMzlWU1B6ZHhRMEdBdllVUkR1RnVyQ3RuNHlTU2pON2owSVVpMEVyVWpBWUo1WThCM3AxcE1pWmhvTnl2LXAxcVRaWVRzZk81Z1gwYjFtdGxoWHJjNDdQeDdISVU4dVlWRktXUUxXTjdzbjNnbTN1RTZ0UUpBYU54TlVlTGVyMldScVY0T0VYVXNBR0FESm9YcnNYamhldkIyanNpZi1kbU90VlFYbHFPbUhxOVZmTDZpSkwwSmF2eUhDVDNSYXBhYnBzNmJvSmctX2RnVE9NSWlyU1RBaVBGcXNhMmZXcWdJTQ?oc=5",
    "description": "",
    "pubDate": "2026-12-06T20:35:00+00:00",
    "source": "MadeInFoot",
+   "raciste": true
+  },
+  {
+   "title": "OM - Les messages forts des supporters marseillais contre le racisme et à l'encontre de l'UEFA lors du derby face à Nice",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY3h4MUtxT3R1ZnctT0VUTVlfTW9qN3J4UElrTXZmWExySmEwVlladGNzelBzbENnakY3OWJ1Tm1SX3h2VjZuSWlEXzBpTjN0VWVZNTRzX2FwYlh5bXRCLXFqa0xya04tRmc1eGtOcnNLeV9pUHVjQk5LOW5uQ3RzS1hYa2c0TnQ5QVFMaGdKeUZ4Y19aRVRRR1hOaGEzTEtJRDl2aWp2N1RSalBrMHVBVFp4M1JTV3BGVXl4TUQyMFo0SHV6MjJ2VDkyUHJLR0JDd1BETzVvVWQ5MjQwbm5DcDN0bS1xTE9TbmptMU4tUjZ6YnkxUktDcDJYNjBjdVRTWVpjaUJDY3ZmWkFNM3duT09qajk?oc=5",
+   "description": "",
+   "pubDate": "2026-12-06T20:35:00+00:00",
+   "source": "MadeInMarseillais",
    "raciste": true
   },
   {
@@ -1255,7 +1279,7 @@
    "title": "OM : « Mieux vaut un singe qu'un fasciste », la réponse d'un élu à la banderole raciste des ultras de la Lazio Rome",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXRoajF6QUJZMjM2QVNyekt3MjJjY1psMHE4YldKcnZybDdPMzVhNmdON2QxVWJIUGRKX3N3Y24zSDhsMHZuckd2SjZOMkg4Wk9nM2gyV3JwbnY3UExPYURrUGhleUVQX2RFVTJFR3dxUW5adlQ0S0xaQ3JhajlsQkpTS19fZzZMNHktZlNFTmJIR19LWkdnMHBKZGtoR2RYQTJJTzBFLWsxY2E2YTlJNzRIc1FINGlZTWpLN0VXUTZYdWhrbDNLSVZyRW9ZczVpZVpiMjczOWQyVzktTkN2NjNNV3VyWG8?oc=5",
    "description": "",
-   "pubDate": "2026-12-01T05:05:56+00:00",
+   "pubDate": "2026-12-01T08:00:00+00:00",
    "source": "Le Dauphiné Libéré",
    "raciste": true
   },
@@ -6974,5 +6998,8 @@
    "manuel": true
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "https://news.google.com/rss/search?q=racisme+football+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr : HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=cris+de+singe+football+when%3A30d&hl=fr&gl=FR&ceid=FR : HTTP Error 429: Too Many Requests"
+ ]
 }

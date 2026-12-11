@@ -1,8 +1,104 @@
 {
- "maj": "2026-12-10T09:38:39+00:00",
+ "maj": "2026-12-11T05:52:40+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 550,
+ "compteur_racisme": 552,
  "incidents": [
+  {
+   "title": "LOSC - Le club lillois sort du silence après les incidents à caractère homophobe survenus à Stuttgart",
+   "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-le-club-lillois-sort-du-silence-apres-les-incidents-a-caractere-homophobe-survenus-a-stuttgart-548740.html",
+   "description": "... sexisme , d'homophobie ou de violence constaté lors d'un événement du ... Grâce à notre équipe de journalistes, vous ne raterez rien de la Ligue 1 ...",
+   "pubDate": "2026-12-10T21:44:39+00:00",
+   "source": "madeinfoot.ouest-france.fr",
+   "raciste": false
+  },
+  {
+   "title": "LOSC - Le communiqué fort du club lillois après les agressions homophobes visant ses ...",
+   "link": "https://madeindogues.ouest-france.fr/infos/article-losc-le-communique-fort-du-club-lillois-apres-les-agressions-homophobes-visant-ses-supporters-a-stuttgart-548740.html",
+   "description": "Pronostiquez le score de votre équipe en Ligue 1 , défiez la communauté des supporters et cumulez des points au classement. De nombreux lots à ...",
+   "pubDate": "2026-12-10T21:42:04+00:00",
+   "source": "madeindogues.ouest-france.fr",
+   "raciste": false
+  },
+  {
+   "title": "Football : des supporters du LOSC victimes d'agressions homophobes de la part d'autres fans lillois à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdFREOGpIRjJET19fRUhKaGM5OFFhOHByd1RpVi1wcmw4d1ZpQ0laZ3pSZnFGWU1vRVNGV2hJRWNwZVozQmViR2l3dXhrR3VBdE1WNWQ4blpYUmhEcV9RdWFLbndfY1poNFByZURVX2FLSmV0Q1dBd2M4N21hNmFPRGZOMnhTNDNOVkRzOFozcDdNYTd3V19JNWlSMU9wQzFyZ3JsNUdzTlFhVzcydndGLW5IV2Fld012ZlI4V0JtT3F2aHpoN082elh4Z05EbVBRUnlTNC1R?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T21:32:51+00:00",
+   "source": "Association STOP homophobie",
+   "raciste": false
+  },
+  {
+   "title": "Ligue des champions : Lille condamne des violences homophobes parmi ses supporters pendant son match à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdjhmOGtTRWJiWDVrejdwQVVhb0dUQklGUmFxOUsxMktmSTZpNU1aZmhtdTR6OEk2UzF6aGZyQnFLYndNcmxHdTFuWEI0RXJyYXl0a1BPRV9wVEdhRk41akh0ZFVtaUFDNC1SSzg4aXM5SnpxSkU0SG9MWWlhQ01CaExSaDJ2MVdUWk5haDQ2a3V4NlBranE4TE85NlRRQmFrQ0RDSzFKckNiTE9COEgyYXJ3eGJPd3FsTDJUSXlsWENoNTVjdTVRRnE0MHlkU25OUnpEY2lIMFJlWmpYNTdxQmdzX1k2dlJvT0hqQVAyT2dHY0RjLUlBRV80YjF4bDJfUVE4OUZOakZueVU?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T21:19:54+00:00",
+   "source": "Le Figaro",
+   "raciste": false
+  },
+  {
+   "title": "Ligue des champions. Lille envisage de porter plainte contre certains de ses supporters ...",
+   "link": "https://www.ouest-france.fr/sport/football/lille-osc/ligue-des-champions-lille-envisage-de-porter-plainte-contre-certains-de-ses-supporters-apres-les-actes-homophobes-signales-a-stuttgart-2764abde-f4d9-11f1-af69-3079f260c458",
+   "description": "... sexisme , homophobie, violences). Lille OSC · Ligue des champions · Sport ... Ligue 1 . « On va passer de 115 à 270 M€, ce n'est pas un petit écart ...",
+   "pubDate": "2026-12-10T21:18:20+00:00",
+   "source": "ouest-france.fr",
+   "raciste": false
+  },
+  {
+   "title": "Des violences homophobes entre supporters lillois en Ligue des champions",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2ZSZ1p4U3RuSnk0ZmNWRV9mMHFZbDlIMG5pVUV5N05Ta285TFRRLXhYb1pkbnE4djVCTlNkMnpha2tSTnptQ01PM1dqTHRQZlB4T04xd0RKN2MzbjJPdm1ibmtfYXNmWXdOSDdtRXd6TEppd00wMC1hREpleGx0dHhtUFFaVGtyQ1A0SjFvUHBiY3R6cHJwaEg1X0oxbWtvYWFLZjk2YWl2cllhSUtVOW9ONmVIc01ibUNhMmlmRzY0cXFvd2Jz?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T17:26:28+00:00",
+   "source": "Le HuffPost",
+   "raciste": false
+  },
+  {
+   "title": "Enquête sur la mort de Morgane : Pourquoi la douleur des femmes est souvent sous ... - 20 Minutes",
+   "link": "https://www.20minutes.fr/sante/4268819-20261209-enquete-mort-morgane-pourquoi-douleur-femmes-souvent-sous-estimee-medecine",
+   "description": "Certains y voient une affaire de sexisme médical, qui aurait conduit à minimiser les symptômes de la jeune femme. ... Ligue 1 +. Un teaser décalé ...",
+   "pubDate": "2026-12-10T15:49:49+00:00",
+   "source": "20minutes.fr",
+   "raciste": false
+  },
+  {
+   "title": "Vidéos : Retour sur les récents incidents liés au racisme dans les stades de foot dans \"Y'a pas faute !\"",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMUU5b2VybVROcEM0cXVlNWVjZXVhZDRuLUNiaUozTlNTMWJaWGZyWnFYbTV2U2hpZjZWR2MzbGxXS2U4am5KLTVRZXFvbEowQ21lcjBCT2J5LTNHTlZnLXNjU1VBd0NrRTNuc19NVHp6Y2NObW03OEN1MkE4cFp3aVBTc01vbDB2bXZLZGhSbWo0ZFN6b3A0RDVsWTROeWF5NFNmVlZxaVVlN01SRTZTZ0hWNWl2QkJ5ZHh3TnZJTGtIdXhUNzljeFhWQU9CXzZpMTJfNTdsUXJhMGxhblJXcWhpNmZtOHZkczFOZzBxV2FUdGhPUk1rbjA4YUhqZlU5NVFSVWljdjE3d3ZaS2NZ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T15:49:13+00:00",
+   "source": "L'Aisne nouvelle",
+   "raciste": false
+  },
+  {
+   "title": "Le collectif Rouge Direct dénonce les insultes homophobes de supporters de Lille à Stuttgart, en Ligue des champions",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWl9rNWVTZXppSFdobm1KNHF0YlgxRTFpMU9laVg2OTQ2aWQ5cXF3UG52MXVSWFMwTHVpWkVxc0tOX3oxSEU5d1ZQVVRGX1YzMlF0UjYya01wdjBFRGdIVm1idHpKeDV4clMyMjI0aEpKOHVYY2VoUWRjM0k5ZEU0d3Q3WXBOcFJEM19hMm53aVN6STd5aEZQMHhLLVU0Q2NzQ1NnaVVDRTgwbFdHVUROcndDbEx6Y2lKMEQwYmcwYUlmYWNuQVBtWVBGVzAwNjFCUEJuLWFHNlFDclUyaEpPeVdyWE0xT0NrU2N5Ul9selRYV0ZzZmNpV2d4cjQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T13:02:31+00:00",
+   "source": "L'Équipe",
+   "raciste": false
+  },
+  {
+   "title": "Ligue des champions. Des supporters du Losc dénoncent des agressions homophobes par d’autres Lillois dans le parcage à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWG4wbDBYTEs5RHJHQUh0cFlqN0RyYkVuVTJqX21hQmZoUnZLdjFWMHRzOXFOcmhGR3FqSnFLaVJwNDZUUW44MG5OemVEMGlqcmFTdC1SbS1ILV9LY0g5d1NENkZJT2x5M3dtd05yWFBlOGxzZzNfbm43dWQ3Y2lsSFNfaFl2emlldVpJa1ZfeFNPaHlqWjVlMjdKWTZSSDE2ZmlYOFdLeDZUdXgyVVZ2M1J4WjFzNlhnc1I2Y0pmT0JhQmZROHZyLS1HNnN6WXVLNjFoS1ZFSHJTaG9TYU1Kekw3NWRYYmhKSUF5Mk1ObHFzaWNJQUw2R3NpWWRWQ0tLVzk4eFdKWmo3a3hwd1ZMQVNqUF9qS2F6R0VNbnltQXhxbE1sMFlIM2VZb1lBZTlBZGlKT3UwM1otZmNh?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T12:19:56+00:00",
+   "source": "Ouest-France",
+   "raciste": false
+  },
+  {
+   "title": "« C’est quoi ces gros pédés de Lensois ? » : des supporters lillois dénoncent des agressions homophobes en parcage",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlFuVFZyTjUyT1NlRHlJLW9PSEFCTGlrbFExRmZIellZbUNTbEN0Y2pxX2dWRjlDYzNaeFNFWXAydUEwNU1sYXd5aGpJd25hYkpLeDFCbWpHemZCaldvRXFvNzhseDJOR1VKU2JpRUVZbDZJSE4zaDJKZV8wVDY2NEluWEVPOEFoYkY2Wk4xY0hURE03QzBqeXVtOGJfWjVWRU9HVVpZSUdjdENEczZ4aVItRHpfNkpBZ3c?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T11:35:51+00:00",
+   "source": "SO FOOT.com",
+   "raciste": false
+  },
+  {
+   "title": "Propos racistes avant le match Marseille-Nice : la Ligue de Football Professionnel suspend un collaborateur de l'OGC Nice",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNT0xrS2VqYndnTmROcjhqcFVUbm9DRUZEYlJ1bGpvZ0l4cDNnaDBIaHlDeFY0QURZS0tKeWlSVHBlZ1pzZkN5RmRGdEs3bXdqSWRQX1N0NmNlZVVOUjY0TldNTjZ5Y185S29YM05UVnlEdnAyNkQzdXBZc0RPdVVERlJSVE45QU15ekE2YmZZOW5yWFZ3MjlqWHc2RnVhUDlWem1IcEUxVEVnNzhVTUFaQ0xfVmxFOS04UjRtMk0zNVJaeFZLZGtmbkxnWXlZa0trUWsxQ29rcVNHcEJNYmh0UHZtdGtpQkNOdTVmakRHWkVNQTg5d2NwYll0YW1ib05aYmt5WXNtVl9NWDlzbU9Hdkh0VllWekNlMjl1STFoSlAwVlFJQjN1S0ozNUhFeU1wdWdSSURLTVdIbmRZODBv?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T10:13:27+00:00",
+   "source": "France 3 Régions",
+   "raciste": true
+  },
   {
    "title": "Propos Racistes en marge du match de ligue1 Marseille Nice : prison",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0pieW9BQ29QdUVXdWc1SmQ5QUFwTFI3M3RLVHNQenV2RTg3SzNLXzJVWk94eFlZYnYxNjBPY1ZuX0J0Q1dPLVhZNW16MWpOcWVGN0JjQkJOM2xaWm9BaGp1OUpiZjJUVUxTVk9wcXBfN2daZzl4QTVSNmFZX1JaT0hqcS1nYzV5UTJ5eW1sTUhFWl90ZnhJY0RXNFJPeGVs?oc=5",
@@ -36,11 +132,11 @@
    "raciste": true
   },
   {
-   "title": "Ligue 1 - OM - OGC Nice : la commission de discipline de la LFP sévit contre Frédéric Braquet après ses propos racistes",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYnhiU01hQ21zalpGYlBOYnJBZEFYZFpHcERaTm5vQmpaY0JZRFdhems1WXVsZUdUQ2VqWGdRSW03SEJJOFFEeU9aaExNSnNZOFNnSTVlbEwxVkJBWWNJaUZGdU9KVDlIc09LQlQxYlJkUnQyQmxSWU42TmRMa1FTMXlFclNsUDlTT19xSWhZNU1LOThIMjlRbUFXdTdNRHhtMmdacDA4MUNEaUdQbEhQNVlvTU5ldXVpN0s0TDBaRnhrYW1NS3gwQXNkS3FzcFA0dkpFQTRtckRxN0NuTmFrVjl0SkZxZWk5Qkt4LVY1QlNkY0NSbDJ3YVF1SU9heXg3M2JSSGVGdzQ2Z2R3THc?oc=5",
+   "title": "Ligue 1 - OM - OGC Nice : la commission de discipline de la LFP prend une première sanction contre Frédéric Braquet après ses propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOeUEyVmJaeVNnckNUS1FHRFhfQW1tX2FqRFNIOVE1YzBSYXptbGJweTZ1MzFZZVJuZjNLTHZsU3hFTVZldUt1SGw3WkoxSXROOEVxVExnOTJuSTN1RHJvT3c3Wkx3U1gyekpnMFJDTVlkUFNQWTBvOWp0Vl9fenl3UEMxaTFucERMXzVfVU9Dc1ZtTHNPWHM2T1BxNW9zV0lDRlMzSHQ0R0JoMFVIdzh5TTVrV3RoZzFCZ01Kem5nWDRTcUpwZENhaWpkMXVPTmhoY1dmQUs2MnJJeDF6TlVlTlRyNllpc2VMcnlyMll1UTRrbnNKcHFDZzg4b1dEY2hOWlJNTExmeUZsSTZyT1hzN2xvVTZxVEdqUjZDWmlYMm1rdw?oc=5",
    "description": "",
    "pubDate": "2026-12-09T20:46:00+00:00",
-   "source": "MadeInMarseillais",
+   "source": "MadeInFoot",
    "raciste": true
   },
   {
@@ -264,7 +360,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTFNQcnQtcnZtTFJ4QzRvWGp5R2pmdFZBVlhNWU1NTHpMc3MwMEhtdEZzSmVBSGxpQVA2YlIzWFFFeUE0czZOekt0SEsyRG5QTFRTNlRmbG1SVFZRaWhyOXhHeUhEZTB6empqalVzNFJzN0MyVl9MSVFLUHBkVFNwZGRPaVJway0yNWtldHNjdUxVWFJPenBNOTdkTURBMi0xaURPNzBCRWI3c0ptc05FRTR2RE5NbzAwMnpld29zV3RVdFg4TGhnNGM3cUhrek9ZNV9PRVFBVXotVkRhOUxaVG8wVDVwQQ?oc=5",
    "description": "",
    "pubDate": "2026-12-07T20:33:41+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -428,6 +524,14 @@
    "raciste": false
   },
   {
+   "title": "« Marseille antifasciste », « Marseille anti-nazi » : les supporters de l’OM défilent contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdi1KekhqNFNvV0tvdEFXY0ZLZlBWZTcwZzlWZFhFSnBoRjQxNVQ3MEFUdmVpTXZVMUJkVWVJeDJOYlc1eVhTNDlzUUFONFEtd2l0WnVQQjBuV3N1eFd2NWFKcHdjTHp1X3FTbENoU0M3d3VoQ0NaeUl4TlhWRzNQanlJeUgtLUcwcDYtUVF2SzI3dndpSTdmX0pZVXpUdlNrWE5Xc3JSN011YW9KRWNxLXN1TjlzN2htcHppM2JMMVZqQzNadjIzeUQwNjF4dnpERXF0TzR4WQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T10:01:28+00:00",
+   "source": "L'Humanité",
+   "raciste": false
+  },
+  {
    "title": "La Ligue de Football Professionnel condamne avec la plus grande fermeté les propos à caractère raciste tenus en marge de la rencontre entre l’Olympique de Marseille et l’OGC Nice, disputée dimanche 6 décembre au Stade Vélodrome.",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRWhCVWdNbjNZdUNWMVhxX2hCZlpLSzA3anpyanJqR0VPNUZSaHdrdUNEdWM5RHRodTdKTlltN2t6bGgwWFQ0SjU2aUFiOXVqOFRBWG5HZ1NUZXQzWXVSMEgyQnZLRTdreGZkNWF5TGpwRWVXZWhBT2gwWEw3eHRSVEJORFh4V2d4ZE42b2xFMGxZVlJsMUNzV3RJS0hITnV5M01aZTFQUHJFSGc5Zm81S0RUcjN5YW1hRkVxVHZYRXZEX2VrTmNTTG1FZWtMcWJZRzY4d3lRZ09zNmRaVTZTbFQybkFlSUtF?oc=5",
    "description": "",
@@ -481,14 +585,6 @@
    "description": "",
    "pubDate": "2026-12-07T08:13:00+00:00",
    "source": "Maxifoot",
-   "raciste": false
-  },
-  {
-   "title": "« Marseille antifasciste », « Marseille anti-nazi » : les supporters de l’OM défilent contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdi1KekhqNFNvV0tvdEFXY0ZLZlBWZTcwZzlWZFhFSnBoRjQxNVQ3MEFUdmVpTXZVMUJkVWVJeDJOYlc1eVhTNDlzUUFONFEtd2l0WnVQQjBuV3N1eFd2NWFKcHdjTHp1X3FTbENoU0M3d3VoQ0NaeUl4TlhWRzNQanlJeUgtLUcwcDYtUVF2SzI3dndpSTdmX0pZVXpUdlNrWE5Xc3JSN011YW9KRWNxLXN1TjlzN2htcHppM2JMMVZqQzNadjIzeUQwNjF4dnpERXF0TzR4WQ?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "L'Humanité",
    "raciste": false
   },
   {
@@ -1249,6 +1345,14 @@
    "description": "",
    "pubDate": "2026-11-30T11:12:56+00:00",
    "source": "sportmag",
+   "raciste": true
+  },
+  {
+   "title": "« Les personnes qui ont commis ces actes doivent désormais en assumer les conséquences » : Edin Terzic condamne les insultes racistes subies par les frères Williams à Malaga | Foot - Coupe du Roi - Athletic Bilbao",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQU2RhNi1oYjRLUjg2dFA0RGNyclZZTmdSaTZuZm95ckxxWXg1RXRfNUJxd1c3R244UWJkQm4wVUtmQmV0a1hQLXQ1Z25lOFN0M3VtNjUyUXVfRGdNWE0zdHQzM2F2b0hvcUxCYVhUQjRkMlFkRVA4MUdNcGFMbzFYUmc0TWRIM1NtazJwNnFjODhlQnlJbXJvMERUZzZ2NndyVTdRSmh4OW5JMU5neUFSUV9mU2VycE5fNlRaTDdzZ0kxaXNfMHdQcU9SQTZ0Y0txSzJGcGhINDM1Q2hZVmpzWHl2YkFjOW5USEpPRWRUaDlUWE44T3d4V2dQcVhrdUdOZUF6cWo5ZkthVnFWa3A3bGoxYnNBX3V1OHc3czZ1SklTNFRJSkpCd2lzakFFU1JC?oc=5",
+   "description": "",
+   "pubDate": "2026-11-30T08:00:00+00:00",
+   "source": "L'Équipe",
    "raciste": true
   },
   {

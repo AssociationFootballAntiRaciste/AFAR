@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-11T23:31:50+00:00",
+ "maj": "2026-12-12T14:48:35+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 553,
+ "compteur_racisme": 555,
  "incidents": [
+  {
+   "title": "Ligue 1 - Les cotes et pronostics de OL - OM : notre analyse complète",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-les-cotes-et-pronostics-de-ol-om-notre-analyse-complete-548830.html",
+   "description": "... match de clôture de la 14ème journée de Ligue 1 . L'écurie rhodanienne ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec ...",
+   "pubDate": "2026-12-12T09:41:36+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Dordogne : une commission de discipline ouverte après des insultes homophobes lors d’un match de foot",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeW9pcnFSVU9DbmxUbDI4LWVfRTJtNWxmMHExOVhtM0tsNzFxT21KMURWWHRBVXhxTTZsZHFVX3l5XzJzY2pyVnBnZjlPRkpZQXpDRE5iZEZmZGR6YlNXeUtmUkp3Z05CODBUMjZIZ3hnemRJR0FSTi1NcXBSUTMzOXpEWnFTOUJJOWFOaldiVzlyeVJETHp0LTdQaWhkUVJVMjFZaFdERlVPUWhCd1E2SnF5RG9CVkFaME8tbzBsVl9XaVBNZFE3TEV2UHVybGNLdkpndGZCTDk2TllZZERJQWJKdmNfeElhV25RZ215UWpXQQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-11T22:58:08+00:00",
+   "source": "Dordogne Libre",
+   "raciste": false
+  },
   {
    "title": "Ligue 1 - OL - OM : le coup d'envoi de l'Olympico sera donné par un ancien capitaine de l'OL",
    "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-ol-om-le-coup-d-envoi-de-l-olympico-sera-donne-par-un-ancien-capitaine-de-l-ol-548842.html",
@@ -84,19 +100,19 @@
    "raciste": false
   },
   {
+   "title": "Ligue des champions. Des supporters du Losc dénoncent des agressions homophobes par d’autres Lillois dans le parcage à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZ3dhNjZsX1BUWk9JczBXN1FsMWNQazZzUWx2b3ZmeU9ibmV0ZFI2WGRrMFFiRml2UGY1a1RhTFMtQTBKNXFleHhCQlVjeURNUW8ybDdKVlN2YlZBdThZTmVqcVU2Ym1vWDd3d3hYOEw3OHhvaFJJekZPVC1DMDA2bjcydmVlZlN6WEhuVFRBb01iVWdFQjVDcUdiOFVwV09ua3o3YW0yM19kdFpxUFJhdzkzU2d3LXhCN3doQzNLdVBvX3p3N0xxY3c1X3M4OVNLUlU3a1FxNC1xdGc1T2M4ZnFicEtrcFFCYlRUTC1JQnNzY01WU01yZEt3dEVDN3liYWpfNWNXWWtXZ0tya0trV1l4TlpQMGhISFI0eWJB?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T13:19:00+00:00",
+   "source": "maville.com",
+   "raciste": false
+  },
+  {
    "title": "Le collectif Rouge Direct dénonce les insultes homophobes de supporters de Lille à Stuttgart, en Ligue des champions",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWl9rNWVTZXppSFdobm1KNHF0YlgxRTFpMU9laVg2OTQ2aWQ5cXF3UG52MXVSWFMwTHVpWkVxc0tOX3oxSEU5d1ZQVVRGX1YzMlF0UjYya01wdjBFRGdIVm1idHpKeDV4clMyMjI0aEpKOHVYY2VoUWRjM0k5ZEU0d3Q3WXBOcFJEM19hMm53aVN6STd5aEZQMHhLLVU0Q2NzQ1NnaVVDRTgwbFdHVUROcndDbEx6Y2lKMEQwYmcwYUlmYWNuQVBtWVBGVzAwNjFCUEJuLWFHNlFDclUyaEpPeVdyWE0xT0NrU2N5Ul9selRYV0ZzZmNpV2d4cjQ?oc=5",
    "description": "",
    "pubDate": "2026-12-10T13:02:31+00:00",
    "source": "L'Équipe",
-   "raciste": false
-  },
-  {
-   "title": "Ligue des champions. Des supporters du Losc dénoncent des agressions homophobes par d’autres Lillois dans le parcage à Stuttgart",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWG4wbDBYTEs5RHJHQUh0cFlqN0RyYkVuVTJqX21hQmZoUnZLdjFWMHRzOXFOcmhGR3FqSnFLaVJwNDZUUW44MG5OemVEMGlqcmFTdC1SbS1ILV9LY0g5d1NENkZJT2x5M3dtd05yWFBlOGxzZzNfbm43dWQ3Y2lsSFNfaFl2emlldVpJa1ZfeFNPaHlqWjVlMjdKWTZSSDE2ZmlYOFdLeDZUdXgyVVZ2M1J4WjFzNlhnc1I2Y0pmT0JhQmZROHZyLS1HNnN6WXVLNjFoS1ZFSHJTaG9TYU1Kekw3NWRYYmhKSUF5Mk1ObHFzaWNJQUw2R3NpWWRWQ0tLVzk4eFdKWmo3a3hwd1ZMQVNqUF9qS2F6R0VNbnltQXhxbE1sMFlIM2VZb1lBZTlBZGlKT3UwM1otZmNh?oc=5",
-   "description": "",
-   "pubDate": "2026-12-10T12:19:56+00:00",
-   "source": "Ouest-France",
    "raciste": false
   },
   {
@@ -156,11 +172,11 @@
    "raciste": true
   },
   {
-   "title": "Ligue 1 - OM - OGC Nice : la commission de discipline de la LFP prend une première sanction contre Frédéric Braquet après ses propos racistes",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOeUEyVmJaeVNnckNUS1FHRFhfQW1tX2FqRFNIOVE1YzBSYXptbGJweTZ1MzFZZVJuZjNLTHZsU3hFTVZldUt1SGw3WkoxSXROOEVxVExnOTJuSTN1RHJvT3c3Wkx3U1gyekpnMFJDTVlkUFNQWTBvOWp0Vl9fenl3UEMxaTFucERMXzVfVU9Dc1ZtTHNPWHM2T1BxNW9zV0lDRlMzSHQ0R0JoMFVIdzh5TTVrV3RoZzFCZ01Kem5nWDRTcUpwZENhaWpkMXVPTmhoY1dmQUs2MnJJeDF6TlVlTlRyNllpc2VMcnlyMll1UTRrbnNKcHFDZzg4b1dEY2hOWlJNTExmeUZsSTZyT1hzN2xvVTZxVEdqUjZDWmlYMm1rdw?oc=5",
+   "title": "Ligue 1 - OM - OGC Nice : la commission de discipline de la LFP sévit contre Frédéric Braquet après ses propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYnhiU01hQ21zalpGYlBOYnJBZEFYZFpHcERaTm5vQmpaY0JZRFdhems1WXVsZUdUQ2VqWGdRSW03SEJJOFFEeU9aaExNSnNZOFNnSTVlbEwxVkJBWWNJaUZGdU9KVDlIc09LQlQxYlJkUnQyQmxSWU42TmRMa1FTMXlFclNsUDlTT19xSWhZNU1LOThIMjlRbUFXdTdNRHhtMmdacDA4MUNEaUdQbEhQNVlvTU5ldXVpN0s0TDBaRnhrYW1NS3gwQXNkS3FzcFA0dkpFQTRtckRxN0NuTmFrVjl0SkZxZWk5Qkt4LVY1QlNkY0NSbDJ3YVF1SU9heXg3M2JSSGVGdzQ2Z2R3THc?oc=5",
    "description": "",
    "pubDate": "2026-12-09T20:46:00+00:00",
-   "source": "MadeInFoot",
+   "source": "MadeInMarseillais",
    "raciste": true
   },
   {
@@ -205,10 +221,10 @@
   },
   {
    "title": "Football. Propos racistes à Marseille : le club de Nice se sépare des mis en cause, la justice les condamne",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXNiSTZzaUs5ZTJUMmRlSThHXzh2Uy11MW02bHJERG51bHkySWRtRHBNSC1CTWlaNUZhSlRJaGVoNHRBOUJhMGJjYmZ4QXRjMzZhcE8xR3VEYzFQV2g3N29vU2ljQ0FBREtSeXUxdndTVGJDY1pFVVU5dnRFQTV6UnpWbm1DMXN1VHFUX3pJZlN5UTJKUTRkTk1TYzdtMlo3Y1lrOEtZdVhJdDgybW9XNXBxQUNVZUZXdGdNd196NzhNdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejYzQWNJYkNrME9xanBKMWZpTGt4WndtR2RCeXBXMjVsTk1ObkRnRmN0ZE5VMWx0SThyUXRlYVJJakhmWHQ1MlNCT0lTa1o1cFFRSzNvUjRRWERiYVYwbTZBTFdObnhEb1d4aV9HZ25aZTYwZzhGWENJQ1ZUdEdic01nWTlxZTNJZFc1SnJ6ejhmV0pHZHQ3ZzBVVHM1bTBKN1ZaZV9aclkwdjd2N0NWTmFxcTM2WkNFencxSkJ0aFpfOG90THFFSmNPYzdndWFMdmJJ?oc=5",
    "description": "",
-   "pubDate": "2026-12-08T16:30:00+00:00",
-   "source": "Le JSL",
+   "pubDate": "2026-12-08T16:46:01+00:00",
+   "source": "Le Republicain Lorrain",
    "raciste": true
   },
   {
@@ -297,6 +313,14 @@
    "description": "",
    "pubDate": "2026-12-08T11:15:47+00:00",
    "source": "RTL",
+   "raciste": true
+  },
+  {
+   "title": "OGC Nice : les deux auteurs des propos racistes ne font plus partie du club",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVm9mT1p1WWNaUjdkeUpCNW9ZLUhXSXNzRXlUNkNyMkVSYW1zZmpybzlWRTZoQkozek1sdldqWkpDYzNwaEJMeU5lOU1lTnB3cGJlbFFZaDVIQnZ4TzNEbU1qTWVUODZaRFkxQXp5QlNBWXJuSmhRNy02bzFZeDZsV2tFVXA3anlpbm4zd0ppaXN6azdPS3lCNlBVNXFuMnhVTkpRS2lB?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T11:12:48+00:00",
+   "source": "AfricaFootUnited",
    "raciste": true
   },
   {
@@ -680,7 +704,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T05:15:51+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -1140,6 +1164,14 @@
    "raciste": true
   },
   {
+   "title": "Le président de l'OM Stéphane Richard évoque « des comportements inacceptables des supporters de Sofia » et condamne « les saluts nazis et les cris de singe »",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVHowX2M1aVJzYmZ4emJlbmVnOTdDNGtsdVhRdmFLYllWTDdjZmVfQUxDdFl4ZTJ3X0o4RWhSNXIzYnF3c3ZwRUMtTXBWZHNJRkpxZktmWGZLX1UwbnF3dFdrRk9xVFRMMW1QS2V2NnJxWnluTE9GYWJOa0w5Nm5DUl8wM2VBYWpya0VkemVhY0tvbXJ5MVFGUUVOYnI4TDZoSWs5RmtGMzFJeVlvRlNkWXRvemZlNHFnemNYdFVIeTBlZk9jQ1h4aEtPQ1BJRWpwczA4NDd2WW52UW1EcTZVWUllS2xPX1puOFFtcUpKS0I1VFd1ZnpXckRnQnE1RVNKVHVYalFERERkMFkxZlFoc05HOS1VZHpVWnpKcWdkWUdyU01rU3BUVQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-04T08:00:00+00:00",
+   "source": "L'Équipe",
+   "raciste": true
+  },
+  {
    "title": "Salaires, promotions, accès au métier… Malgré des progrès, les inégalités homme-femme ...",
    "link": "https://fr.news.yahoo.com/sport/salaires-promotions-acc%C3%A8s-au-m%C3%A9tier-185350841.html",
    "description": "sexisme - Bien que les femmes aient un niveau de diplômes en ... Toulouse-PSG : Sur quelle chaîne TV et à quelle heure voir le match de Ligue 1 ?",
@@ -1153,14 +1185,6 @@
    "description": "Ligue 2 BKT® - France . Aujourd'hui. 20:00. Clermont - Metz. 3.05. 3.30. 2.08 ... Un gamin de 10 ans balance des insultes racistes pendant un match ...",
    "pubDate": "2026-12-03T23:55:17+00:00",
    "source": "sofoot.com",
-   "raciste": true
-  },
-  {
-   "title": "Le président de l'OM Stéphane Richard évoque « des comportements inacceptables des supporters de Sofia » et condamne « les saluts nazis et les cris de singe »",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVHowX2M1aVJzYmZ4emJlbmVnOTdDNGtsdVhRdmFLYllWTDdjZmVfQUxDdFl4ZTJ3X0o4RWhSNXIzYnF3c3ZwRUMtTXBWZHNJRkpxZktmWGZLX1UwbnF3dFdrRk9xVFRMMW1QS2V2NnJxWnluTE9GYWJOa0w5Nm5DUl8wM2VBYWpya0VkemVhY0tvbXJ5MVFGUUVOYnI4TDZoSWs5RmtGMzFJeVlvRlNkWXRvemZlNHFnemNYdFVIeTBlZk9jQ1h4aEtPQ1BJRWpwczA4NDd2WW52UW1EcTZVWUllS2xPX1puOFFtcUpKS0I1VFd1ZnpXckRnQnE1RVNKVHVYalFERERkMFkxZlFoc05HOS1VZHpVWnpKcWdkWUdyU01rU3BUVQ?oc=5",
-   "description": "",
-   "pubDate": "2026-12-03T23:22:09+00:00",
-   "source": "L'Équipe",
    "raciste": true
   },
   {
@@ -2778,14 +2802,6 @@
    "pubDate": "2026-11-12T08:00:00+00:00",
    "source": "Le Populaire du Centre",
    "raciste": true
-  },
-  {
-   "title": "Dordogne : une commission de discipline ouverte après des insultes homophobes lors d’un match de foot",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeW9pcnFSVU9DbmxUbDI4LWVfRTJtNWxmMHExOVhtM0tsNzFxT21KMURWWHRBVXhxTTZsZHFVX3l5XzJzY2pyVnBnZjlPRkpZQXpDRE5iZEZmZGR6YlNXeUtmUkp3Z05CODBUMjZIZ3hnemRJR0FSTi1NcXBSUTMzOXpEWnFTOUJJOWFOaldiVzlyeVJETHp0LTdQaWhkUVJVMjFZaFdERlVPUWhCd1E2SnF5RG9CVkFaME8tbzBsVl9XaVBNZFE3TEV2UHVybGNLdkpndGZCTDk2TllZZERJQWJKdmNfeElhV25RZ215UWpXQQ?oc=5",
-   "description": "",
-   "pubDate": "2026-11-12T08:00:00+00:00",
-   "source": "Dordogne Libre",
-   "raciste": false
   },
   {
    "title": "Le PSG se positionne sur le sulfureux dossier Gianluca Prestianni - Foot Mercato",
@@ -6998,8 +7014,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=racisme+football+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr : HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=cris+de+singe+football+when%3A30d&hl=fr&gl=FR&ceid=FR : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

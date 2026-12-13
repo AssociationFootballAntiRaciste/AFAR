@@ -1,8 +1,40 @@
 {
- "maj": "2026-12-13T05:57:58+00:00",
+ "maj": "2026-12-13T21:37:18+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 557,
+ "compteur_racisme": 561,
  "incidents": [
+  {
+   "title": "Toulouse FC : des chants homophobes et antisémites dénoncés chez des supporters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTBKZ1VpUVdXRWlOOEdCdE1nRnB0LUwydDJZV1Q2Q25IMmtYTU1CVnU5V0dDeGJlTU1pUmdXRE1pRG9lcG9oOF9QRnVGUUFBNVVjOGRfMGppRTlGM29MSmtmaDdwX1c3SDdfZkdWNlZSdWFudmo0SW1zU2RBd2FLVmVYSDFSMmd1aEcwenJGNXV1V0FhNFdOeVZnU2lmLUpHZjJlc1c2VVF1WV9sX0E?oc=5",
+   "description": "",
+   "pubDate": "2026-12-13T21:07:57+00:00",
+   "source": "Association STOP homophobie",
+   "raciste": true
+  },
+  {
+   "title": "Indignation et sanction après des injures homophobes et antisémites d'un supporter de Toulouse",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmVrLTJzNXI5SklpOE1vY2w3aDV5WDdHbGRld2hQT3RfQmZmYUprR2JJMmJZbG96Zi01by0xS2x0TlRQUjJNMHFDcl9XNktzV2lya1hwYXRmUXBma0pvQzBER3FPVmNmZ3F4RnFFMm5RY043M3c2YmJhcks2NHNnTkh4alAwMTRvN1p3c1l2Z0hQYXg3V0pWMU0zZFdHZU1UU3VKaXZHbDhKV2JIZzd4ckF5Q0lfM18yT0xlS01sQWF0ZUdCZzhFeHByUlk5MjB6aEcxN3QxVE5hUUc5ZUE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-13T14:15:36+00:00",
+   "source": "L'Équipe",
+   "raciste": true
+  },
+  {
+   "title": "OM - Les Marseillais vont à Lyon en train ! - MadeInMarseillais",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-om-les-marseillais-vont-a-lyon-en-train-549005.html",
+   "description": "... équipe de Lyon à l'occasion de la 14e journée de Ligue 1 ! #OLOM ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec Papin.",
+   "pubDate": "2026-12-13T10:49:39+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "« La violence n'a pas sa place dans notre football » : le District de Haute-Garonne appelle à ...",
+   "link": "https://actu.fr/sports/football/la-violence-n-a-pas-sa-place-dans-notre-football-le-district-de-haute-garonne-appelle-a-se-mobiliser_65174140.html",
+   "description": "... District Haute-Garonne de Football appelle à une mobilisation contre les violences dans le football ... Des insultes racistes fusent dans le public, le ...",
+   "pubDate": "2026-12-13T10:38:17+00:00",
+   "source": "actu.fr",
+   "raciste": true
+  },
   {
    "title": "TFC : des chants antisémites et homophobes filmés lors d’un déplacement d'ultras, le club \"condamne avec la plus grande fermeté\"",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ2t3TnhCQUEzdVJHeUJfR0Y2aTlyRkkxU1duS2hQTXl0a0xmeU5NTnBMRElGa0tmSGNtMmd4RDgwaWhBMi1BMnNLem5NTTVKeGxuUjhfRlNCY2xFMUlfXy1XeTB6YWM2YVhib0JuRHZSV2FjdE5UdUZDdEZzem81ZV9zaTBMVmhyVkhFemMwVGdUQWZfUHdtdFZ3V3lWNWN6V2dfb2pIYTlfQWJNdWQ0U0E4UHI1aEJ6WlFBN08xRk5EYk4tVzB5MXBPYzJRdWRqTDRBS0hWd0dLd2RBUV9rVXZkdW9iZWtXVXhra2E2UnJjU19xelJabnM0Yk1uRzA?oc=5",
@@ -129,6 +161,14 @@
    "description": "",
    "pubDate": "2026-12-10T11:35:51+00:00",
    "source": "SO FOOT.com",
+   "raciste": false
+  },
+  {
+   "title": "LOSC : des supporters victimes d’agressions homophobes à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVg1dmhrUVJ4aFh5dzlsQnVMQ0Z0Yi02RWJlM0Y4Mlhqb1NMNmtnaHJuLUszRnNfWldRQWI5cWYtMUxuVllaX2JxQjU1TVVlUGlGRVJPTUJ2X09LNm9nUzlvRTF5YWZGbXJhYVF5SEJDX2VRZWtKNEFRb0RuOWtLN2VTd213bHA5dUVKYy1TMWhPdkIwSi15UlI3WDBwQnNMLVJvN0YxSTRmMnZ2OGRfVWNn?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T10:16:08+00:00",
+   "source": "Foot Mercato",
    "raciste": false
   },
   {
@@ -344,7 +384,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
    "description": "",
    "pubDate": "2026-12-08T10:42:43+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -512,7 +552,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3gtdFFLZWZ1OHZFRkxGeFRoV2ZpR3RNMW1vb0h1WkluM04tYnFhcGY5N185RmZTcGVnY1J6VXBnTDE2NzV5YW5pdklVWU93UHdmWWtzdzIyeXUwN3BFU0JKbUpGRHdldVRsMk94VFhTUE12bEc1NzI2M2dxay1pR1RXME1FWkFid0tqalJZYUlGRlMxNmZLclA4LVBXNjM2NHBEM0VtQzJjdTVvMndnUFNFOEFJeEZlVklKdkRtMXF6WVd6STBVc0w2elc1OVQyR2EyYkdvMVc1amhmQXloVkpZZkwyUmh6azBMQUwzWjZkZ1pUQTZkcGtjVXdkd2oxQjFRTzA5X1dBRFU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:15:32+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {

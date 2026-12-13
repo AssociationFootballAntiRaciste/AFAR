@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-12T14:48:35+00:00",
+ "maj": "2026-12-13T05:57:58+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 555,
+ "compteur_racisme": 557,
  "incidents": [
+  {
+   "title": "TFC : des chants antisémites et homophobes filmés lors d’un déplacement d'ultras, le club \"condamne avec la plus grande fermeté\"",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ2t3TnhCQUEzdVJHeUJfR0Y2aTlyRkkxU1duS2hQTXl0a0xmeU5NTnBMRElGa0tmSGNtMmd4RDgwaWhBMi1BMnNLem5NTTVKeGxuUjhfRlNCY2xFMUlfXy1XeTB6YWM2YVhib0JuRHZSV2FjdE5UdUZDdEZzem81ZV9zaTBMVmhyVkhFemMwVGdUQWZfUHdtdFZ3V3lWNWN6V2dfb2pIYTlfQWJNdWQ0U0E4UHI1aEJ6WlFBN08xRk5EYk4tVzB5MXBPYzJRdWRqTDRBS0hWd0dLd2RBUV9rVXZkdW9iZWtXVXhra2E2UnJjU19xelJabnM0Yk1uRzA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-12T16:31:00+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
   {
    "title": "Ligue 1 - Les cotes et pronostics de OL - OM : notre analyse complète",
    "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-les-cotes-et-pronostics-de-ol-om-notre-analyse-complete-548830.html",
@@ -249,6 +257,14 @@
    "description": "",
    "pubDate": "2026-12-08T15:25:31+00:00",
    "source": "Le Monde.fr",
+   "raciste": true
+  },
+  {
+   "title": "Propos racistes en marge d'OM-Nice : condamnés à quatre mois de prison avec sursis, les deux hommes écartés par le club niçois",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVRzcFFKdG55Q0Z1Y1BoaDZZTFR5X1ZYZ1VpWmxZNW1rOWFQU3RSRDNPWFllcXlUOENlWDVYU053UktwUHZjclNwUE5HLVJhQmlwZDVDMy1qTFNWTnNkdVRIRGMyTFI1WUs1TlhXNm5WYWN5a0tIY1NLQ3p5ZGN6LVo5UDE1a29NRGhxZ1FjQXNSRTVwc3d4cVFtbnR4NE05cjlBcURjbE9DSUpiUkdNTndIYzhLR2YwMTh3TQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T14:54:19+00:00",
+   "source": "CNews",
    "raciste": true
   },
   {

@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-13T21:37:18+00:00",
+ "maj": "2026-12-14T14:06:16+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 561,
+ "compteur_racisme": 563,
  "incidents": [
+  {
+   "title": "Ligue 1 - Les notes de l'OM face à l'OM : Marseille s'adjuge le premier Olympico de la saison ...",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-les-notes-de-l-om-face-a-l-om-marseille-s-adjuge-le-premier-olympico-de-la-saison-et-conforte-sa-deuxieme-place-549058.html",
+   "description": "OFFICIEL MATCH Ligue 1 22h38. Les notes de l'OM face à l'OM : Marseille ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec ...",
+   "pubDate": "2026-12-13T22:04:35+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
   {
    "title": "Toulouse FC : des chants homophobes et antisémites dénoncés chez des supporters",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTBKZ1VpUVdXRWlOOEdCdE1nRnB0LUwydDJZV1Q2Q25IMmtYTU1CVnU5V0dDeGJlTU1pUmdXRE1pRG9lcG9oOF9QRnVGUUFBNVVjOGRfMGppRTlGM29MSmtmaDdwX1c3SDdfZkdWNlZSdWFudmo0SW1zU2RBd2FLVmVYSDFSMmd1aEcwenJGNXV1V0FhNFdOeVZnU2lmLUpHZjJlc1c2VVF1WV9sX0E?oc=5",
@@ -185,6 +193,14 @@
    "description": "",
    "pubDate": "2026-12-10T07:21:30+00:00",
    "source": "Toulouse7.com",
+   "raciste": true
+  },
+  {
+   "title": "Propos racistes avant OM-Nice, la LFP suspend à son tour Frédéric Braquet !",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTQtalRKWkJKb1JiaUg2QkpRSC1kdDFCelQ2Zk9GU19Pb2NPcVhpQjdVdEttd005MHJwVkh5cTVmRzd4c245ai1TWVpUVjJ0bWpJTTBiblhIYVdDU05lSHg2X0J6US1YRDNabVRGODVaM2VfeFNCaDI3ODJDbmxkQnVCb1FEeW51Z243cm1wcDVkeHRWc2pOelNTZ0d3YlpEYWRQdjRCZ0p0TkN6eDFsMDVTcF84YnNxWHBVRlpoRkNUanFFWHZ4Q0pRVHhtb19lOGc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T22:20:37+00:00",
+   "source": "Le Phocéen",
    "raciste": true
   },
   {
@@ -552,7 +568,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3gtdFFLZWZ1OHZFRkxGeFRoV2ZpR3RNMW1vb0h1WkluM04tYnFhcGY5N185RmZTcGVnY1J6VXBnTDE2NzV5YW5pdklVWU93UHdmWWtzdzIyeXUwN3BFU0JKbUpGRHdldVRsMk94VFhTUE12bEc1NzI2M2dxay1pR1RXME1FWkFid0tqalJZYUlGRlMxNmZLclA4LVBXNjM2NHBEM0VtQzJjdTVvMndnUFNFOEFJeEZlVklKdkRtMXF6WVd6STBVc0w2elc1OVQyR2EyYkdvMVc1amhmQXloVkpZZkwyUmh6azBMQUwzWjZkZ1pUQTZkcGtjVXdkd2oxQjFRTzA5X1dBRFU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:15:32+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {

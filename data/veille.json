@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-14T14:06:16+00:00",
+ "maj": "2026-12-15T12:00:24+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 563,
  "incidents": [
+  {
+   "title": "« Ces propos sont intolérables » : une affaire d’insultes racistes en marge d’un match de foot s’invite au conseil municipal de Vannes",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObzBua2dSNk9WTXN0MnY0WkxHSFhUa0JNSHFieFhidEo4VlhneW5YcGppbWxVZFpxQ0FQUEFCSkd2QWNHM2hoeS1BOVhiR0xRODByTTdOeVN5MWgzMmtYdUxDQ3B1NW5URWotak1acHZvMDllQXdnZk9ZdDFFQXZncXJjZ2UzQmV4bDh2dHFNTUpUSEpnRFdvYkg5TlRSU0xRVlFIVUtDbklTdk92R3dKMWswYURZNkl4QmY5LVZ6Y3J6dVdQa2IxeHQ4d0dJM0J3WmFoa0F2SXVkTW5VT1lnSktJWkt6TGJSU3pCZDlURFRzVEwweWpfV0FJUjZvcnNXLTc1YW05SWcyU09ndHVWVW94R1dXb3VFa2I1SUJmYlE0ZHJ2NHMycWw5a1BJZDQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-15T11:27:09+00:00",
+   "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "Ligue 1 - Le classement projeté de l'OM après la 14e journée de L1 - MadeInMarseillais",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-le-classement-projete-de-l-om-apres-la-14e-journee-de-l1-549108.html",
+   "description": "OFFICIEL MATCH Ligue 1 13/12. Les notes de l'OM face à l'OM : Marseille ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec ...",
+   "pubDate": "2026-12-14T20:19:47+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
   {
    "title": "Ligue 1 - Les notes de l'OM face à l'OM : Marseille s'adjuge le premier Olympico de la saison ...",
    "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-les-notes-de-l-om-face-a-l-om-marseille-s-adjuge-le-premier-olympico-de-la-saison-et-conforte-sa-deuxieme-place-549058.html",
@@ -60,11 +76,27 @@
    "raciste": true
   },
   {
+   "title": "Lille a condamné les agressions homophobes subies par quatre de ses supporters après le match contre Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNajlHRnJFWWlIaGxEX1Y2ZFVsdlBVdkpSZmxUcVhqRTBjUXhhN0xxdEhpbVFxWTNmQ0pQZkI0bUJVMTVJaEhsOGJWTXRqN0NOTmF0ZFpXYWQ3OWVSN3dzaVM1S3hXc2dkM3h4b19LSXowLVBIdVVRcHp6TnA0Q0NJTHBLZVNJMEJ5NGlXUUtJWHRfMUwzblRmZ19JUW1FdVZQdFdwNU9QNXIxVk9fV2REeVZvNV9wazJIOVZoR0JCTy1jaHZRQXBKblh2cHBnZ9IBzgFBVV95cUxNajlHRnJFWWlIaGxEX1Y2ZFVsdlBVdkpSZmxUcVhqRTBjUXhhN0xxdEhpbVFxWTNmQ0pQZkI0bUJVMTVJaEhsOGJWTXRqN0NOTmF0ZFpXYWQ3OWVSN3dzaVM1S3hXc2dkM3h4b19LSXowLVBIdVVRcHp6TnA0Q0NJTHBLZVNJMEJ5NGlXUUtJWHRfMUwzblRmZ19JUW1FdVZQdFdwNU9QNXIxVk9fV2REeVZvNV9wazJIOVZoR0JCTy1jaHZRQXBKblh2cHBnZw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-12T07:16:21+00:00",
+   "source": "Tribuna.com",
+   "raciste": false
+  },
+  {
    "title": "Dordogne : une commission de discipline ouverte après des insultes homophobes lors d’un match de foot",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeW9pcnFSVU9DbmxUbDI4LWVfRTJtNWxmMHExOVhtM0tsNzFxT21KMURWWHRBVXhxTTZsZHFVX3l5XzJzY2pyVnBnZjlPRkpZQXpDRE5iZEZmZGR6YlNXeUtmUkp3Z05CODBUMjZIZ3hnemRJR0FSTi1NcXBSUTMzOXpEWnFTOUJJOWFOaldiVzlyeVJETHp0LTdQaWhkUVJVMjFZaFdERlVPUWhCd1E2SnF5RG9CVkFaME8tbzBsVl9XaVBNZFE3TEV2UHVybGNLdkpndGZCTDk2TllZZERJQWJKdmNfeElhV25RZ215UWpXQQ?oc=5",
    "description": "",
    "pubDate": "2026-12-11T22:58:08+00:00",
    "source": "Dordogne Libre",
+   "raciste": false
+  },
+  {
+   "title": "LOSC : le club condamne fermement les violences et insultes homophobes subies par ses supporters à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWtaVVgyZmFDWDhGQlpBZjc1T3hxLVZaVzVSQjVjRDJCU1pZZklVTGIzc3FzZ3hfS2FfVWEtdFRGclJCQ1NfSWNqWU1KYU9xT193RFAtbllnWXZhcllLcU83aURieVh0MnlMNWRoS0tuSm1hTXhtdmhGcEVSTklrNDVmT0VGZ1g3N0NlMTZVZWQ2bTFub0lXWUE2S2JUS3BoeUZYeDlRUmVpOWNNNUxQVC02RFFvVElVbERqZzdpMmRuWGQ2WkJBWUx5YnVVeEZWRUNoX05jNTZMbG5EczlN?oc=5",
+   "description": "",
+   "pubDate": "2026-12-11T20:20:00+00:00",
+   "source": "Mediasportif",
    "raciste": false
   },
   {
@@ -81,6 +113,14 @@
    "description": "",
    "pubDate": "2026-12-11T08:10:00+00:00",
    "source": "ici.fr",
+   "raciste": false
+  },
+  {
+   "title": "Stuttgart-Lille: le Losc condamne les \"violences et actes homophobes\" contre ses supporters",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQmlMTmQwdkJSdS1CcjU1OFNOZzdqUzUyYXEtLWVVQm9hWUFNSFRQLW92ajJERkh5NFpGT3ltWkVMSVRmV0pOejE3bXNWVkhyaWpNczVnUTJlYldQVk5WTTRCMW5TTlVhTWxtWURsYU9ZSTNELWZpMzJ4eXZZRW53NE80cWFtLVd5S2JBWlJvSWoxZ21VRFVLREY2WGdLRHVjaDFGN2trdGpEY2tKaEJQUjlVOHA4MzhGZDZtU0I5YlhOVFU3NmdPNDdqd3luYm8tR3NsMnRDR3ZJNkJQZmFPczVXWkI3ZTZxYW1Od1R1NndHRjdZb3lNeg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T21:59:40+00:00",
+   "source": "RMC Sport",
    "raciste": false
   },
   {
@@ -129,6 +169,14 @@
    "description": "",
    "pubDate": "2026-12-10T17:26:28+00:00",
    "source": "Le HuffPost",
+   "raciste": false
+  },
+  {
+   "title": "LOSC : des supporters agressés à caractère homophobe par d'autres fans lillois à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFhaWC1fZmRDdExUY3B3QlA5MldsZzlwQzNfTjh3UUpSemFVNU05Z2FUeS04anlfWXp0REdTRkRITVg3cThlUndxdk1YMWV0WERib0JoS3dROU13VzVXdnI4VFZuTVpWMERBTG1lbExhWHRILTR4VG4tTnlEd0hKOWZ2cExvUGhVdEhUdXUtV3hFTGhkN3J5TE5ZU2NpaVRiSnBJMTlyOUF5LWZMZ2hrMG9QSU55X3J6VHlyUDJ3ci1BUmxrVmc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T16:32:00+00:00",
+   "source": "Mediasportif",
    "raciste": false
   },
   {
@@ -185,6 +233,22 @@
    "description": "",
    "pubDate": "2026-12-10T10:13:27+00:00",
    "source": "France 3 Régions",
+   "raciste": true
+  },
+  {
+   "title": "« Une chasse à l’homme » : des supporters de Lille dénoncent une agression homophobe dans leur parcage à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPWmpVV1VKWEFrdjdRdlV3VjM1UkVGN0VaZjNHQ192QVZCVVVtT0Q5cTdBbkZMdm9fLXhVUlIyTDlFV3ZVMlBLSXU1SEZaNjhpVTNsZkFab0RNQ1o4TmhUNV91bjJ6OXpwaUFiclhTUmdISnBjUm1BWlVWVWxjY2Q0TkpnNUZiR3FLSnkzWnBna25kWXRVVDBnQUpNYjJtYWNFd2cyVGhQNGVkVmdteFpoSnFZYlhGLVRtaHViSHdVSFFLWXZka1U3bTZ4LUZiYTNiTEE4d0RmUkdudnlpczFqR2VTaVJ0RUllRmFudnFxLWdwZllvaVRZd3VTVWlZQXdSamhWS2d2UkZLa1llT1VsT0dzVUx0TGlSdllN?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T09:09:50+00:00",
+   "source": "Le Parisien",
+   "raciste": false
+  },
+  {
+   "title": "Foot amateur. « C’est inadmissible﻿ » : un match de coupe régionale arrêté pour des propos racistes présumés",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOVms0Y3E4R05sdUFfeWlEWGNiSFIySEpzOEFRRHNIV1lZQXZFS242ZXBzWVdBTzVVajVUdFNMU245ODZnR2d5bkUyVWVjUEhsVlZzTzRKb3RiMXA5RDRyRi1BR3hoSldVTFBOSVc1Vk52ZHBPZ0VfdmF1d1docFptV2xiX1liYnQyQWwwWUFELVdVMVQtVEZod0h0cXV6bEJBbVBsNHlRMVMyWFdENFAxTzZncERLMHJWTGZuWjRyVV90cHVWOXEwLTZKUTlZSXdPU3Rja09OSG5FNVJBd01NcThQUXNEa0VYRVdDY0Z2dkxuMWRKeV9uR00zWHpZUUNjc2hJMEtPNV82cmJZSXl4Y3ZKUEFQczA3NW1ldg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T08:00:00+00:00",
+   "source": "Ouest-France",
    "raciste": true
   },
   {
@@ -400,7 +464,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcU1CQWZROG9SS0VTWUVVMWd5VzZPb2ZMN2F1cGhTYWZkWE9BQUQ2dHJ0SnppNEswMXJhcXczM3U2YnVlVnBoV09BdjFXNUkwR1huR3JUZm5rM3BpRmxLOE9Ed083c09MUVhhOUNDc2I0X1dhclhTem9FdWVyZER4cEdNZXVlbHIweUlnNmV4MUNrM0w2M1YxelVmalM1bzNoVVJRRlhOZ0pRUmRXY3RiZEoyY2tBQ1JvNXlZZXhMVE9sZWJqZnJWeGhNZHB5dW9uNTVjYVYzNUM1OWxM?oc=5",
    "description": "",
    "pubDate": "2026-12-08T10:42:43+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -568,7 +632,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3gtdFFLZWZ1OHZFRkxGeFRoV2ZpR3RNMW1vb0h1WkluM04tYnFhcGY5N185RmZTcGVnY1J6VXBnTDE2NzV5YW5pdklVWU93UHdmWWtzdzIyeXUwN3BFU0JKbUpGRHdldVRsMk94VFhTUE12bEc1NzI2M2dxay1pR1RXME1FWkFid0tqalJZYUlGRlMxNmZLclA4LVBXNjM2NHBEM0VtQzJjdTVvMndnUFNFOEFJeEZlVklKdkRtMXF6WVd6STBVc0w2elc1OVQyR2EyYkdvMVc1amhmQXloVkpZZkwyUmh6azBMQUwzWjZkZ1pUQTZkcGtjVXdkd2oxQjFRTzA5X1dBRFU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:15:32+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -577,6 +641,14 @@
    "description": "",
    "pubDate": "2026-12-07T12:05:28+00:00",
    "source": "Ouest-France",
+   "raciste": true
+  },
+  {
+   "title": "Football : « Ça sent le sarrasin », l’OM et l’OGC Nice condamnent les propos racistes d’un membre du club niçois",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaURuS0RrbmNZZGkxQXMyQXB4cXZCRERBLWo2VkdjMUtQay12ZnU3bjh5SEo4WWRfX3B3cEdZZ1MxanB3T1dFSGdYeWNLYjN2TVplWnJWd0N3RHAyRVA3MGQtblAyZlhBYnQ3VkZ3NmtudE1iMU51NExSd2w2bDFxS3lRTVJ3ZHdVXzJPT2pyLUtPdEFIWV84cXZQNzBPYW5TZmJaYUJPd3EyTTRySmcwUWtPRW1ieGZKS2tSLUFjYXBrc0h2dlZvVWY1NGRaMzBH?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T11:34:43+00:00",
+   "source": "La Voix du Nord",
    "raciste": true
   },
   {
@@ -708,20 +780,20 @@
    "raciste": false
   },
   {
+   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "franceinfo",
+   "raciste": true
+  },
+  {
    "title": "Ligue 1 - Vidéo raciste lors d’OM-Nice, les deux hommes interpellés",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHkzWmtLSS1zV3pKQ1dtSDFkVExYMXFiT0wwMjBUaEhVVkJWVzV1a1JsekhwU3pSaXVRVjVVS3AtbjFDVlhDV0lTRjAzOWFHbzdlS2JudzYtdzhCRFBMbGVXSndaY1I1eDVNcGtQMHljVGQyYWJlSDROeDU5SmJRdXB3eG5nQVNBa1laV2dUVUtDcjJkUldR?oc=5",
    "description": "",
    "pubDate": "2026-12-07T07:25:16+00:00",
    "source": "FootMarseille",
    "raciste": false
-  },
-  {
-   "title": "« Ça sent le sarrasin »… Un membre du club niçois auteur de propos racistes",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDB6UHFhYU0zdlVSc1pJTk5ubHBCV1BPSnkyTnRONnU4ZHEtSmtUeWlueFk4NjVrUHV5eTJnSE0zTTI1YTJ3bFljTnk2b2pqeGxOSENZTk9TRXNKenViak8ySDlucDduazdtWUsyMHRYT0xoMXNEcTY0TWNrc0ZpOXQybTdVQm14WWtxMzRRYzJKT19qdHlzZ2c0M2xKQUhnYUpSMUdocncyNzNUeHNUMDlwZDQ4UElyb3VZLXhiemhZdlJTcXVDTWt2S2dvNno3bmpmY25JdndCZTFlMGFCV1V3?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T07:17:00+00:00",
-   "source": "20 Minutes",
-   "raciste": true
   },
   {
    "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une ...",
@@ -762,22 +834,6 @@
    "pubDate": "2026-12-07T06:14:54+00:00",
    "source": "Orange Actualités",
    "raciste": false
-  },
-  {
-   "title": "Football « Ça pue, ça sent le sarrasin » : l'OM et l'OGC Nice condamnent des propos racistes d'un membre du Gym",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ1ROS1MyMl80TVhjdUV3dTIzWWVraV9teFJQbHl2S0NqMVBtcVFXWU5lWDUzSm1rNUNHQ0h4MDhjMFV3cXFlWlBlUUFnRFFUMWFLbmItbl8yY09LOEdtSTgxT2wxdzluQ3hwRGN1RTh2c2RvbTFudEFKUkIydHFjdDJpenQ4STNnQl9RR1B2UFYwelRTdHpydjFtcDFaZmRRdExrSW5nS0FrZEF1cWNpbTl0dUdma2VKTFFxcUExY0NDUEhqNTRpMmhRZjFmYW0wdjNwZWR3?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T05:42:00+00:00",
-   "source": "Le Dauphiné Libéré",
-   "raciste": true
-  },
-  {
-   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T05:15:51+00:00",
-   "source": "franceinfo",
-   "raciste": true
   },
   {
    "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
@@ -1098,6 +1154,14 @@
    "pubDate": "2026-12-05T12:07:00+00:00",
    "source": "La Libre.be",
    "raciste": true
+  },
+  {
+   "title": "Ligue 1 : les supporters de l'OM appellent à «se rassembler» contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNUVQekVyc002UWdxNFltRzNlYjRsa3l6NmtaYWdjV24yU1E0ZmNWT3ppMVkxTnU4d2pELThiTGFZSTk3aGNOMGJSSGZpZW5oeEdwWndXSmFPTUJzdXdCUTZleElMalB1U3VZcWhmT0xzSV83ZU9URFhkUjFWSExfc2pyTlhFUnhtTF9TS2NlZlJMNThfVjRZSTVOeHRBd1c1bE5vRTRKLWJCSFQ5N3FEbDBCbzJBUGliQnFaT3NCVUtfRkhuSUpUMmFpdw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-05T08:00:00+00:00",
+   "source": "Le Figaro",
+   "raciste": false
   },
   {
    "title": "Comment le district de football du Var tente d'endiguer les débordements : son président ...",
@@ -3148,14 +3212,6 @@
    "raciste": true
   },
   {
-   "title": "Ligue 1 - Le classement projeté de l'OM après la 10e journée de L1 - MadeInMarseillais",
-   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-le-classement-projete-de-l-om-apres-la-10e-journee-de-l1-545210.html",
-   "description": "OFFICIEL MATCH Ligue 1 08/11. Les notes de l'OM face au RC Lens ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec Papin.",
-   "pubDate": "2026-11-09T22:49:25+00:00",
-   "source": "madeinmarseillais.ouest-france.fr",
-   "raciste": true
-  },
-  {
    "title": "Foot/racisme : pour le président de Wattrelos, « il fallait arrêter, mon joueur était abasourdi »",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGtCa3JRbUVSRWRfVzFiTnBsVDdwZ3QwcFRyMkIxSDZ5ZHIwLXhNWFlaUks3ZXZ4dnR5OE9RSVJtMXFubTNkdTBVbTdrRWdVWU4tR3BxekVXWE9lLTI1ejFOM09rYTJ2bFFCTUozcDc5MUZxNjVNQkVwSWxUQnZveEpoelFFTWhxbVN5M005YlU3WTlrdk9IOXRTZ3V2alZjb21SblZ3cWhlSTlmTXhSRmQ1czdMY01BWUNHVG1JaXNNMWZtYzR0eUpUWnpCZw?oc=5",
    "description": "",
@@ -4033,14 +4089,6 @@
    "description": "",
    "pubDate": "2026-10-12T13:52:51+00:00",
    "source": "lanouvellerepublique.fr",
-   "raciste": true
-  },
-  {
-   "title": "Foot amateur. « C’est inadmissible » : un match de coupe régionale arrêté pour des propos racistes présumés . Sport",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTndvQXE2dUxkanlyVDFaeG9DV09qQ01rcE1xZWx4b3dSMDZNMXVHcndPZ2VRNURvdnBuSWdCdmd4NjdmTjlOdjdoa0NVYXRYSTEwR09tNjROZE1NcU04RW1jMFliUEFwUXRiYzFXZHEtQWIyZW44TGVCTzB5dkc3UWJrdzR5c05NQVE4R2o0b0dWMkVyenF3Zm1zTTdnY0kwaFNubFFncTVBeFprSk1rOV9GdHBMNDNmc2ZyUEF1VlBzazlmcnNXUU5JVEg5Ulo2bXZEV1RHY3VTV2pLaVVmT0VDWHZIT2pSRHdjU2VrbE8?oc=5",
-   "description": "",
-   "pubDate": "2026-10-12T11:37:00+00:00",
-   "source": "- Le Mans.maville.com",
    "raciste": true
   },
   {

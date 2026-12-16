@@ -1,14 +1,70 @@
 {
- "maj": "2026-12-15T12:00:24+00:00",
+ "maj": "2026-12-16T05:57:08+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 563,
+ "compteur_racisme": 568,
  "incidents": [
   {
-   "title": "« Ces propos sont intolérables » : une affaire d’insultes racistes en marge d’un match de foot s’invite au conseil municipal de Vannes",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObzBua2dSNk9WTXN0MnY0WkxHSFhUa0JNSHFieFhidEo4VlhneW5YcGppbWxVZFpxQ0FQUEFCSkd2QWNHM2hoeS1BOVhiR0xRODByTTdOeVN5MWgzMmtYdUxDQ3B1NW5URWotak1acHZvMDllQXdnZk9ZdDFFQXZncXJjZ2UzQmV4bDh2dHFNTUpUSEpnRFdvYkg5TlRSU0xRVlFIVUtDbklTdk92R3dKMWswYURZNkl4QmY5LVZ6Y3J6dVdQa2IxeHQ4d0dJM0J3WmFoa0F2SXVkTW5VT1lnSktJWkt6TGJSU3pCZDlURFRzVEwweWpfV0FJUjZvcnNXLTc1YW05SWcyU09ndHVWVW94R1dXb3VFa2I1SUJmYlE0ZHJ2NHMycWw5a1BJZDQ?oc=5",
+   "title": "Mort de Valentin à Nîmes : enquête ouverte après une manifestation interdite marquée par ...",
+   "link": "https://www.leparisien.fr/faits-divers/mort-de-valentin-a-nimes-enquete-ouverte-apres-une-manifestation-interdite-marquee-par-des-saluts-nazis-et-des-insultes-racistes-15-12-2026-QZ7UYF3EYFFJXBIZPXBB2ASKJ4.php",
+   "description": "Voir des saluts nazis et entendre des insultes racistes dans les rues de notre ville est inacceptable. ... Ligue 1 · Ligue des champions · Équipe de ...",
+   "pubDate": "2026-12-15T21:55:30+00:00",
+   "source": "leparisien.fr",
+   "raciste": true
+  },
+  {
+   "title": "« Les propos, les actes haineux et discriminatoires s’enracinent dans le football de notre pays », alerte le collectif Rouge Direct",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjZLSUEwMWUwWmVEVk5aU21zdmdndXpNa2d0Z0d4dTM2aDd1b1RTYTIxcnpJS0RPTXY4WjRKOGQyRm9ka0txUDY4bmxJTGR5VDdzLWlQbENEUnZjaHVZdnZEVlhzRlJfaTVWLW9jbjVMSHJmRkJoSnlhT2k3OWRzUG5JQjNnbktWWWpJWlhaRWUwOHRaU3lzOTdPUjRsem9yY3ZBQnAwTWpua2pBcGIyZ09YRmthOEFnWFFCVnAyQmJaeVN5bm1YdUtnaXRnNnNWTlhnU3E1eTlldkpNQUNqVW9OUE4yNURiV1BlZU9ac0xGb0JBc0NF?oc=5",
    "description": "",
-   "pubDate": "2026-12-15T11:27:09+00:00",
-   "source": "Ouest-France",
+   "pubDate": "2026-12-15T18:36:38+00:00",
+   "source": "L'Humanité",
+   "raciste": false
+  },
+  {
+   "title": "Des parents sanctionnés pour des propos racistes lors d’un match de foot en Bretagne : « Rentrez chez vous »",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcENlN3VaRWU0c08xUElTNnE0UVBmRDZIcm1wZUxveWU5UUJNWllrTFpodTFmYnVZbmJyNG15OUxRcVYyUVZwU2pNNnczc1hESjhacUt3cTR2MHFwMG5XMkQ0TXJCQjYzV25fS0RhQkxfbEpOTlNiSVJKb0NJNE9vMUhiOVhTdkNBcUcxUmRyVWhOVHQ2OXJUazM0Ti1KamZySTEyQ09NWUNCejhmY0xadXA1anJVTjcyUFZkWmtfQWJ1VWl0b2NqempZd2hkZlBJTHpzY1l0dElPdkN0SUJHUWpVOGZvOU8wQnM0Zg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-15T16:59:52+00:00",
+   "source": "Actu.fr",
+   "raciste": true
+  },
+  {
+   "title": "Match judiciaire entre supporters du TFC : enquête ouverte pour une vidéo homophobe, quatre personnes renvoyées devant la justice pour l'agression de l'ex-président des Indians",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQRFFLMXN6RGRxSllwYzlyUzExYmlaMG1ldGNXc1ViQTNZRDVqcElwQnlqYTQzVXJGWi1xaU1yTnpnSEdHTDcwS25SV3lneElFbXVWQldNNFlZdmtTMTdNQVBSb2xaZmlEZEhZbTdZbnJsazdJQ0ExS0ZLNnl1U3BLMGU1TlNfVFloTmdXTkV4WllySW5fcTNtUGY0ZWI5UlA4VVRCc3RHSjg4bDNzS1BBd3hIX2RkZlVkYzdNbVhRU0tacGJwdVVvNzgxdGF3cmwxd1hLVmFldHpFcTJWMXFnUzFZRHZEbkppNEdEMGEweW14WWxlQ3JNRHhHSnpkNXRFMklPeDVHMHRVbXl6V0d1ek1tTVpfa0l2dTdLbVZYdHdiZTNqUjNkUGpoQnhsVXNweW5PZnp2OFgybTEtdVByUUtQdlNfUFViYjlSbjM3Rk9iUzBuTkxHS0RGbmdVTktjU0pTVWcxQk1WZUJvLWo3NDFIdw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-15T15:30:04+00:00",
+   "source": "France 3 Régions",
+   "raciste": false
+  },
+  {
+   "title": "Des parents interdits de stade pour avoir tenu des propos à caractère raciste lors d’un match de foot féminin à Saint-Avé",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONHU0bHpRWDhuQzdueUlEMFBia1R5NDdOcHFBYUZtTFFJbzI2RDJEeGFVLTQ5Ty1Ec2tGTmozbDRoTWRqVmlnQURlVXhvQnpoSFMydkFVU3Zlem41ckxxWjFnNU5RVjVaekU3cHZWNkg1TDczU3VOTF9mSXRsdFlNYktXMEdLcUJOV1NmYkhGazRfNEdPQVRDR0RJa2JPMlFIS2dkVXVEWGtwdlBSeGhRRy1jcXB5OGYyYW5KdDYybmM2RExqX1o5WjlwcjRjbE5wLXJJY1h6QnZzblhvbi1hWElEel94SXdoRGt4ZllHT2FuemZTWXhhcW5xWWJHVVpMbjBJS0dVTjVTSGdnVlhB?oc=5",
+   "description": "",
+   "pubDate": "2026-12-15T14:34:56+00:00",
+   "source": "Le Télégramme",
+   "raciste": true
+  },
+  {
+   "title": "« Ces propos sont intolérables » : une affaire d' insultes racistes en marge d'un match de ...",
+   "link": "https://www.ouest-france.fr/societe/racisme/ces-propos-sont-intolerables-une-affaire-dinsultes-racistes-en-marge-dun-match-de-foot-sinvite-au-conseil-municipal-de-vannes-56dc8c9a-f86e-11f1-8d3c-6c4c1e8f88a2",
+   "description": "De graves insultes racistes ont été proférées en marge d ... Vainqueur Ligue 1 2026/2027 : cotes, favoris et palmarès. Paris sportifs ...",
+   "pubDate": "2026-12-15T12:58:03+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "la chaîne L'Équipe candidate au renouvellement de sa fréquence TNT - Ouest-France",
+   "link": "https://www.ouest-france.fr/sport/premiere-chaine-de-sport-en-france-la-chaine-lequipe-candidate-au-renouvellement-de-sa-frequence-tnt-d74095ba-f7f7-11f1-a42a-9e0dd52ecb90",
+   "description": "Lire aussi : Droits TV de la Ligue 1 . Le Sénat réclame des « éclairages ... « Ces propos sont intolérables » : une affaire d' insultes racistes ...",
+   "pubDate": "2026-12-15T11:55:32+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Football . Trois duels entre équipes de Première Ligue lors des barrages de la Coupe de la ...",
+   "link": "https://www.ouest-france.fr/sport/football/football-trois-duels-entre-equipes-de-premiere-ligue-lors-des-barrages-de-la-coupe-de-la-ligue-feminine-65d98934-f853-11f1-8d3c-6c4c1e8f88a2",
+   "description": "« Ces propos sont intolérables » : une affaire d' insultes racistes en ... Vainqueur Ligue 1 2026/2027 : cotes, favoris et palmarès. Paris ...",
+   "pubDate": "2026-12-15T11:50:44+00:00",
+   "source": "ouest-france.fr",
    "raciste": true
   },
   {
@@ -632,7 +688,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQT3gtdFFLZWZ1OHZFRkxGeFRoV2ZpR3RNMW1vb0h1WkluM04tYnFhcGY5N185RmZTcGVnY1J6VXBnTDE2NzV5YW5pdklVWU93UHdmWWtzdzIyeXUwN3BFU0JKbUpGRHdldVRsMk94VFhTUE12bEc1NzI2M2dxay1pR1RXME1FWkFid0tqalJZYUlGRlMxNmZLclA4LVBXNjM2NHBEM0VtQzJjdTVvMndnUFNFOEFJeEZlVklKdkRtMXF6WVd6STBVc0w2elc1OVQyR2EyYkdvMVc1amhmQXloVkpZZkwyUmh6azBMQUwzWjZkZ1pUQTZkcGtjVXdkd2oxQjFRTzA5X1dBRFU?oc=5",
    "description": "",
    "pubDate": "2026-12-07T12:15:32+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -780,6 +836,22 @@
    "raciste": false
   },
   {
+   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Midi Libre",
+   "raciste": false
+  },
+  {
+   "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1dOcmJQTGVZQXhTSnc2OXNVNjRKR0NtUW1xbnlzSXp3YjZGOEthV1BYcnMtdmJYdlhtUlJocnFFSjA0cG1NR0VqNktORk9kRjVRMWFhNktCMElaY3JKdndkckdHWC1qd2E4bWZ0clZUM1lQMlcyb3NvWklwczVQcmgzVDNxZUJUX1YwamVYUXRFc054TnhzSG5PU09QMXVja2pwVXBXSTEzRFIyRHJlUWo5MGprUkFCOEFPcE5KTjFsREtiTjdFRWFpRk43ZmFWTjB0M0tDRnZJb1g3TFpsNVlHZXc0bHhMRjFLdXV2VVVZRUE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Nice-Matin",
+   "raciste": false
+  },
+  {
    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
@@ -820,27 +892,11 @@
    "raciste": true
   },
   {
-   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T06:25:00+00:00",
-   "source": "Midi Libre",
-   "raciste": false
-  },
-  {
    "title": "\"Ça sent le sarrasin\" : la vidéo raciste d'un responsable de l'OGC Nice qui choque le foot français",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSHA5dzhsZ195VTJOR1B0ZUdEZi1lTXFhRWtIaE1ZNHUyNG5BOXlheHBrelB3S0ZOV1J5T084WTBicFlKRzBKTVV3bEhKNDdqU3Frend0Rm54WmFxRG0xUW5MR21uRWpma2pfZlZkdFpheUVja0Z0S3F6a3hQaGphNU4zaTJ6MjZMZG5qb3N5SUVRTm05ZS1ZOHpSRGFxS3ViWUpXTHR1ZEJRR1JlNUIxSVZSVTFOYUpVRXdYRUthcFFFVWljdzZQaXNOQWJlRHBBUjRsOUk3bTJGZFJXVU56NWVlWXRSVVl3LVBLb05DdWlFRnE0elVBSmdUcw?oc=5",
    "description": "",
    "pubDate": "2026-12-07T06:14:54+00:00",
    "source": "Orange Actualités",
-   "raciste": false
-  },
-  {
-   "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1dOcmJQTGVZQXhTSnc2OXNVNjRKR0NtUW1xbnlzSXp3YjZGOEthV1BYcnMtdmJYdlhtUlJocnFFSjA0cG1NR0VqNktORk9kRjVRMWFhNktCMElaY3JKdndkckdHWC1qd2E4bWZ0clZUM1lQMlcyb3NvWklwczVQcmgzVDNxZUJUX1YwamVYUXRFc054TnhzSG5PU09QMXVja2pwVXBXSTEzRFIyRHJlUWo5MGprUkFCOEFPcE5KTjFsREtiTjdFRWFpRk43ZmFWTjB0M0tDRnZJb1g3TFpsNVlHZXc0bHhMRjFLdXV2VVVZRUE?oc=5",
-   "description": "",
-   "pubDate": "2026-12-06T23:41:17+00:00",
-   "source": "Nice-Matin",
    "raciste": false
   },
   {

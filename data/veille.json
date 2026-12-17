@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-17T13:05:55+00:00",
+ "maj": "2026-12-17T19:44:51+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 570,
+ "compteur_racisme": 571,
  "incidents": [
+  {
+   "title": "Ligue 1 - Quelle place pour l'OM dans le classement de la Ligue 1 sur l'année 2026 ?",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-quelle-place-pour-l-om-dans-le-classement-de-la-ligue-1-sur-l-annee-2026-549465.html",
+   "description": "Alors que les équipes de Ligue 1 ont disputé leur dernier match de l ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec ...",
+   "pubDate": "2026-12-17T11:22:13+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
   {
    "title": "Nouvelles sessions de sensibilisation contre les discriminations dans le cadre du programme #1TEAM | LFP",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGFHYTZpd09TNFNBNHZZQ1YxNm5HMlRyUkZMaU9oSkROY2IyNk81cU9rYzVjU0pjWU91QWV1ZTNfSjFfZm9sblBVMUc1YnpUVHozcVNONjhCQ1dLMUgxaDJ6RkNxTXZPd1RnSUhnNGFHOWh1aU9iMmZ2Q2c3WTdqU1RMQmtlSFl6aS1mMDdXTEdLczY2VHNiWWdabm9PRkx5YXVTQWZGZmhCQUxpX0lUZnZBUnp5dG56WVJReHdoV3V4Mms?oc=5",
@@ -628,6 +636,14 @@
    "raciste": true
   },
   {
+   "title": "VIDEO. L'OGC Nice en plein scandale raciste - Stade 2 Ligue 1",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnRNTlJtQ1kzZGU0OUtvNGlCUzRYN1ZvYjg0a2JQZDFYbDc0Nl9IXzRzTFNBVTA2X19OSEFaZlY2OXJsQVhKcVlhd0pSWVo4YzZ0ZWlCNThWai11VVVUOUs0SkRCLWg1NWlFZ3hRWmMxaEZFWElYUkNJV0VxaTRKRHVYZTJBX1k1cl9xbnhoeVJtUGduRlBzczVzNGF3QjhfR245d2xn?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T20:00:32+00:00",
+   "source": "France TV",
+   "raciste": false
+  },
+  {
    "title": "OM-Nice, scandale raciste : les 2 individus interpellés",
    "link": "https://www.football365.fr/om-nice-scandale-raciste-les-2-individus-interpelles-10332155.html",
    "description": "Dimanche soir, en marge du match de Ligue 1 opposant l'Olympique de ... Ligue 2 . Montpellier, 20H45, Red Star, Red Star.",
@@ -844,6 +860,14 @@
    "raciste": true
   },
   {
+   "title": "Ligue 1 France : OM-Nice, et racisme, deux hommes interpellés !",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDRlSmtzN0ktNW1yak9HV3hJQkI4X2xPb2RrdS1DVkJzdzVmRnRBR2Q0NnZ3czYwZjd4bElZOWVEMUppbDVXQTJaakdLWHlLdVZRTklKMXZ2amlTQUFNRlNRQUc2NUpqNUJVaE1wYmwxeU0xQkJPMlhCZ3VqZTdhMUdmZXFQdVFuNGstSTU3ZVBSNVA4MUE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T09:00:00+00:00",
+   "source": "Tunisie Numerique",
+   "raciste": false
+  },
+  {
    "title": "\"Ça sent le sarrasin\" : un membre de l'OGC Nice tient des propos à caractère raciste au stade Vélodrome, il est arrêté",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWjRiR2k0bTRBWTFHX0JKTHQ2UlE3Sk8xQ25zdTdPcTB1ZFRzLTltWVJ1NzN0VmlMMnZhSEJLS1oyUnVObUtUbm0zWUVzNFIwbjQ5Nm90VUdyTHBsU3YybkJka2JJelVuUld2UW5qTm5wZEFVeDVuZXBWajVXZTZGWjR4T2dvSGd0amhxQUJyd0ZOYmt0X3lLQ2ZVTDh1bXV0Tmk5WmVIQUY5QjlLSUM1Q01HTXZ5UXQyZE5sX1FaRUhjSURCN3pKM0dCZEJuWFB4M1FkRHpvV2RqZWFYN2ZLcUVsSEx2NkJUODduc1hCV2xNcmRqTmYxWXJPUlJzNFFMYTRNdHlIZGcwNFZqUi1XQ3FoeFU?oc=5",
    "description": "",
@@ -864,7 +888,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -874,6 +898,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Ouest-France",
    "raciste": true
+  },
+  {
+   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": false
   },
   {
    "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une vidéo partagée sur les réseaux sociaux, en marge du match contre Marseille",
@@ -7222,7 +7254,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=Tribune+stade+Bauer+El+Khatib+when%3A30d&hl=fr&gl=FR& : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

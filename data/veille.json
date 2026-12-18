@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-18T17:43:15+00:00",
+ "maj": "2026-12-18T21:59:13+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 572,
+ "compteur_racisme": 573,
  "incidents": [
+  {
+   "title": "TV : Le match de l'OM contre Castanet diffusé gratuitement - Foot01",
+   "link": "https://www.foot01.com/coupe-de-france/tv-le-match-de-lom-contre-castanet-diffuse-gratuitement",
+   "description": "Pour l'entrée en lice des clubs de Ligue 1 en Coupe de France , l'OM se ... insultes racistes , envahisseuemnt de terrain, bagarre. karateka ...",
+   "pubDate": "2026-12-18T18:24:35+00:00",
+   "source": "foot01.com",
+   "raciste": true
+  },
   {
    "title": "XV de France : Guy Novès « tombé de trois étages » après l'éviction de William Servat",
    "link": "https://www.sport.fr/rugby/xv-de-france-guy-noves-tombe-de-trois-etages-apres-leviction-de-william-servat-1512407.shtm",
@@ -602,6 +610,14 @@
    "pubDate": "2026-12-08T05:51:47+00:00",
    "source": "Flashscore.fr",
    "raciste": true
+  },
+  {
+   "title": "OM 1-0 Nice : les révélations sur le dérapage raciste du référent des supporters niçois",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN2hJa1AwNjhDYUFLbzRKRWdZT0VsY1ZCVmc3QVh4MFRGbWVLWGhFUDRHQWV3WG10MmY4aEM1S3ZtR0Q3dUU3YWNzVVJEMTJJWDI3UFdlWV9uN1kybFMtZzBMM2ZBcDhxbEJpeVdOZm9kdXgtODlnSkJHb1BuNkYwMXp1WWx4RllaR0JlMXFTQ2tVMzBVb3E3WFBPSVNXSFR5MmpKajhmSEpZQWpEQkVnbTVkNkloaURoWEItUkpSclNIUktXb24tSGVNcTFXcGlHV2p1RzdESnp3NVNLVVZrbHhCWUtlcUtxVXJnNg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T22:19:51+00:00",
+   "source": "RMC Sport",
+   "raciste": false
   },
   {
    "title": "Ligue 1 - OM - OGC Nice : la défense lunaire des deux \"supporters\" du Gym auteurs de la vidéo raciste",

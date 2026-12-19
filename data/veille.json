@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-19T17:05:40+00:00",
+ "maj": "2026-12-19T21:18:43+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 575,
+ "compteur_racisme": 576,
  "incidents": [
   {
    "title": "Il demande à une collègue de s'asseoir sur ses genoux et dit à une autre qu'elle a \"un gros derrière\" : le directeur du club dérape, son comportement sexiste lui vaut une grosse sanction",
@@ -426,6 +426,14 @@
    "pubDate": "2026-12-09T12:36:42+00:00",
    "source": "RMC Sport",
    "raciste": false
+  },
+  {
+   "title": "OM – Nice : quatre mois avec sursis pour deux supporters niçois auteurs de propos racistes",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXk4cUlzUTRTZkFYOEk0anFXUHFiSktDSTVObUpHNHh1WWJnMDh0VE9CdjQ1M0RKaTQ4enJMSlEwQ190TzZtTzdIZW1JaXpZTjItRHNfdFEwZ0tnZVJTZEFEMmxraTNxYXdoeXNUSVlUVW5mS3M1RVBSSDFiUm1la0xtak9qMGJDOEI2ZUhuWG5OeXNsem1wWHVTS0V5ZU9oV2tjUXpSOExpM3V4eUJrWHYxWWQzRVpRdUEyc19fcDdMamg3bVNVSw?oc=5",
+   "description": "",
+   "pubDate": "2026-12-09T10:45:25+00:00",
+   "source": "Sport.fr",
+   "raciste": true
   },
   {
    "title": "Ligue 1 - Prison avec sursis, interdiction de stade, renvoi… les suites de la vidéo raciste d’OM-Nice",
@@ -928,7 +936,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {

@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-19T12:08:19+00:00",
+ "maj": "2026-12-19T17:05:40+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 573,
+ "compteur_racisme": 575,
  "incidents": [
+  {
+   "title": "Il demande à une collègue de s'asseoir sur ses genoux et dit à une autre qu'elle a \"un gros derrière\" : le directeur du club dérape, son comportement sexiste lui vaut une grosse sanction",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNd1RVLUhMN2RoaUlnRnBhbVZoNXZFMGgyZ0lVdlhzSEdYNzhUU3FxeGtrZVhMTnhlV2dIejlYOVNUZ2c2RE1wOENHVGVvUnBvR2NHQldIeXVDV0JKemRWREZIRTA0M19adzF5dk1HcDlpdm52X18wVmlTTDVKeDdZOHZKWk5uOUJoRVRScER4OWJtV0xuZmhNMnVpZ19Kai02a1dDWlZCRmFfc00tUGlpYUExYk92VkRTUnV5UmF1ZDNKMnRXYzY5aWFUTWpiVlNROF9hcG9zZ3hNYjBYTEtfRjZKalhObnludzBjeFc0eTcwOWtMOUEzN1lzYVZkWFMwcHBsZVNCMEtmanZweFZzNUg2cnhZWUxSbEF1N1NzNnFrQXZqc2c?oc=5",
+   "description": "",
+   "pubDate": "2026-12-19T16:41:00+00:00",
+   "source": "ladepeche.fr",
+   "raciste": false
+  },
+  {
+   "title": "Deux offres sur la table pour le nouveau crack du Paris Saint-Germain - Sport.fr",
+   "link": "https://www.sport.fr/football/deux-offres-sur-la-table-pour-le-nouveau-crack-du-paris-saint-germain-1498965.shtm",
+   "description": "Au cœur d'une polémique après des accusations d' insultes racistes ... Ligue 1 # Paris SG# Top Story. A la une. Euroligue : Fenerbahçe privé de deux ...",
+   "pubDate": "2026-12-19T10:43:37+00:00",
+   "source": "sport.fr",
+   "raciste": true
+  },
   {
    "title": "TV : Le match de l'OM contre Castanet diffusé gratuitement - Foot01",
    "link": "https://www.foot01.com/coupe-de-france/tv-le-match-de-lom-contre-castanet-diffuse-gratuitement",
@@ -292,8 +308,8 @@
    "raciste": false
   },
   {
-   "title": "Ligue des champions. Des supporters du Losc dénoncent des agressions homophobes par d’autres Lillois dans le parcage à Stuttgart - Vannes.maville.com",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbEF5TnRRMngwNDBLX1NSdHplc1Z1WHgyeFJJT3VaNHdTUHZVTW02LTVURVo4V3Z4bjNNM3N0YlMzWGhqWkdLNE1kbFhkRmJWc24tbjR4cGIxTERJdmYtczlZQjRsTFg2UUpkYTFzRE1WU3FOR0xfRU9rN3hsd0ZnSkdiQnl0S0pjRG5GUzl5SVhpN2E2c0F3N3piT1BuT0xrTUlyQ3pGWTRsVFBJYTlqZTE4b0VRN3p4N0Fra0dMMjUtSEs5dmdfc1VQM0FHVnphN3dtMVBfdVR4bVBVeW9OVkNldXh5Ym5feHZTX2NsZlQzaFRwc2xnbXloYjNKMVN2UW9FalBhSDM2R1VPSkxhYVJsVlUzUWh0VkV6Yw?oc=5",
+   "title": "Ligue des champions. Des supporters du Losc dénoncent des agressions homophobes par d’autres Lillois dans le parcage à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRG8wR09DWG15bnBhYTY5OUlnR2RtY3EwcG9ZblJJNHRQTF9XazRwRFlZNDM0YkF2Mkp5RlRfRDNDNTlhWFVZSUxVVEZhRUR1Z1Y3RGREWnIzMW5PMUQ1aGh3VFdXOS1vRmJYS2pvZjFLVzVaRUJTVHJlSnVKM1R3cV9ITWRlWDdvd3A0dU1LSnZET3lDYUhQaU5NWk5BWXAzcmxrSjBselM3WmpaeW1xMDc0Y1p1bEgxWWlMWUlKNGgwRWpoSS1hYm0xcU1lRG1fUUxRcU1qRVp6SHkxcTNpNzFqLVJydXIyYTRfSTF3eXp2UXRDckgwLU9MWEstZl9udDNJdWNaak5RcGd6dWR4dWFxSWNjODh4MlJxWDRVcw?oc=5",
    "description": "",
    "pubDate": "2026-12-10T13:19:00+00:00",
    "source": "maville.com",
@@ -313,14 +329,6 @@
    "description": "",
    "pubDate": "2026-12-10T11:35:51+00:00",
    "source": "SO FOOT.com",
-   "raciste": false
-  },
-  {
-   "title": "Stuttgart-Lille: des supporters lillois dénoncent des agressions homophobes dans le parcage",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNFpCU2dfQkh4TDdNRm84M1Q4em1LWWhyVmoydVFSbXFIZHhRcHNzZWFDSzFPcjFwbThIYkZXS0VFZURtU29aa0pLazVGWjlaZHhoeHRrRDhPSVRsdVNvNVNlbElhUEVuamhzRVlMa1F1YmxZUGFXODhEbUJfSmljSklERDZMZy02Ylp1ZlBmdGRWQ2dsTDhMRmFSUGdlU2JObkZPS1JHaEwtQ2NQalpjdThTS18tdnVlbXlmWUhjMkU1SkNraS1DckFrcmUydExaNzJ3ZU9CZVozRVFnNzVmWVVUSVIweHktM1ZqQVRDaDEydnJ5UTNUV2pZdw?oc=5",
-   "description": "",
-   "pubDate": "2026-12-10T11:01:00+00:00",
-   "source": "RMC Sport",
    "raciste": false
   },
   {
@@ -391,7 +399,7 @@
    "title": "LFP : Racisme, cartons, les autres décisions du mercredi 9 décembre",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlJnVktWT25xZjhZNmR0SThOX1NKVVFidV9FNVYtNnhCQy1wSmYxOUtRWFc2cWhJZ0t3SWNWbnp1MlFRbmw1alRnUkJrazdjc25NZjJqWTNOd2c2N1A1Ylp1QlNfb196U0FJTnZDRXA5cHlrSDNDNzVob2F5QmVaWDJnYlA1NGw4N3BSVkthOWFSVk5GbERNVWMxVFlINWt1RlE?oc=5",
    "description": "",
-   "pubDate": "2026-12-09T21:02:26+00:00",
+   "pubDate": "2026-12-09T21:03:13+00:00",
    "source": "Peuple-Vert.fr",
    "raciste": false
   },
@@ -700,6 +708,14 @@
    "raciste": false
   },
   {
+   "title": "Propos racistes au Vélodrome : la LFP passe à l’action dès mercredi",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaXpSQU9XZlZKdnNab1pYZFJPY19GbXU1VlVQaDFEcnRyaFowT1VQTzN3cTR1Q3dldl9MSFVsM09SRTAwemtvZUtmNWt3VkdoaUF2b1djYndtR1luZ3dnZHpQdlNaZzd3cThYTkhQeGNMX0JYQlQxYlVsM3ZRS2JEZnA4REdvQy1MYWFPNXZuT284eWNydG1qaVRqVDFUNmJwRUFBeVdNeUVyQU9venlFdGtoX193MkRZSmhyeQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T16:02:05+00:00",
+   "source": "Football Club de Marseille",
+   "raciste": true
+  },
+  {
    "title": "Pedro Sanchez fustige les \"déclarations xénophobes\" de Mariano Rajoy sur l'équipe de France de football",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYjVGUlNXSlFLZzljaThRQ2hRWTJmcnFFQlpwVzlIdFl4dWh1T3FoeXp2YTdaZE5CdjI0TXdpVEN5d0VISG9KWVZwM0lrNk1pdDMycnVqMkhNSVR2QWxfdWV4TFVZeXkyRmlhYzBXaWZUaGpaRUlGQjBxRElBeXQycDdOTjZTem5mWFhJUkMwdE9pQ3lsSF9rOGEwSGhfWmloMFFnNEJLNVhwdEFHVEtvR2xuMTloaVZzeWVyaEdfZ0oxOE14d0xCU0J1Y3RtX0d0aFFDUHlON1ZTVlJ1T2I5U3hNTTl1OHhxaWlfZEdCSmFPVVd5MTZBcmxuWWFzN0JqS1d0X3pralVneWhpenpJbQ?oc=5",
    "description": "",
@@ -912,7 +928,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {

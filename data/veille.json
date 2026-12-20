@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-20T05:01:13+00:00",
+ "maj": "2026-12-20T12:17:27+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 576,
+ "compteur_racisme": 577,
  "incidents": [
+  {
+   "title": "Football : Une Plainte Pénale Déposée Après Des Chants Antisémites Visant Orian Goren",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSk1uVTRWc1dNWGR0UVJ2SmVyaUxvSXM1UlFJYVFjMkJOWHdTLVZmTjAwTG52YjlsT3JmZzBfdGVjdEQ1cGozeGJMZ2ZSTHFMRGJjRjFnaGk4T0N4Xy1EeUR1dEtBa0FoQlJWeXNNWGpQQlphY0xlSmo4VWF4RDJXMjA3SlJyNE1GX21RbnhKeWVlb29manFxOGtUaUpMcDU3Z3VMVGRmQmthY01tS1JDblozNUJRUm9fbFFyVGNYclkwc1otWWdFZUhTcFk4QQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-20T11:50:00+00:00",
+   "source": "i24NEWS",
+   "raciste": true
+  },
   {
    "title": "Il demande à une collègue de s'asseoir sur ses genoux et dit à une autre qu'elle a \"un gros derrière\" : le directeur du club dérape, son comportement sexiste lui vaut une grosse sanction",
    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNd1RVLUhMN2RoaUlnRnBhbVZoNXZFMGgyZ0lVdlhzSEdYNzhUU3FxeGtrZVhMTnhlV2dIejlYOVNUZ2c2RE1wOENHVGVvUnBvR2NHQldIeXVDV0JKemRWREZIRTA0M19adzF5dk1HcDlpdm52X18wVmlTTDVKeDdZOHZKWk5uOUJoRVRScER4OWJtV0xuZmhNMnVpZ19Kai02a1dDWlZCRmFfc00tUGlpYUExYk92VkRTUnV5UmF1ZDNKMnRXYzY5aWFUTWpiVlNROF9hcG9zZ3hNYjBYTEtfRjZKalhObnludzBjeFc0eTcwOWtMOUEzN1lzYVZkWFMwcHBsZVNCMEtmanZweFZzNUg2cnhZWUxSbEF1N1NzNnFrQXZqc2c?oc=5",
@@ -823,7 +831,7 @@
    "title": "OM : plus de 3 500 ultras avaient défilé contre le racisme avant Marseille-Nice",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEt2R3VlblNoRjZQX1RkMkdac0RENHpBSkF4cEQtNEN1azFqNmNFeWFIb3NySlphWkxVWGdnVUxDTHVReUJKbjBDOENJR2F1SHlqMHVpWGR4UFRGaW03SXRhTVAtT25sZDhma2h3SVRmTHhOLU5LakFKUWVNb1k3MUwwaEwyLURuUXNhX2ZXWF81OE93MzdyeUcyMTZjNkN2VFcyRkxDTm9udHNGZHVZZWUzc19jSFY0LUhBbA?oc=5",
    "description": "",
-   "pubDate": "2026-12-07T10:25:00+00:00",
+   "pubDate": "2026-12-07T10:25:43+00:00",
    "source": "Sport.fr",
    "raciste": false
   },
@@ -7302,8 +7310,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=propos+racistes+footballeur+when%3A30d&hl=fr&gl=FR&ce : HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=%22histoire+populaire+du+sport%22+Tribune+Saint-Ouen+ : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

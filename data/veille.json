@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T00:23:45+00:00",
+ "maj": "2026-12-21T10:35:01+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 578,
  "incidents": [
@@ -57,6 +57,14 @@
    "description": "",
    "pubDate": "2026-12-17T11:00:14+00:00",
    "source": "Ligue de Football Professionnel (LFP)",
+   "raciste": false
+  },
+  {
+   "title": "\"La p'tite vicieuse, nique ton maire\" : ce club d'escalade est sommé de changer les noms de ses voies jugées racistes et sexistes",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOU0QtVEtIZ1dId3U5WTdidFJVWmZZaWVHTHRGQWNaQlEwNUNNUnBWTFpobkxDRUV0MjJTSWtTTlZXSDJDMk5VTU5ReU95Q2J0VWU1LVI5SEpPNjFITUZ5ZmdCUmNPNjRDSWlRYlJsTEp6OUhCVUxOZkZtWl9PczFvME9tZ2VodjRndzIyOXpYaU12ZDZWRVRQVk43RGxOWllGV2luZl9TdnVydFNORFZySDNjemNncERPN2t5RUt6WnZqcmJWZDhRMHIxc1pvM3ZpVWJNYld6b0JWc2Q4Wi1YTmhGNnRMRm13ZW1adkpCZjRlZW8zRmtscENBQm43VVA0ZWJHNUxKb3NoMG5ZdjZlNFY4dlhyWTZoUWF4SV9mVFJjbDNfcjVMQmR3?oc=5",
+   "description": "",
+   "pubDate": "2026-12-17T10:00:10+00:00",
+   "source": "France 3 Régions",
    "raciste": false
   },
   {

@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-21T10:35:01+00:00",
+ "maj": "2026-12-21T21:03:50+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 578,
+ "compteur_racisme": 579,
  "incidents": [
+  {
+   "title": "« Hamas, Hamas, les Juifs au gaz » : à Rotterdam, des joueurs du Feyenoord applaudissent leurs supporters sur fond de chants antisémites",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUxHUzhGVG93OGN1a0EzcWhZRW0tV3ROcWFFdjJ5aDRkX3IwbnNocnJpN0tvcUE3cmZaRWFLUzJpNThKYkxFZF9pc21OempyTjl3VmltVUlnQjVJVEh5V0pfUnlCX0N1d2VOTEdUekJyTUstbkdISi1lVkhUQlRFTl9rdUc2cjNna0gzQ241bVZSQUgwclRYNHowR1dlcWNVSVpXeFF4aDRHZ21qbUFVLU9MRnR2UmFoMmxNNnZzcEk0NktxbkhRQmhLTElBQkNsVS1rMW5HSEVybWFyWkdFTlFPR20?oc=5",
+   "description": "",
+   "pubDate": "2026-12-21T15:46:06+00:00",
+   "source": "21News",
+   "raciste": true
+  },
   {
    "title": "Football : Une Plainte Pénale Déposée Après Des Chants Antisémites Visant Orian Goren",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSk1uVTRWc1dNWGR0UVJ2SmVyaUxvSXM1UlFJYVFjMkJOWHdTLVZmTjAwTG52YjlsT3JmZzBfdGVjdEQ1cGozeGJMZ2ZSTHFMRGJjRjFnaGk4T0N4Xy1EeUR1dEtBa0FoQlJWeXNNWGpQQlphY0xlSmo4VWF4RDJXMjA3SlJyNE1GX21RbnhKeWVlb29manFxOGtUaUpMcDU3Z3VMVGRmQmthY01tS1JDblozNUJRUm9fbFFyVGNYclkwc1otWWdFZUhTcFk4QQ?oc=5",
@@ -948,14 +956,6 @@
    "raciste": false
   },
   {
-   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "franceinfo",
-   "raciste": true
-  },
-  {
    "title": "« Ça sent le sarrasin » : deux supporters niçois filmés tenant des propos racistes au Vélodrome, l’OM dénonce cet acte, Nice le condamne",
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOYjVRVTl0UnlVdXhucm01RjBBOEd3RjJpLW9vU1NnR3VUYmM0VThsQXBIYXJ3ZWpHR1FTenBmWEpWaVVBU2RIMUR5V1p5TmN0SmY5d0llTE1LcGp4VzVKakNqX25DZ1QxTVRCdk1zTmdIb1lMREstZS1HelBEUWV0Sk5QdUxHTm5RbUZnMFQ2ZU9TbEpkMFB5eFk1V0FuY3R0YUt2N0VsWlM2d2JHN3JPZWJmTkQ4OGVkMHk5X1E3SFpaRS0yRUl1VVVnUmI0NzZsckg3dXNoZ2J1eHBmZEw1cjdUbm9WcjFKY1VkNWYxenRHWC1EaENzbW4ybEI0Nm1xNngxQlBTRHZVaW9COU1YczAxY0dDSjFjcUtGekZLRURXUnhmN1VDU3pFaml1eUxHODVaSVdwM244MHhv?oc=5",
    "description": "",
@@ -994,6 +994,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Midi Libre",
    "raciste": false
+  },
+  {
+   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "franceinfo",
+   "raciste": true
   },
   {
    "title": "Deux supporters niçois interpellés après s'être filmés proférant des propos racistes en marge du match de Ligue 1 entre l'OM et l'OGC Nice",

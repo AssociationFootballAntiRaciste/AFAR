@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-21T21:03:50+00:00",
+ "maj": "2026-12-22T02:40:40+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 579,
+ "compteur_racisme": 581,
  "incidents": [
+  {
+   "title": "Tijjani Noslin visé par une banderole raciste des ultras romains",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTZ5VEJPSHBGTUhIVXJZYkg5R1M2WVFFbW5QRDlSUEFnLWZYTy11eGdQMnpwc3F5X0xORGstMk1OcnJEakkwcEExQTFTZFQ0LTFqRkpIV0NQazdGN051NlI1bE5ubzBGTi11TnBYU1RrcWxGLTNhempMdll4cUhpY0hEM0xuN0tmUzhqMGZhQnR5SmpiSXZHZXRGLXFBOEdZQzRZTDNZaHI?oc=5",
+   "description": "",
+   "pubDate": "2026-12-21T21:56:22+00:00",
+   "source": "Tu Futbolero",
+   "raciste": true
+  },
   {
    "title": "« Hamas, Hamas, les Juifs au gaz » : à Rotterdam, des joueurs du Feyenoord applaudissent leurs supporters sur fond de chants antisémites",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUxHUzhGVG93OGN1a0EzcWhZRW0tV3ROcWFFdjJ5aDRkX3IwbnNocnJpN0tvcUE3cmZaRWFLUzJpNThKYkxFZF9pc21OempyTjl3VmltVUlnQjVJVEh5V0pfUnlCX0N1d2VOTEdUekJyTUstbkdISi1lVkhUQlRFTl9rdUc2cjNna0gzQ241bVZSQUgwclRYNHowR1dlcWNVSVpXeFF4aDRHZ21qbUFVLU9MRnR2UmFoMmxNNnZzcEk0NktxbkhRQmhLTElBQkNsVS1rMW5HSEVybWFyWkdFTlFPR20?oc=5",
@@ -391,7 +399,7 @@
    "title": "Propos Racistes en marge du match de ligue1 Marseille Nice : prison",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0pieW9BQ29QdUVXdWc1SmQ5QUFwTFI3M3RLVHNQenV2RTg3SzNLXzJVWk94eFlZYnYxNjBPY1ZuX0J0Q1dPLVhZNW16MWpOcWVGN0JjQkJOM2xaWm9BaGp1OUpiZjJUVUxTVk9wcXBfN2daZzl4QTVSNmFZX1JaT0hqcS1nYzV5UTJ5eW1sTUhFWl90ZnhJY0RXNFJPeGVs?oc=5",
    "description": "",
-   "pubDate": "2026-12-10T07:21:30+00:00",
+   "pubDate": "2026-12-10T08:00:00+00:00",
    "source": "Toulouse7.com",
    "raciste": true
   },
@@ -650,6 +658,14 @@
    "pubDate": "2026-12-08T08:00:00+00:00",
    "source": "RMC Sport",
    "raciste": false
+  },
+  {
+   "title": "Propos racistes avant le match Marseille-Nice : les deux auteurs sanctionnés par l'OGC Nice et exclus du club",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbzMxUDJPbkFFYlFWaklSbVRKR3gwemVyazlxUENlTHZuYlRrVTZZc3I5cnUxQl9fZFp1MVViZjZZVElrZGhNMzYxaUwyRGpUNktCdmN4NUw4bGdWUTRaNlVyWnM4eGJ6Y1hhcUdiNzI4LVF4Mzc5cV9uWnhIcVo1SWhBa3pBVHVXMzFxS294V1lQbmE1QmVDcnd1OW9VeDFaM0Njd1BDVHM2Smp4eTZob2lYOTJpZDVmX0pxbG5XOHd1ZnMzdEEtRG9FNEp0T0VXTDMxWVRXc3hqMkFYeDFkMGVuTTJwalctX25oRV9wRUxQNXo0SzZmS2R6RFVOMEcxMlBzdnBGRnlQX3NqXzdVR0hlYmNURjVXY25DTi1vNjllVTVBaVo0UkN3bk5Mcjg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": true
   },
   {
    "title": "La LFP condamne les propos racistes tenus par l'employé de l'OGC Nice",
@@ -964,14 +980,6 @@
    "raciste": true
   },
   {
-   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "France 3 Régions",
-   "raciste": false
-  },
-  {
    "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une vidéo partagée sur les réseaux sociaux, en marge du match contre Marseille",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1dxUjBnRUFGQVpqRy1LLW1nNTllem5JT0VvRGxrTHIzTEJKeTI4b3NDMnFYRVVFZnBxNU5DQThzcUJnaGVkYy15LW9kamQ3dDA2ZndyZXU4ZW8tMUQ3RU5NV0pJN01QMGRuVTEyblE0UTNjS0JnSFZwU1BRel9yOHZpM2xtdXhial9iY3Njb0R2SmxuN091UWZNSzQ2Mzg5dEF0Qy1oZE9ES0ZUWVF3SDRKOFlZT1lZUGwyZE5iTENKNDRRUXRlSUNHUFNOSHJXT2w4eDBOQU9CQng0WDlYZFc1aXl3RWxrM09RbWU0UUQwS05zNEtlR0N1VVRHbzYzc0NJNnkwWjZRRVQ2eU1VRDVqWjVLZGV5aUFTSnNRNUlwQXM?oc=5",
    "description": "",
@@ -980,19 +988,19 @@
    "raciste": true
   },
   {
+   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": false
+  },
+  {
    "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1dOcmJQTGVZQXhTSnc2OXNVNjRKR0NtUW1xbnlzSXp3YjZGOEthV1BYcnMtdmJYdlhtUlJocnFFSjA0cG1NR0VqNktORk9kRjVRMWFhNktCMElaY3JKdndkckdHWC1qd2E4bWZ0clZUM1lQMlcyb3NvWklwczVQcmgzVDNxZUJUX1YwamVYUXRFc054TnhzSG5PU09QMXVja2pwVXBXSTEzRFIyRHJlUWo5MGprUkFCOEFPcE5KTjFsREtiTjdFRWFpRk43ZmFWTjB0M0tDRnZJb1g3TFpsNVlHZXc0bHhMRjFLdXV2VVVZRUE?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Nice-Matin",
-   "raciste": false
-  },
-  {
-   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Midi Libre",
    "raciste": false
   },
   {
@@ -1010,6 +1018,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
    "raciste": true
+  },
+  {
+   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Midi Libre",
+   "raciste": false
   },
   {
    "title": "Ligue 1 - Vidéo raciste lors d’OM-Nice, les deux hommes interpellés",

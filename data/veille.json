@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-22T10:14:14+00:00",
+ "maj": "2026-12-22T19:19:57+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 581,
+ "compteur_racisme": 583,
  "incidents": [
+  {
+   "title": "Rubiales définitivement condamné pour un baiser forcé sur Hermoso après la finale du ... - Eurosport",
+   "link": "https://www.eurosport.fr/football/coupe-du-monde-feminine/2023/football-luis-rubiales-definitivement-condamne-pour-un-baiser-force-sur-jenni-hermoso-apres-la-finale-du-mondial-2023_sto23366992/story.shtml",
+   "description": "L'affaire était devenue le symbole de la lutte contre le sexisme dans ... Ligue 1 Classement Ligue 1Ligue 1 calendrier et résultatsClassement ...",
+   "pubDate": "2026-12-22T13:47:03+00:00",
+   "source": "eurosport.fr",
+   "raciste": false
+  },
   {
    "title": "Football : pour lutter contre le racisme, ce club de l’Orne fait signer sa nouvelle charte",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzdiNTRLakRVZmM3OFZWd2F1Z0M0SVF0YUtDczBrWkt6TTZna0tXa3ZBRHRMY2dWbV9VV0p4UHNkcnBzWGRfdkdtM21LQV9QSTI2YTNNTE5yRU9GdHd1aUtwUmZOUEszVUhGa0l3S0VuTXFkdWlJa20wQ0hoS3pJYmRoZk9zYk9aWWEyWmZUQzdUOWpKNFQ0bnlPTzF5T24tTUd6eHlRa19Sb19iZGJvbXU3MjBtamV1WHVla2pCV2gyN2FkTUtZWFlxM09DVkVob3FJSS1PN0k?oc=5",
@@ -65,6 +73,14 @@
    "description": "... insultes racistes . Ces faits sont connus, mais le lien avec le cas ... # Ligue 2 # Ligue 2 2026 - 2027#Oumar Diakité. Lire l'article. Flash vidéo ...",
    "pubDate": "2026-12-18T14:33:24+00:00",
    "source": "sport.fr",
+   "raciste": true
+  },
+  {
+   "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHdWaWRQeTBBazZGY2FzdEZEWkJHUjRHdnJGUWlLSkE2MGlDVWVBOVpkcW1pd2hfQ0dVenc3Qm1tbXd6bjdYQzVab0xlS1NTR3lDaFFNZUFTNjlfVklKUGZ3Z1hJYzNTbEdJRVdIS1hacGo4WkJZZkdMRnZSQXNTMVJqUnZVdVN5V2U1RTNrZUtTM2hWdFlUU1B2a3gzWld4LTVIYkJJelUwRU9sT1BUSjVoQ1U?oc=5",
+   "description": "",
+   "pubDate": "2026-12-18T13:04:00+00:00",
+   "source": "The Conversation",
    "raciste": true
   },
   {
@@ -1010,6 +1026,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Nice-Matin",
    "raciste": false
+  },
+  {
+   "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Sports - Orange",
+   "raciste": true
   },
   {
    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",

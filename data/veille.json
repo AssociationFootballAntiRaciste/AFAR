@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-22T19:19:57+00:00",
+ "maj": "2026-12-23T01:24:36+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 583,
+ "compteur_racisme": 585,
  "incidents": [
+  {
+   "title": "Injures antisémites visant le footballeur israélien Orian Goren",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFY5SFR1TUlTZ250MHkxYzBKRVFaSm1iTHAyS0h1ZmxpalZ2NmRYN2tTdnZyVUUzQmxhVTFjYkNNTDBaR2dQaUFuRlJfM25pdzZmQ21tbDBHcURGNElZQXBVb2k2dmg1ajhYa0dVN2VwXzZaV1VWZ1JJb0ZOdkUwb3lGTUJPaHRVSVNHSkVJVGNMTnY2?oc=5",
+   "description": "",
+   "pubDate": "2026-12-22T23:07:22+00:00",
+   "source": "JForum",
+   "raciste": true
+  },
+  {
+   "title": "« Cela m'affecte mais ils ne me briseront pas » : Vinicius Jr évoque les insultes racistes ...",
+   "link": "https://www.leparisien.fr/sports/football/cela-maffecte-mais-ils-ne-me-briseront-pas-vinicius-jr-evoque-les-insultes-racistes-recues-dans-les-stades-22-12-2026-5UNBMSY3VJEPVMM72SJ6LU4TGI.php",
+   "description": "« Cela m'affecte mais ils ne me briseront pas » : Vinicius Jr évoque les insultes racistes reçues dans les stades ... Ligue 1 · Calendrier Ligue 1 2026- ...",
+   "pubDate": "2026-12-22T20:36:28+00:00",
+   "source": "leparisien.fr",
+   "raciste": true
+  },
   {
    "title": "Rubiales définitivement condamné pour un baiser forcé sur Hermoso après la finale du ... - Eurosport",
    "link": "https://www.eurosport.fr/football/coupe-du-monde-feminine/2023/football-luis-rubiales-definitivement-condamne-pour-un-baiser-force-sur-jenni-hermoso-apres-la-finale-du-mondial-2023_sto23366992/story.shtml",

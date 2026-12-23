@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T01:24:36+00:00",
+ "maj": "2026-12-23T09:59:53+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 585,
  "incidents": [
@@ -7,7 +7,7 @@
    "title": "Injures antisémites visant le footballeur israélien Orian Goren",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFY5SFR1TUlTZ250MHkxYzBKRVFaSm1iTHAyS0h1ZmxpalZ2NmRYN2tTdnZyVUUzQmxhVTFjYkNNTDBaR2dQaUFuRlJfM25pdzZmQ21tbDBHcURGNElZQXBVb2k2dmg1ajhYa0dVN2VwXzZaV1VWZ1JJb0ZOdkUwb3lGTUJPaHRVSVNHSkVJVGNMTnY2?oc=5",
    "description": "",
-   "pubDate": "2026-12-22T23:07:22+00:00",
+   "pubDate": "2026-12-23T00:04:52+00:00",
    "source": "JForum",
    "raciste": true
   },
@@ -1028,12 +1028,12 @@
    "raciste": true
   },
   {
-   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "France 3 Régions",
-   "raciste": false
+   "source": "Sports - Orange",
+   "raciste": true
   },
   {
    "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
@@ -1042,14 +1042,6 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Nice-Matin",
    "raciste": false
-  },
-  {
-   "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Sports - Orange",
-   "raciste": true
   },
   {
    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
@@ -1066,6 +1058,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
    "raciste": true
+  },
+  {
+   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": false
   },
   {
    "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",

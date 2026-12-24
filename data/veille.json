@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-24T10:24:04+00:00",
+ "maj": "2026-12-24T18:44:45+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 586,
+ "compteur_racisme": 587,
  "incidents": [
+  {
+   "title": "« Les noirs ont dominé le monde », la petite phrase de Vinicius qui fait jaser | Football -Addict",
+   "link": "https://www.football-addict.com/fr/article/general/les-noirs-ont-domine-le-monde-la-petite-phrase-de-vinicius-qui-fait-jaser/6b2ce6ea8b9160de33e22b43?utm_campaign=rss",
+   "description": "Vinícius a répondu aux insultes racistes dont il a été victime dans les ... Ligue 1 . AJ Auxerre; AS Monaco; FC Lorient; FC Metz; FC Nantes; Havre ...",
+   "pubDate": "2026-12-24T10:03:34+00:00",
+   "source": "football-addict.com",
+   "raciste": true
+  },
   {
    "title": "Transferts - Luis Suarez, Manchester United, Ethan Nwaneri, Gianluca Prestianni... Les ... - Eurosport",
    "link": "https://www.eurosport.fr/football/transferts/2026-2027/transferts-luis-suarez-manchester-united-ethan-nwaneri-gianluca-prestianni...-les-4-infos-mercato-du-jeudi-24-decembre_sto23367406/story.shtml",
@@ -7422,7 +7430,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=sexisme+football+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

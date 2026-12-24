@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-23T18:59:36+00:00",
+ "maj": "2026-12-24T01:28:57+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 585,
  "incidents": [
+  {
+   "title": "De \"Vice de pute\" à \"Vice de flûte\" : ces voies d'escalade sont renommées pour chasser le ...",
+   "link": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/de-vice-de-pute-a-vice-de-flute-ces-voies-d-escalade-sont-renommees-pour-chasser-le-sexisme-et-les-insultes-le-gard-montre-l-exemple-3470156.html",
+   "description": "Ligue 1 (Nouvelle fenêtre) ... De \"Vice de pute\" à \"Vice de flûte\" : ces voies d'escalade sont renommées pour chasser le sexisme et les insultes, le ...",
+   "pubDate": "2026-12-23T17:32:58+00:00",
+   "source": "france3-regions.franceinfo.fr",
+   "raciste": false
+  },
   {
    "title": "Vinicius Junior sur la question du racisme : « Ce que j'ai enduré sur le terrain est insignifiant ...",
    "link": "https://www.lequipe.fr/Football/Actualites/Vinicius-junior-sur-la-question-du-racisme-ce-que-j-ai-endure-sur-le-terrain-est-insignifiant-compare-a-ce-que-vivent-les-gens-en-dehors/1752881",
@@ -1036,6 +1044,14 @@
    "raciste": true
   },
   {
+   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": false
+  },
+  {
    "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
    "description": "",
@@ -1056,7 +1072,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -1066,14 +1082,6 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
    "raciste": true
-  },
-  {
-   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "France 3 Régions",
-   "raciste": false
   },
   {
    "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",

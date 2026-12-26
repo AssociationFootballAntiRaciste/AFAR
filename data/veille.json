@@ -1,13 +1,29 @@
 {
- "maj": "2026-12-26T09:59:24+00:00",
+ "maj": "2026-12-26T17:40:29+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 590,
+ "compteur_racisme": 593,
  "incidents": [
   {
-   "title": "Mercato : l'OM s'intéresse à Mohamed Ali Diadié, l'ASSE et un cador de Ligue 2 également à l'affût ?",
-   "link": "https://www.foot-national.com/mercato/mercato-lom-sinteresse-a-mohamed-ali-diadie-lasse-et-un-cador-de-ligue-2-egalement-a-laffut-971214",
-   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot ... insultes racistes lors d'un match U13 féminin, des · Lire l'article · Foot ...",
-   "pubDate": "2026-12-26T09:32:40+00:00",
+   "title": "« Il faut ramener le club à sa place, en Ligue 2 , en Ligue 1 » : à Nîmes, le président Thierry ...",
+   "link": "https://www.foot-national.com/actus/il-faut-ramener-le-club-a-sa-place-en-ligue-2-en-ligue-1-a-nimes-le-president-thierry-cenatiempo-donne-le-ton-971231",
+   "description": "... insultes racistes lors d'un match U13 féminin, des · Lire l'article · Foot ... « Il faut ramener le club à sa place, en Ligue 2 , en Ligue 1 » : à Nîmes, ...",
+   "pubDate": "2026-12-26T16:47:24+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "ASSE : un attaquant à 9 millions d'euros tout proche de débarquer dans le Forez ?",
+   "link": "https://www.foot-national.com/mercato/asse-un-attaquant-a-9-millions-deuros-tout-proche-de-debarquer-dans-le-forez-971268",
+   "description": "... insultes racistes lors d'un ... Ligue 1 dès la saison prochaine. Et pour le moment, les Verts sont parfaitement dans les temps. Leaders de Ligue 2 ...",
+   "pubDate": "2026-12-26T15:33:10+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Angers s'envole, Guingamp et Nantes au coude-à-coude : le bilan du groupe C U19 ...",
+   "link": "https://www.foot-national.com/u-19/angers-senvole-guingamp-et-nantes-au-coude-a-coude-le-bilan-du-groupe-c-u19-national-a-la-treve-970690",
+   "description": "... insultes racistes lors d'un match U13 féminin, des · Lire l'article ... Ligue 2 , en Ligue 1 » : à Nîmes, le président Thierry Cenatiempo donne ...",
+   "pubDate": "2026-12-26T14:13:04+00:00",
    "source": "foot-national.com",
    "raciste": true
   },
@@ -15,9 +31,17 @@
    "title": "Racisme dans le football tunisien : David Roy Nyengue sort de son silence et défend sa famille et le Cameroun",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmREbE04eWRremFMNkNKSHZPWE9nRC1OV2ZOVmY1TWNrSzR0d3ZyaGxDSGROUjVLT29PamVpSm1oVDRBU250bndOcWROeTJnUzN5bllObm5QMHZsWkJITkFKamdWTVZOTlRwSmdaNjJXeUpzUnRPLVpRY2pBQ2lhTEp5dnhPbUQ0YlhaN2dtSUhPeXN2T19vZWxoSUZMLXd6R3ZpZlNFSlc0Z2xBVnZPZEF6LVBSQVVjWDkxZW5QNjJHREdmaVJ3czB5Q1RjakZTVnNKaUFkVGhGNlVf?oc=5",
    "description": "",
-   "pubDate": "2026-12-26T09:27:24+00:00",
+   "pubDate": "2026-12-26T10:22:10+00:00",
    "source": "Actu Cameroun",
    "raciste": false
+  },
+  {
+   "title": "Mercato : l'OM s'intéresse à Mohamed Ali Diadié, l'ASSE et un cador de Ligue 2 également à l'affût ?",
+   "link": "https://www.foot-national.com/mercato/mercato-lom-sinteresse-a-mohamed-ali-diadie-lasse-et-un-cador-de-ligue-2-egalement-a-laffut-971214",
+   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot ... insultes racistes lors d'un match U13 féminin, des · Lire l'article · Foot ...",
+   "pubDate": "2026-12-26T09:32:40+00:00",
+   "source": "foot-national.com",
+   "raciste": true
   },
   {
    "title": "Ligue 1 : un Lorientais, un Toulousain et un Angevin sur le podium des joueurs ayant le plus ...",
@@ -1092,14 +1116,6 @@
    "raciste": true
   },
   {
-   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Midi Libre",
-   "raciste": false
-  },
-  {
    "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
    "description": "",
@@ -1130,6 +1146,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
    "raciste": true
+  },
+  {
+   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Midi Libre",
+   "raciste": false
   },
   {
    "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",

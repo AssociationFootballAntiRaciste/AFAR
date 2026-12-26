@@ -1,8 +1,40 @@
 {
- "maj": "2026-12-26T01:11:35+00:00",
+ "maj": "2026-12-26T09:59:24+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 587,
+ "compteur_racisme": 590,
  "incidents": [
+  {
+   "title": "Mercato : l'OM s'intéresse à Mohamed Ali Diadié, l'ASSE et un cador de Ligue 2 également à l'affût ?",
+   "link": "https://www.foot-national.com/mercato/mercato-lom-sinteresse-a-mohamed-ali-diadie-lasse-et-un-cador-de-ligue-2-egalement-a-laffut-971214",
+   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot ... insultes racistes lors d'un match U13 féminin, des · Lire l'article · Foot ...",
+   "pubDate": "2026-12-26T09:32:40+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Racisme dans le football tunisien : David Roy Nyengue sort de son silence et défend sa famille et le Cameroun",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmREbE04eWRremFMNkNKSHZPWE9nRC1OV2ZOVmY1TWNrSzR0d3ZyaGxDSGROUjVLT29PamVpSm1oVDRBU250bndOcWROeTJnUzN5bllObm5QMHZsWkJITkFKamdWTVZOTlRwSmdaNjJXeUpzUnRPLVpRY2pBQ2lhTEp5dnhPbUQ0YlhaN2dtSUhPeXN2T19vZWxoSUZMLXd6R3ZpZlNFSlc0Z2xBVnZPZEF6LVBSQVVjWDkxZW5QNjJHREdmaVJ3czB5Q1RjakZTVnNKaUFkVGhGNlVf?oc=5",
+   "description": "",
+   "pubDate": "2026-12-26T09:27:24+00:00",
+   "source": "Actu Cameroun",
+   "raciste": false
+  },
+  {
+   "title": "Ligue 1 : un Lorientais, un Toulousain et un Angevin sur le podium des joueurs ayant le plus ...",
+   "link": "https://www.foot-national.com/actus/ligue-1-un-lorientais-un-toulousain-et-un-angevin-sur-le-podium-des-joueurs-ayant-le-plus-couru-durant-la-premiere-partie-de-saison-971181",
+   "description": "... Ligue 2 · Direct foot Ligue 2 · Calendrier foot Ligue 2 · Résultats foot ... insultes racistes lors d'un match U13 féminin, des · Lire l'article · Foot ...",
+   "pubDate": "2026-12-26T09:10:51+00:00",
+   "source": "foot-national.com",
+   "raciste": true
+  },
+  {
+   "title": "Foot Amateur : après des insultes racistes lors d’un match U13 féminin, des parents exclus par le club",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYXhHWjh2WkZTdlpsUWxqZURlWGNtQnFPUWlfcjhSX1B1NmRyUFJmeVY4U1czc01jWFZsalEtb29jcnI0U2g5RURnSlg4VmtEbXgxSDBPVkExa2JjYjVOeVF1OVhaSTZ3WVpKYzFkRWs5QUNyX0NSVDlkckhJeTRZc3pEQ1dISm10Z3NhYkRINXpiclYtNHJwWXpuMEI5dU0zRXZfbjFkMnRNZXV5UTN2Wm1XT2t0dFU3dU16aFpTTS1xZGFsSnByVFY3Z2pUQklSSlJLcjFLcF93UWNPNWNESDhR?oc=5",
+   "description": "",
+   "pubDate": "2026-12-26T08:29:00+00:00",
+   "source": "Foot National",
+   "raciste": true
+  },
   {
    "title": "« Les noirs ont dominé le monde », la petite phrase de Vinicius qui fait jaser | Football -Addict",
    "link": "https://www.football-addict.com/fr/article/general/les-noirs-ont-domine-le-monde-la-petite-phrase-de-vinicius-qui-fait-jaser/6b2ce6ea8b9160de33e22b43?utm_campaign=rss",
@@ -1060,19 +1092,11 @@
    "raciste": true
   },
   {
-   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
+   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "France 3 Régions",
-   "raciste": false
-  },
-  {
-   "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1dOcmJQTGVZQXhTSnc2OXNVNjRKR0NtUW1xbnlzSXp3YjZGOEthV1BYcnMtdmJYdlhtUlJocnFFSjA0cG1NR0VqNktORk9kRjVRMWFhNktCMElaY3JKdndkckdHWC1qd2E4bWZ0clZUM1lQMlcyb3NvWklwczVQcmgzVDNxZUJUX1YwamVYUXRFc054TnhzSG5PU09QMXVja2pwVXBXSTEzRFIyRHJlUWo5MGprUkFCOEFPcE5KTjFsREtiTjdFRWFpRk43ZmFWTjB0M0tDRnZJb1g3TFpsNVlHZXc0bHhMRjFLdXV2VVVZRUE?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Nice-Matin",
+   "source": "Midi Libre",
    "raciste": false
   },
   {
@@ -1082,6 +1106,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Sports - Orange",
    "raciste": true
+  },
+  {
+   "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1dOcmJQTGVZQXhTSnc2OXNVNjRKR0NtUW1xbnlzSXp3YjZGOEthV1BYcnMtdmJYdlhtUlJocnFFSjA0cG1NR0VqNktORk9kRjVRMWFhNktCMElaY3JKdndkckdHWC1qd2E4bWZ0clZUM1lQMlcyb3NvWklwczVQcmgzVDNxZUJUX1YwamVYUXRFc054TnhzSG5PU09QMXVja2pwVXBXSTEzRFIyRHJlUWo5MGprUkFCOEFPcE5KTjFsREtiTjdFRWFpRk43ZmFWTjB0M0tDRnZJb1g3TFpsNVlHZXc0bHhMRjFLdXV2VVVZRUE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Nice-Matin",
+   "raciste": false
   },
   {
    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
@@ -1100,11 +1132,11 @@
    "raciste": true
   },
   {
-   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
+   "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMFNMZ0F6dURvSU9zMW9CWmZXUDBYSmxTOE8yWFJZRGpvcGp1cjQyLW9NandyM01HeEVmNTJ0bUtrTjRyOXpDbkF2UWNSY09UYWhBMGZESjFTNl94N25QRjZhRUcySmFkNkhpS3RxXzdab0FBQ3YtSXRPRl9MWGxjc3lsbDJvZHVNa3RQWDVUUTkwbC1hZWJ1ZUU4dERoZkpDN1RJakpabHczaVQtMWhjOXFoeGZIY3BEekoxZE5FLWxIRThZaWtWTVVUSFdFM2wxNjRmSjhUTHdBVE5MSGV4VlB3UmJ3dFVmQ3pIZ3dqSi1hejhTWHJwb2MyZDNJRkpGX0FhUzdBY0IwV0x6dEUtRXI4UHpPWUs1LXc?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Midi Libre",
+   "source": "France 3 Régions",
    "raciste": false
   },
   {

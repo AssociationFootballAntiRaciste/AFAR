@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T05:45:50+00:00",
+ "maj": "2026-12-27T13:17:09+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 594,
  "incidents": [
@@ -1124,14 +1124,6 @@
    "raciste": true
   },
   {
-   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Midi Libre",
-   "raciste": false
-  },
-  {
    "title": "Le maire Éric Ciotti « condamne avec force » les propos racistes « ignobles » d'un salarié de l'OGC Nice - Foot - Politique",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTQ1YTFadlZ3ekxiT3NibXFiSnQ5TXJ4ODJDanZYc1VnMUJNMmxJdkNkVnVONFc3aTM2bV9YalU0LXZnSUxWeWgwMnRmUXAyeWJQWU9yd2FrczR0MkNGQmhFRi1SY2RmUWFFSDl4X0owMjF6SVdmRmJmaXRWLUM5YWU4VEk1alVvOS1VNW02ZnJ1aGJRQnFfb1FZdWNTcUc4TkFtWm1wMENrOWtFRTBXb2hlOGsyNHhSX0s5ZTRqRWhJZ3VzX3FMZTl6UXhNNnlHa2RPa1ZJZDMyamlKc2s3ZnliRlFvdXVQcnBZWktxa3llUk1XVVk5bFBRSl9KUmJ4MzZwX3pKZFdacGd5?oc=5",
    "description": "",
@@ -1162,6 +1154,14 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
    "raciste": true
+  },
+  {
+   "title": "\"Ça sent le sarrasin\"…. un salarié de l’OGC Nice interpellé en plein match contre l’OM après une vidéo raciste",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2Q1dUR6YW5qNDU4ajdsM3pCaVRKU1JvM0ZLak53dXowVGdRRDBxRmVwT0N6NnZIcTFraHB2dS1hcXQ0a2pBejkzSTk0Zlk0cUlGNTRFeWNwWFpMNms0RnBKNkRmOEs2OEpSb1g4ZXhJMmgya1RnT21JMWNRaUwxcm13Mnl2amh2RWowZnljWlh4dXRIQ0Q5ZVBrSC1IaTA2TWxhLWNxNC02VjdpdmN1VUJ2TjdZVkF5SkJmVEhxV1ZwYnFpanR5SUpEQ3pGb2piWjUwaUxmc1hjb0NCTThyMmRUSzlsMEdtaF9obG0xUmE4anM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Midi Libre",
+   "raciste": false
   },
   {
    "title": "Des groupes ultras de l’OM réunis près du Vélodrome pour une marche contre le racisme",

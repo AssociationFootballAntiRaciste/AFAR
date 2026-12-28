@@ -1,8 +1,24 @@
 {
- "maj": "2026-12-28T11:30:21+00:00",
+ "maj": "2026-12-28T22:28:33+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 594,
+ "compteur_racisme": 597,
  "incidents": [
+  {
+   "title": "Racisme dans le football : le cri d'alerte de Seedorf",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0d2R3JqRG40bzVGaFloN0tkRUE3WFplcnNEcEJITVU2UFAxYXQtX3Nub1c1MEMzdFk5ZjhUUXBnc0RvQmVfQ1d4ZXJsZVRWQTB3TVNiMFZwb0hEM0l5RVFBcEtxM1RoQjFSS3BiRjNtOEFuN01ycEFFT3Z1amE2VDROSVJoVjloQkxCbHI4TEZNREdTeG1wMER3?oc=5",
+   "description": "",
+   "pubDate": "2026-12-28T16:52:00+00:00",
+   "source": "Dosya Haber",
+   "raciste": true
+  },
+  {
+   "title": "Racisme dans le football : Clarence Seedorf dénonce les préjugés contre les entraîneurs noirs",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXZFR0JoTFZFQ1ZYZVZuTjNPRnhveWdWQlpPS0NqQlI2TUVJV0lZZUlQUHg4UFZHYmp1X3JycTFQOGlSSXhMVVVJVHBCMjhYYUVfWmJtVWUxYWhUaEVZOTN0ck1UNlpqVllUQ29LaUVIWVFhSW96R0VyRkhJRFdiVlZLQlRPb1NWQnA0bzI3Wkx2ak15Z1k3R2ZtREZkLWZ1M2p2U3JneWZWM09OTnkwMWU2SWcyeFplVFl1LVo0M2NVZG9oNDV0R1U0OTJGWWI5ejJkbUFXTnFiZkdtVnZr?oc=5",
+   "description": "",
+   "pubDate": "2026-12-28T14:57:52+00:00",
+   "source": "Seneweb",
+   "raciste": true
+  },
   {
    "title": "Antisémitisme : les théories du complot se propagent dans le football, les jeux vidéo et la musique",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmk3aVBqbmZCR1BOOE5McEMzSVFNMld0Zk1Qd0l2aV9wRldHeE1hLUMxc00tRGpQZVBtOGxUV2VRLVFnTlFzNDJNTU5WRHo1Y1hrcm1iUW13TmJCVWIyZU9TQTQ0dUFxNXdHc1NUeXNZZnRPS2xHcnNrWVVQanFteTdUbFRhaUFaR2tqaHVKRlVEUjBhUXBYLTE2WXZUelBYekJ3OGg0SlNFeHdHNmNRcnJDLTZ2Q041WkpLa2oyRFdnT1ZwNWJ2LXN4SUNSbi05bk55YQ?oc=5",
@@ -114,6 +130,14 @@
    "pubDate": "2026-12-23T00:04:52+00:00",
    "source": "JForum",
    "raciste": true
+  },
+  {
+   "title": "racisme-dans-le-football-augustin-senghor-repond-a-noel-le-graet",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUi1qUnIyblpNYzJ3RHVMdGdZSGt3b2ZnWjNBRzFQQktiblFBNnF2MjFhbEtTcXN6d2t5UEQtYkRIYmxuc0RUMnhyeTRscW15RXp1VDg0UTlyVDNvQzY4UXd1TUpiT3B1MFFiSGtWYVhKcTl0dGVSWml2RWNjT1N3c0pISFdKUXdxeGlqUDU3eU5lUVI5eEhNWENocndzdDlzblZmaS11ZXpGSEJkRHEzVHZteGJ0MXlEWm5EMUJ5UlZZb1hBc0t0U0sxeVpodUtQbmppS3U2dzRPXzI2WjhtbzVoWXFCcW8?oc=5",
+   "description": "",
+   "pubDate": "2026-12-22T23:41:04+00:00",
+   "source": "Dakarmidi",
+   "raciste": false
   },
   {
    "title": "« Cela m'affecte mais ils ne me briseront pas » : Vinicius Jr évoque les insultes racistes ...",
@@ -1124,6 +1148,14 @@
    "raciste": false
   },
   {
+   "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une vidéo partagée sur les réseaux sociaux, en marge du match contre Marseille",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1dxUjBnRUFGQVpqRy1LLW1nNTllem5JT0VvRGxrTHIzTEJKeTI4b3NDMnFYRVVFZnBxNU5DQThzcUJnaGVkYy15LW9kamQ3dDA2ZndyZXU4ZW8tMUQ3RU5NV0pJN01QMGRuVTEyblE0UTNjS0JnSFZwU1BRel9yOHZpM2xtdXhial9iY3Njb0R2SmxuN091UWZNSzQ2Mzg5dEF0Qy1oZE9ES0ZUWVF3SDRKOFlZT1lZUGwyZE5iTENKNDRRUXRlSUNHUFNOSHJXT2w4eDBOQU9CQng0WDlYZFc1aXl3RWxrM09RbWU0UUQwS05zNEtlR0N1VVRHbzYzc0NJNnkwWjZRRVQ2eU1VRDVqWjVLZGV5aUFTSnNRNUlwQXM?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "ladepeche.fr",
+   "raciste": true
+  },
+  {
    "title": "« Ça sent le sarrasin » : deux supporters niçois filmés tenant des propos racistes au Vélodrome, l’OM dénonce cet acte, Nice le condamne",
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOYjVRVTl0UnlVdXhucm01RjBBOEd3RjJpLW9vU1NnR3VUYmM0VThsQXBIYXJ3ZWpHR1FTenBmWEpWaVVBU2RIMUR5V1p5TmN0SmY5d0llTE1LcGp4VzVKakNqX25DZ1QxTVRCdk1zTmdIb1lMREstZS1HelBEUWV0Sk5QdUxHTm5RbUZnMFQ2ZU9TbEpkMFB5eFk1V0FuY3R0YUt2N0VsWlM2d2JHN3JPZWJmTkQ4OGVkMHk5X1E3SFpaRS0yRUl1VVVnUmI0NzZsckg3dXNoZ2J1eHBmZEw1cjdUbm9WcjFKY1VkNWYxenRHWC1EaENzbW4ybEI0Nm1xNngxQlBTRHZVaW9COU1YczAxY0dDSjFjcUtGekZLRURXUnhmN1VDU3pFaml1eUxHODVaSVdwM244MHhv?oc=5",
    "description": "",
@@ -1132,11 +1164,11 @@
    "raciste": true
   },
   {
-   "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une vidéo partagée sur les réseaux sociaux, en marge du match contre Marseille",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1dxUjBnRUFGQVpqRy1LLW1nNTllem5JT0VvRGxrTHIzTEJKeTI4b3NDMnFYRVVFZnBxNU5DQThzcUJnaGVkYy15LW9kamQ3dDA2ZndyZXU4ZW8tMUQ3RU5NV0pJN01QMGRuVTEyblE0UTNjS0JnSFZwU1BRel9yOHZpM2xtdXhial9iY3Njb0R2SmxuN091UWZNSzQ2Mzg5dEF0Qy1oZE9ES0ZUWVF3SDRKOFlZT1lZUGwyZE5iTENKNDRRUXRlSUNHUFNOSHJXT2w4eDBOQU9CQng0WDlYZFc1aXl3RWxrM09RbWU0UUQwS05zNEtlR0N1VVRHbzYzc0NJNnkwWjZRRVQ2eU1VRDVqWjVLZGV5aUFTSnNRNUlwQXM?oc=5",
+   "title": "Propos racistes lors du match OM - Nice : les deux Niçois « plaident l’humour » pendant leur garde à vue",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMmNYQkFoS254WEdsQl9BdVRmRmVJNF9QZFpOREo2a0MwMTVINzA1WXlwVjk1LThmaFlrLWtGQ1hCT3RsUFZSSDd1cHB5RENKZTA2Qm5uUlZ0SjJEeXo1dkxSODdLZXFXc0JlaW15NWJFdl9HalpKUlhKcGVjTFM1X1ZyV0pFcVFiTmIwOU03cmpjenp5REV0QWUxLTBLcmJGNjJoN2thdnpLVTI5dGNmUV8xRmc4TDIwVDZzUlZEM0pYaXBSeGdNc3RqZmVXdw?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "ladepeche.fr",
+   "source": "Nice-Matin",
    "raciste": true
   },
   {
@@ -1148,19 +1180,19 @@
    "raciste": false
   },
   {
-   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "franceinfo",
-   "raciste": true
-  },
-  {
    "title": "Deux supporters niçois interpellés après s'être filmés proférant des propos racistes en marge du match de Ligue 1 entre l'OM et l'OGC Nice",
    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPdGFKRkZEUFpYR0h5ckRnZjB1cEM3MWJzSlpXMmNiTzVKYXpza2NwejdiWmNielBMMXAtakozcUl2REVnaXNrelhkT01IMS1ZQnNXM0dfMnRranpkZ2NpYWd1QXR5c3VSUnpJZEt4NVI5MGZJNGNwakZWSXhRcC1zT1RQNi16OGNpZWNjSXlOYUFNMUc2RFpKQ0M3dVBaS3haWDkwZkVyWXA4YlQtUHpVeU5senBrU1kyRHo4azA4a1Y2RTc2Q2xYbTV1QTlxN3d4c2Fzck5wdjBfQUV5dnhlOUtlRHdONHhjdWxwYlhNbC1BRGxnVlBnTThwYUVxUW9XNzFCOWNaMExKZDVBUUF6U0lWR19uVmNwRS1seGhaN05jWlJsbUlScHc4WUJGbmYzQWJmQkUyLTB4MUpMcnJ6UjNBR3NPQQ?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "RMC",
+   "raciste": true
+  },
+  {
+   "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Franceinfo",
    "raciste": true
   },
   {

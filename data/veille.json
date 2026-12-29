@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:07:53+00:00",
+ "maj": "2026-12-29T17:16:24+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 598,
  "incidents": [
@@ -18,6 +18,14 @@
    "pubDate": "2026-12-28T14:57:52+00:00",
    "source": "Seneweb",
    "raciste": true
+  },
+  {
+   "title": "Racism in football: Clarence Seedorf denounces prejudice against black coaches",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSDB5X2VrQjRhbzliLW1hNWNqbmtMcDg2Nmo3QzRvXy16RHlxcGYxMUN6dDRmR1luNEhFUXFxbDdXOTFPOG1wOXZqdURHRmNvU3ptaFVrdUlFampmM1VhN2pZT0M1TnFEVER3emZJYlFwU3I3RjRRV0c0cnpjd2dVRDdkRVNUR2pzWUhRcXNTMlhiZnNwMFFXWGMxTnNScWlIN2gyN0dCYjVoQlZIS1NKcE1FcmIzOU1RWFJoU0ZhbElCUDI5VzdJR1RWVzJyMU1aUmgzSVJnS3ZFbWRsUUZ3?oc=5",
+   "description": "",
+   "pubDate": "2026-12-28T14:57:52+00:00",
+   "source": "Seneweb",
+   "raciste": false
   },
   {
    "title": "Antisémitisme : les théories du complot se propagent dans le football, les jeux vidéo et la musique",
@@ -570,6 +578,14 @@
    "pubDate": "2026-12-10T08:00:00+00:00",
    "source": "Ouest-France",
    "raciste": true
+  },
+  {
+   "title": "LOSC : \"On a trop peur\", des supporters lillois victimes d'une agression homophobe dans leur tribune à Stuttgart",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObFphamNHUDFoNUNDSDAtOFo0TGFZM2dvWENLYm1hNkxJWC1DSE1zcHNaZVA3WjMyanlIcld6bkJXbjhxOVdfWk40VUFpUHVkNEhHZGlublpJMzBQQ2hNWVlHQm9oZjNZN0stT3NPVHpSbEo1dHkzd3Z6VTRZbmxOd2lGOUdHM1lLeWZVLUZ3bkVNOWRnY1hqdWlhVXV1OFY5R0ZYTERqeTdza3ZabE1lVDRvVXplWTR6ZHctZ0JxX0pCeER1NzVZeVAwMXFCQmRSTFFlNktYMHYxRG9oX0hENTREaFhLU3Fyd3ZFYUEzRVJLdmxPVlE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T08:00:00+00:00",
+   "source": "Foot National",
+   "raciste": false
   },
   {
    "title": "Stuttgart - Lille : agressions homophobes dans la tribune des supporters nordistes",
@@ -1172,6 +1188,14 @@
    "raciste": true
   },
   {
+   "title": "« Ça sent le sarrasin » : deux supporters niçois filmés tenant des propos racistes au Vélodrome, l’OM dénonce cet acte, Nice le condamne",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOYjVRVTl0UnlVdXhucm01RjBBOEd3RjJpLW9vU1NnR3VUYmM0VThsQXBIYXJ3ZWpHR1FTenBmWEpWaVVBU2RIMUR5V1p5TmN0SmY5d0llTE1LcGp4VzVKakNqX25DZ1QxTVRCdk1zTmdIb1lMREstZS1HelBEUWV0Sk5QdUxHTm5RbUZnMFQ2ZU9TbEpkMFB5eFk1V0FuY3R0YUt2N0VsWlM2d2JHN3JPZWJmTkQ4OGVkMHk5X1E3SFpaRS0yRUl1VVVnUmI0NzZsckg3dXNoZ2J1eHBmZEw1cjdUbm9WcjFKY1VkNWYxenRHWC1EaENzbW4ybEI0Nm1xNngxQlBTRHZVaW9COU1YczAxY0dDSjFjcUtGekZLRURXUnhmN1VDU3pFaml1eUxHODVaSVdwM244MHhv?oc=5",
+   "description": "",
+   "pubDate": "2026-12-07T08:00:00+00:00",
+   "source": "Ouest-France",
+   "raciste": true
+  },
+  {
    "title": "\"Ça pue le sarrasin\", un membre du club de l'OGC Nice tient des propos racistes dans une vidéo partagée sur les réseaux sociaux, en marge du match contre Marseille",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1dxUjBnRUFGQVpqRy1LLW1nNTllem5JT0VvRGxrTHIzTEJKeTI4b3NDMnFYRVVFZnBxNU5DQThzcUJnaGVkYy15LW9kamQ3dDA2ZndyZXU4ZW8tMUQ3RU5NV0pJN01QMGRuVTEyblE0UTNjS0JnSFZwU1BRel9yOHZpM2xtdXhial9iY3Njb0R2SmxuN091UWZNSzQ2Mzg5dEF0Qy1oZE9ES0ZUWVF3SDRKOFlZT1lZUGwyZE5iTENKNDRRUXRlSUNHUFNOSHJXT2w4eDBOQU9CQng0WDlYZFc1aXl3RWxrM09RbWU0UUQwS05zNEtlR0N1VVRHbzYzc0NJNnkwWjZRRVQ2eU1VRDVqWjVLZGV5aUFTSnNRNUlwQXM?oc=5",
    "description": "",
@@ -1186,14 +1210,6 @@
    "pubDate": "2026-12-07T08:00:00+00:00",
    "source": "Midi Libre",
    "raciste": false
-  },
-  {
-   "title": "« Ça sent le sarrasin » : deux supporters niçois filmés tenant des propos racistes au Vélodrome, l’OM dénonce cet acte, Nice le condamne",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOYjVRVTl0UnlVdXhucm01RjBBOEd3RjJpLW9vU1NnR3VUYmM0VThsQXBIYXJ3ZWpHR1FTenBmWEpWaVVBU2RIMUR5V1p5TmN0SmY5d0llTE1LcGp4VzVKakNqX25DZ1QxTVRCdk1zTmdIb1lMREstZS1HelBEUWV0Sk5QdUxHTm5RbUZnMFQ2ZU9TbEpkMFB5eFk1V0FuY3R0YUt2N0VsWlM2d2JHN3JPZWJmTkQ4OGVkMHk5X1E3SFpaRS0yRUl1VVVnUmI0NzZsckg3dXNoZ2J1eHBmZEw1cjdUbm9WcjFKY1VkNWYxenRHWC1EaENzbW4ybEI0Nm1xNngxQlBTRHZVaW9COU1YczAxY0dDSjFjcUtGekZLRURXUnhmN1VDU3pFaml1eUxHODVaSVdwM244MHhv?oc=5",
-   "description": "",
-   "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Ouest-France",
-   "raciste": true
   },
   {
    "title": "Vidéo à caractère raciste : « Ça pue, ça sent le sarrasin », deux membres de la délégation de l’OGC Nice placés en garde à vue en marge du match OM-Nice",
@@ -7558,5 +7574,8 @@
    "manuel": true
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "https://news.google.com/rss/search?q=cris+de+singe+football+when%3A30d&hl=fr&gl=FR&ceid=FR : HTTP Error 429: Too Many Requests",
+  "https://news.google.com/rss/search?q=racisme+Ligue+1+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr : HTTP Error 429: Too Many Requests"
+ ]
 }

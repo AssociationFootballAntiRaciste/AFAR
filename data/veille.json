@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-29T17:16:24+00:00",
+ "maj": "2026-12-29T23:39:20+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 598,
+ "compteur_racisme": 599,
  "incidents": [
   {
    "title": "Racisme dans le football : le cri d'alerte de Seedorf",
@@ -862,6 +862,14 @@
   {
    "title": "Propos racistes avant le match Marseille-Nice : les deux auteurs sanctionnés par l'OGC Nice et exclus du club",
    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbzMxUDJPbkFFYlFWaklSbVRKR3gwemVyazlxUENlTHZuYlRrVTZZc3I5cnUxQl9fZFp1MVViZjZZVElrZGhNMzYxaUwyRGpUNktCdmN4NUw4bGdWUTRaNlVyWnM4eGJ6Y1hhcUdiNzI4LVF4Mzc5cV9uWnhIcVo1SWhBa3pBVHVXMzFxS294V1lQbmE1QmVDcnd1OW9VeDFaM0Njd1BDVHM2Smp4eTZob2lYOTJpZDVmX0pxbG5XOHd1ZnMzdEEtRG9FNEp0T0VXTDMxWVRXc3hqMkFYeDFkMGVuTTJwalctX25oRV9wRUxQNXo0SzZmS2R6RFVOMEcxMlBzdnBGRnlQX3NqXzdVR0hlYmNURjVXY25DTi1vNjllVTVBaVo0UkN3bk5Mcjg?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": true
+  },
+  {
+   "title": "Propos racistes avant le match Marseille-Nice : \" j’ai entendu des personnes qui ont fait une blague, pas des excuses \", 4 mois de prison avec sursis pour les auteurs de la vidéo",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPSG5ZLUM5QVRzb1hQWVNvX3cwV21pUWsyMjItenlHQWlta0hsTmF3VDctQS1XV2p6RU54X3IzNktRTnhNYTNXdmFRckdyUG9ibUNaX0tULXNUWnd6SVhBY2FNdmY1d1JJTkhQbTFyNHBzQkNyb2dzRXdHcEJCNWJyZ2l3WUJrVFJaY3Myd1E4R0NxZXBYdzd0TFdTZGluUHYyOFRua2Zwa3daZmRhU21oajczM0ZiSWR5VkIzamlrZGx5azVfbmVETjYxQ1RLMDFWd054R3psMU5OaDJZNmFlRW9PUHZ1aGhjODZiaFdqZnRsWV92VUM2eWtOclFyeXFpeDUxcklJV01ZZVFBR1g0dHhGTEkzNUZLUVNyV3pwVmRURHRNS0NFUXVoc2YwRXhiSHVBNnVEYm91b1pHaXdCV0VFdXBHbzJ3NWxFN2RKeVRfcTFYbThBNk5yRTJDUDlFSWlWYUtNU2JuT0VTYTV1SkVNdTZtMEpnU2lIX2VSV3NZTUE?oc=5",
    "description": "",
    "pubDate": "2026-12-08T08:00:00+00:00",
    "source": "France 3 Régions",
@@ -7574,8 +7582,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=cris+de+singe+football+when%3A30d&hl=fr&gl=FR&ceid=FR : HTTP Error 429: Too Many Requests",
-  "https://news.google.com/rss/search?q=racisme+Ligue+1+when%3A30d&hl=fr&gl=FR&ceid=FR%3Afr : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

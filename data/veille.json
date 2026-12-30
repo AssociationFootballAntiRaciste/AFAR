@@ -1,8 +1,64 @@
 {
- "maj": "2026-12-30T06:27:36+00:00",
+ "maj": "2026-12-30T17:00:20+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 599,
+ "compteur_racisme": 606,
  "incidents": [
+  {
+   "title": "Racisme dans le football israélien : plainte à la FIFA",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkZyU0tnNmJoWkc3UXppUmg2VW45c21iUVRWal9zX0tMNzI1MHJVNkFvN2ktaFl5ZFoydGlVdFVBVVU5WU1VSDE2aHo2MzR5bnMzYWhQTExzd1pOQUNpbkgyUlNpNFNhdTNKcGpJTWstSjBRNmVRVy1IY1VocDhHU01IWXh5dmt2Y2VPb2ZLbTJWemdaZi0wQURvZUwyZVM1N1h5UTJTUVE3dEY5OUk2NHVkNmhQUQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-30T15:25:18+00:00",
+   "source": "KarloBag.eu",
+   "raciste": true
+  },
+  {
+   "title": "Football : l’équipe des U13 du PSG ciblée par des commentaires racistes en ligne après une victoire contre le FC Barcelone",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV21kbHpTM2otMXVRaDZGRjBFck52OUZLLWhEVERGbGRaX081eXF5SVBOT2ZZVndqUC1XZ2YxV0ZjS0ZPX3J5clI3LVByTTB3Tjc5ZDl0VjA4NEtkdTIyRHgtcEljOUVVUGpNSVMtU2JYWUZYaE9GRTcyM3pFbVhFVkYzbzJHVHNQMzFVa2xQcFZGZTNVSmUteDJNZ0pqTk9NbmhKenA4MEF5bmFYRWpEYUQzRzJ0QQ?oc=5",
+   "description": "",
+   "pubDate": "2026-12-30T10:03:09+00:00",
+   "source": "CNews",
+   "raciste": true
+  },
+  {
+   "title": "« Certaines rencontres sont vraiment ennuyeuses… » : une légende du football plaide pour ...",
+   "link": "https://www.ouest-france.fr/sport/football/certaines-rencontres-sont-vraiment-ennuyeuses-une-legende-du-football-plaide-pour-des-matches-a-10-contre-10-fbfa24d6-0416-11f2-a857-f1736a6d7287",
+   "description": "Insultes racistes et commentaires discriminants : l'équipe U13 du PSG ... Vainqueur Ligue 1 2026/2027 : cotes, favoris et palmarès. Paris ...",
+   "pubDate": "2026-12-30T09:43:52+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "VIDÉO. Adil Bourabaa, Harold Voyer et Raul Torrente à l'écart lors de la reprise de l ...",
+   "link": "https://www.ouest-france.fr/sport/football/le-mans-fc/video-adil-bourabaa-harold-voyer-et-raul-torrente-a-l-ecart-lors-de-la-reprise-de-l-entrainement-du-mans-fc-147a4dbf-4e38-3cd2-aff6-03c45e2475ab",
+   "description": "Cinq autres séances sont prévues dans la semaine d'ici à la rencontre de Ligue 1 . ... Insultes racistes et commentaires discriminants : l'équipe U13 du ...",
+   "pubDate": "2026-12-30T09:03:45+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "VIDÉO Ligue 1 . Gouiri, Lepaul, Camara... Découvrez nos coups de coeur de la première ...",
+   "link": "https://www.ouest-france.fr/sport/football/ligue-1/video-ligue-1-gouiri-lepaul-camara-decouvrez-nos-coups-de-coeur-de-la-premiere-partie-de-saison-ca2a7c1a-5130-47d6-a683-ff2d519ea87f",
+   "description": "À l'approche de la fin de la première partie de saison 2026-27 de Ligue 1 , l'heure est à un premier bilan ... Insultes racistes et commentaires ...",
+   "pubDate": "2026-12-30T09:00:29+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Insultes racistes et commentaires discriminants : l'équipe U13 du PSG visée par une vague ...",
+   "link": "https://www.ouest-france.fr/sport/football/paris-sg/insultes-racistes-et-commentaires-discriminants-lequipe-u13-du-psg-visee-par-une-vague-de-haine-lors-dun-tournoi-en-espagne-a41301c2-041e-11f2-9efb-48a3d252f214",
+   "description": "Insultes racistes et commentaires discriminants : l'équipe U13 du PSG ... Quels clubs de Ligue 1 vont recruter et vendre des joueurs cet hiver ?",
+   "pubDate": "2026-12-30T08:52:03+00:00",
+   "source": "ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Débordements racistes au stade Teddy: le ministre des Sports réclame des sanctions",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFdmQkd6dFBMcW5yaVNkN2k0d2pCRURybm5FMHZUTGJBQnNWSmNYU0NxSWlXWVVlRUpnMHprT1ZtVUE0QklHeExEZjBOX3B0UFN3ZUV2clcxU05oRDB4TnJDTGVCaVlnQUo0bkhtbll4cDVrbVVaZFRtZ2xBVkpvYkdsNzNxaDBfbjZVWUstMUFhblFvNU5KTWc4UTBjRExMTzRxQ2FPczN3V1FEWjhGeFA0dms4MERLYmtJNWln?oc=5",
+   "description": "",
+   "pubDate": "2026-12-30T07:18:30+00:00",
+   "source": "IsraJ",
+   "raciste": true
+  },
   {
    "title": "Racisme dans le football : le cri d'alerte de Seedorf",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0d2R3JqRG40bzVGaFloN0tkRUE3WFplcnNEcEJITVU2UFAxYXQtX3Nub1c1MEMzdFk5ZjhUUXBnc0RvQmVfQ1d4ZXJsZVRWQTB3TVNiMFZwb0hEM0l5RVFBcEtxM1RoQjFSS3BiRjNtOEFuN01ycEFFT3Z1amE2VDROSVJoVjloQkxCbHI4TEZNREdTeG1wMER3?oc=5",
@@ -860,6 +916,14 @@
    "raciste": true
   },
   {
+   "title": "Propos racistes avant le match Marseille-Nice : \" j’ai entendu des personnes qui ont fait une blague, pas des excuses \", 4 mois de prison avec sursis pour les auteurs de la vidéo",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPSG5ZLUM5QVRzb1hQWVNvX3cwV21pUWsyMjItenlHQWlta0hsTmF3VDctQS1XV2p6RU54X3IzNktRTnhNYTNXdmFRckdyUG9ibUNaX0tULXNUWnd6SVhBY2FNdmY1d1JJTkhQbTFyNHBzQkNyb2dzRXdHcEJCNWJyZ2l3WUJrVFJaY3Myd1E4R0NxZXBYdzd0TFdTZGluUHYyOFRua2Zwa3daZmRhU21oajczM0ZiSWR5VkIzamlrZGx5azVfbmVETjYxQ1RLMDFWd054R3psMU5OaDJZNmFlRW9PUHZ1aGhjODZiaFdqZnRsWV92VUM2eWtOclFyeXFpeDUxcklJV01ZZVFBR1g0dHhGTEkzNUZLUVNyV3pwVmRURHRNS0NFUXVoc2YwRXhiSHVBNnVEYm91b1pHaXdCV0VFdXBHbzJ3NWxFN2RKeVRfcTFYbThBNk5yRTJDUDlFSWlWYUtNU2JuT0VTYTV1SkVNdTZtMEpnU2lIX2VSV3NZTUE?oc=5",
+   "description": "",
+   "pubDate": "2026-12-08T08:00:00+00:00",
+   "source": "France 3 Régions",
+   "raciste": true
+  },
+  {
    "title": "OM-Nice: comment un supporter marseillais a lancé l'alerte contre les auteurs de la vidéo raciste",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVm12NndkUTNiRlBaSko5bGlTanpkLXFFcmFQYXlFOTh6SXFqN0JmdHpUVGtpNjIyUnNiVllRdTJpcFVDei1DSGUtS0ZobFhLTXQwX2hiY00xeWJDaUpsdkdmX2gtLVV0YXNxby1hS1BnZmRxUFpjNkpHck5UUkh0ZFN3M2thZkRMVGNhNm9kbmllSmdUYlNnVUhoZzVnc2pSYWszRFQ0WXpmaGNmbzJ4LUVNTHNZZkQ4dktNSWFSTkFNWWM3VDZ6Qm9zQ01GWDladk9oR0JQdzhkUGo1eVhjVWx3ck8waGpQVWxlOF9xVjVPelU?oc=5",
    "description": "",
@@ -870,14 +934,6 @@
   {
    "title": "Propos racistes avant le match Marseille-Nice : les deux auteurs sanctionnés par l'OGC Nice et exclus du club",
    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbzMxUDJPbkFFYlFWaklSbVRKR3gwemVyazlxUENlTHZuYlRrVTZZc3I5cnUxQl9fZFp1MVViZjZZVElrZGhNMzYxaUwyRGpUNktCdmN4NUw4bGdWUTRaNlVyWnM4eGJ6Y1hhcUdiNzI4LVF4Mzc5cV9uWnhIcVo1SWhBa3pBVHVXMzFxS294V1lQbmE1QmVDcnd1OW9VeDFaM0Njd1BDVHM2Smp4eTZob2lYOTJpZDVmX0pxbG5XOHd1ZnMzdEEtRG9FNEp0T0VXTDMxWVRXc3hqMkFYeDFkMGVuTTJwalctX25oRV9wRUxQNXo0SzZmS2R6RFVOMEcxMlBzdnBGRnlQX3NqXzdVR0hlYmNURjVXY25DTi1vNjllVTVBaVo0UkN3bk5Mcjg?oc=5",
-   "description": "",
-   "pubDate": "2026-12-08T08:00:00+00:00",
-   "source": "France 3 Régions",
-   "raciste": true
-  },
-  {
-   "title": "Propos racistes avant le match Marseille-Nice : \" j’ai entendu des personnes qui ont fait une blague, pas des excuses \", 4 mois de prison avec sursis pour les auteurs de la vidéo",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPSG5ZLUM5QVRzb1hQWVNvX3cwV21pUWsyMjItenlHQWlta0hsTmF3VDctQS1XV2p6RU54X3IzNktRTnhNYTNXdmFRckdyUG9ibUNaX0tULXNUWnd6SVhBY2FNdmY1d1JJTkhQbTFyNHBzQkNyb2dzRXdHcEJCNWJyZ2l3WUJrVFJaY3Myd1E4R0NxZXBYdzd0TFdTZGluUHYyOFRua2Zwa3daZmRhU21oajczM0ZiSWR5VkIzamlrZGx5azVfbmVETjYxQ1RLMDFWd054R3psMU5OaDJZNmFlRW9PUHZ1aGhjODZiaFdqZnRsWV92VUM2eWtOclFyeXFpeDUxcklJV01ZZVFBR1g0dHhGTEkzNUZLUVNyV3pwVmRURHRNS0NFUXVoc2YwRXhiSHVBNnVEYm91b1pHaXdCV0VFdXBHbzJ3NWxFN2RKeVRfcTFYbThBNk5yRTJDUDlFSWlWYUtNU2JuT0VTYTV1SkVNdTZtMEpnU2lIX2VSV3NZTUE?oc=5",
    "description": "",
    "pubDate": "2026-12-08T08:00:00+00:00",
    "source": "France 3 Régions",
@@ -1200,7 +1256,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -1468,6 +1524,14 @@
    "raciste": false
   },
   {
+   "title": "Insultes racistes, menaces, intimidations : un club du Var alerte sur la violence autour de ses terrains",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY2FSdm5ROHpzU1ZNSy1CeVRLM1RMTzhONnBMLTNLWDNvSW1jTE5Gd1liYnJsUWY2a2dGb21tRTd4Ukl3a185QVRxN1dTWnlCa01pZV9nZVpJTGVHaHpjbGh2MDh3R1hLRWl1eFo4R2xEcy1zZkY1T1JwN1p0U0RLNGRIeS1MYkFGR0xXS0pqVXJXSFNHbFFkcnJWUkp2eDhweVRDR0dGQy13eWVySFRhX1VtYVJIakQ1TFhOUHk5bkxIa1FNRGhSNE83cUJlbE1tT29HbmFoTHlyYXVHQnp1LXVPYkc?oc=5",
+   "description": "",
+   "pubDate": "2026-12-06T08:00:00+00:00",
+   "source": "Foot National",
+   "raciste": true
+  },
+  {
    "title": "France -Maroc (F) : les compos officielles - Foot National",
    "link": "https://www.foot-national.com/feminines/france-maroc-f-les-compos-officielles-967730",
    "description": "... Insultes racistes , menaces, intimidations : un club du Var alerte sur la ... Ligue 1 et de Ligue 2 —, les Lionnes de l'Atlas vont tenter de ...",
@@ -1506,14 +1570,6 @@
    "pubDate": "2026-12-06T02:01:24+00:00",
    "source": "FootMarseille",
    "raciste": false
-  },
-  {
-   "title": "Insultes racistes , menaces, intimidations : un club du Var alerte sur la violence autour de ses terrains",
-   "link": "https://www.foot-national.com/foot-amateur/insultes-racistes-menaces-intimidations-un-club-du-var-alerte-sur-la-violence-autour-de-ses-terrains-967781",
-   "description": "... Ligue 1 · Direct foot Ligue 1 · Calendrier foot Ligue 1 · Résultats foot Ligue ... Le président du district insiste de son côté sur l'importance de ...",
-   "pubDate": "2026-12-06T00:08:36+00:00",
-   "source": "foot-national.com",
-   "raciste": true
   },
   {
    "title": "Ligue 1 : appel des supporters de l'OM contre le racisme",

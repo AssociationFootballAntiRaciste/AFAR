@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T23:39:20+00:00",
+ "maj": "2026-12-30T06:27:36+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 599,
  "incidents": [
@@ -578,6 +578,14 @@
    "pubDate": "2026-12-10T08:00:00+00:00",
    "source": "Ouest-France",
    "raciste": true
+  },
+  {
+   "title": "LDC - VfB Stuttgart - LOSC : une agression homophobe dénoncée par quatre supporters lillois après le match",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlZ4c0tFZ2RyYlA4bzI4OV9uMkJWR19SYWZwalBJMy1DbGdTVDdOd2JyVXR2eVMzeW1jaDdyMjJhM1R5eWttSU55Nmo3ZXdDdVpTc1dBelBTaEQtQU5yeXQtTEY2WXVOUllBVmF3MFZmN2FuVHFOeUIwWlpfVTg3V3JCd3BQdXc5LUN5MHVFd3NqNzBuek90aHpVWDVKdkFsV2FLZWJ6R2g2Z21sRnAyM2hUSEtfZW95aUlnUjhWYi1xYVp0U1Y3LVdjSG8yVmZISUE3YWJjNnpXa19pbjRjaHMtdTV5cTJnNy1SaWhQLWVTdVU?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T08:00:00+00:00",
+   "source": "MadeInFoot",
+   "raciste": false
   },
   {
    "title": "LOSC : \"On a trop peur\", des supporters lillois victimes d'une agression homophobe dans leur tribune à Stuttgart",
@@ -1192,7 +1200,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {

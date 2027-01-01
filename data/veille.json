@@ -1,8 +1,16 @@
 {
- "maj": "2027-01-01T06:55:52+00:00",
+ "maj": "2027-01-01T17:25:07+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 617,
+ "compteur_racisme": 618,
  "incidents": [
+  {
+   "title": "Ligue 1 - Brest - Marseille, match en direct sur Ligue 1 + à 17:00 - MadeInMarseillais",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-brest-marseille-match-en-direct-sur-ligue-1-a-17-00-550618.html",
+   "description": "Luis Henrique pourrait revenir en France et signer dans ce club du Top 5 de Ligue 1 ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des ...",
+   "pubDate": "2027-01-01T10:38:23+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
   {
    "title": "« Je fais partie des deux meilleures équipes du moment » : Fabián Ruiz fait le bilan de son ...",
    "link": "https://www.ouest-france.fr/sport/football/paris-sg/je-fais-partie-des-deux-meilleures-equipes-du-moment-fabian-ruiz-fait-le-bilan-de-son-incroyable-annee-2026-avec-le-psg-et-lespagne-9efaa204-04e5-11f2-a857-f1736a6d7287",
@@ -732,14 +740,6 @@
    "raciste": true
   },
   {
-   "title": "Propos Racistes en marge du match de ligue1 Marseille Nice : prison",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0pieW9BQ29QdUVXdWc1SmQ5QUFwTFI3M3RLVHNQenV2RTg3SzNLXzJVWk94eFlZYnYxNjBPY1ZuX0J0Q1dPLVhZNW16MWpOcWVGN0JjQkJOM2xaWm9BaGp1OUpiZjJUVUxTVk9wcXBfN2daZzl4QTVSNmFZX1JaT0hqcS1nYzV5UTJ5eW1sTUhFWl90ZnhJY0RXNFJPeGVs?oc=5",
-   "description": "",
-   "pubDate": "2026-12-10T08:00:00+00:00",
-   "source": "Toulouse7.com",
-   "raciste": true
-  },
-  {
    "title": "LDC - VfB Stuttgart - LOSC : une agression homophobe dénoncée par quatre supporters lillois après le match",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlZ4c0tFZ2RyYlA4bzI4OV9uMkJWR19SYWZwalBJMy1DbGdTVDdOd2JyVXR2eVMzeW1jaDdyMjJhM1R5eWttSU55Nmo3ZXdDdVpTc1dBelBTaEQtQU5yeXQtTEY2WXVOUllBVmF3MFZmN2FuVHFOeUIwWlpfVTg3V3JCd3BQdXc5LUN5MHVFd3NqNzBuek90aHpVWDVKdkFsV2FLZWJ6R2g2Z21sRnAyM2hUSEtfZW95aUlnUjhWYi1xYVp0U1Y3LVdjSG8yVmZISUE3YWJjNnpXa19pbjRjaHMtdTV5cTJnNy1SaWhQLWVTdVU?oc=5",
    "description": "",
@@ -762,6 +762,14 @@
    "pubDate": "2026-12-10T08:00:00+00:00",
    "source": "La Voix du Nord",
    "raciste": false
+  },
+  {
+   "title": "Propos Racistes en marge du match de ligue1 Marseille Nice : prison",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0pieW9BQ29QdUVXdWc1SmQ5QUFwTFI3M3RLVHNQenV2RTg3SzNLXzJVWk94eFlZYnYxNjBPY1ZuX0J0Q1dPLVhZNW16MWpOcWVGN0JjQkJOM2xaWm9BaGp1OUpiZjJUVUxTVk9wcXBfN2daZzl4QTVSNmFZX1JaT0hqcS1nYzV5UTJ5eW1sTUhFWl90ZnhJY0RXNFJPeGVs?oc=5",
+   "description": "",
+   "pubDate": "2026-12-10T08:00:00+00:00",
+   "source": "Toulouse7.com",
+   "raciste": true
   },
   {
    "title": "Propos racistes avant OM-Nice, la LFP suspend à son tour Frédéric Braquet !",
@@ -7750,5 +7758,7 @@
    "manuel": true
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "https://news.google.com/rss/search?q=%22Une+histoire+populaire+du+sport%22+when%3A30d&hl=f : HTTP Error 429: Too Many Requests"
+ ]
 }

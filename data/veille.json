@@ -1,8 +1,32 @@
 {
- "maj": "2027-01-01T17:25:07+00:00",
+ "maj": "2027-01-01T23:38:17+00:00",
  "date_depart": "2026-01-01",
- "compteur_racisme": 618,
+ "compteur_racisme": 620,
  "incidents": [
+  {
+   "title": "Saint-Avold. Insultes racistes , coup de feu, intervention du Raid : il écope d'un an de prison ferme",
+   "link": "https://www.republicain-lorrain.fr/faits-divers-justice/2027/01/01/insultes-racistes-coup-de-feu-intervention-du-raid-il-ecope-d-un-an-de-prison-ferme",
+   "description": "Saint-Avold Insultes racistes , coup de feu, intervention du Raid : il ... Ligue 2 .Derby FC Metz - AS Nancy-Lorraine : « Un peu plus de 700 ...",
+   "pubDate": "2027-01-01T21:41:35+00:00",
+   "source": "republicain-lorrain.fr",
+   "raciste": true
+  },
+  {
+   "title": "Droits TV - Mauvaise nouvelle pour les abonnés de Ligue 1 +, les prix des ... - MadeInMarseillais",
+   "link": "https://madeinmarseillais.ouest-france.fr/infos/article-droits-tv-mauvaise-nouvelle-pour-les-abonnes-de-ligue-1-les-prix-des-abonnements-augmentent-550687.html",
+   "description": "Brest - Marseille, match en direct sur Ligue 1 + à 17:00. 06h30. Quelle ... \", Ali Zarrak dénonce les insultes racistes après l'affaire des motards avec ...",
+   "pubDate": "2027-01-01T17:49:16+00:00",
+   "source": "madeinmarseillais.ouest-france.fr",
+   "raciste": true
+  },
+  {
+   "title": "Un baiser gay suscite des réactions homophobes dans un stade de football, les petits amis réagissent",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSklpdG5qSWtjSE9CNHJ0Qk9xeEdYdklBb0o1Snh1SF8zUGZYd2Jqa0Z2SWllUFo4VU5DeWtDMHFfTEw0VUtDbW52ZjktNTF4a216aTRsMEpxdHVlckJyRDY3aHZOcWc5M0VtLUdUNnppZFZLUWxGbjBHVlJVQS1QTG0xU19EOHpSRUVKcTFoUUJxVzJuc2pRZVFUN2xONEpNSlJPLVBWUW41NDhteFA2VXFFQkxST1Q5bDBLeWppdFh3Z3A1aURF?oc=5",
+   "description": "",
+   "pubDate": "2027-01-01T16:21:22+00:00",
+   "source": "Gay Pride",
+   "raciste": false
+  },
   {
    "title": "Ligue 1 - Brest - Marseille, match en direct sur Ligue 1 + à 17:00 - MadeInMarseillais",
    "link": "https://madeinmarseillais.ouest-france.fr/infos/article-ligue-1-brest-marseille-match-en-direct-sur-ligue-1-a-17-00-550618.html",
@@ -48,7 +72,7 @@
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUmxuZkxYYWRJWTJ6eG9xcWppZXBtN2FYN09jRjlBeUZKWHBmMWNzeWxzaEhWM0NQOG5oM3FxekdGTF80V3pEblJobkVuU28tVU83dWYxbjNQUHpDekZMUTc3RXc0bTdSYzF2SkptQ29fdjhWRzgxU0sxbXktRWEzMmhwYWdkdGZnNjhHb2VxM1ZzMnBENmRCZUNHR1lNVTJaaWJhU2F6MXlqdzgwd1Y3TmhRRzhjUWJDWTZnWGhpaUtfOEV1Yi1ocDIxbFJSREhPc29UV01RUkVvOFpNLW5UZGR3T0pWOUh3bkZVZThxWUppUDJ3dGplMFB4djM?oc=5",
    "description": "",
    "pubDate": "2026-12-30T21:59:58+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -7758,7 +7782,5 @@
    "manuel": true
   }
  ],
- "erreurs": [
-  "https://news.google.com/rss/search?q=%22Une+histoire+populaire+du+sport%22+when%3A30d&hl=f : HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

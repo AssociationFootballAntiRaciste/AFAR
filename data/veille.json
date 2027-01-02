@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T06:16:16+00:00",
+ "maj": "2027-01-02T13:52:56+00:00",
  "date_depart": "2026-01-01",
  "compteur_racisme": 620,
  "incidents": [
@@ -72,7 +72,7 @@
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUmxuZkxYYWRJWTJ6eG9xcWppZXBtN2FYN09jRjlBeUZKWHBmMWNzeWxzaEhWM0NQOG5oM3FxekdGTF80V3pEblJobkVuU28tVU83dWYxbjNQUHpDekZMUTc3RXc0bTdSYzF2SkptQ29fdjhWRzgxU0sxbXktRWEzMmhwYWdkdGZnNjhHb2VxM1ZzMnBENmRCZUNHR1lNVTJaaWJhU2F6MXlqdzgwd1Y3TmhRRzhjUWJDWTZnWGhpaUtfOEV1Yi1ocDIxbFJSREhPc29UV01RUkVvOFpNLW5UZGR3T0pWOUh3bkZVZThxWUppUDJ3dGplMFB4djM?oc=5",
    "description": "",
    "pubDate": "2026-12-30T21:59:58+00:00",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "raciste": true
   },
   {
@@ -1392,7 +1392,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzhRRmF3NDVuWVJDLUp3eDd2RFpxTDJ6a1JtRkpRaml1dC1nZTg1a0J4aVRCUzQxSk91MjlBTmFleENXYUpzemdkX2tCSEVvREcxcE1kZUx2RWI2NExFRk00V0FuNnlUUHpGdkQ1emxFOW1udzhOcG9XY2d2TG9zbGxxeURNSVFYYXRtUEU5RDZMUHZGODQ0WlFQV2daWU0zZU5wR1JWbGJVMTlZNm1iUUpxMGNNUEw0clZpWW53YlRaNXRMQ1hfaXVXNA?oc=5",
    "description": "",
    "pubDate": "2026-12-07T08:00:00+00:00",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "raciste": true
   },
   {
@@ -7782,5 +7782,7 @@
    "manuel": true
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "https://news.google.com/rss/search?q=%22Une+histoire+populaire+du+sport%22+when%3A30d&hl=f : HTTP Error 429: Too Many Requests"
+ ]
 }
